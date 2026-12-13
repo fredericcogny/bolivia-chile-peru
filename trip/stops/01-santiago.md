@@ -10,22 +10,22 @@ dayStart: 1
 dayEnd: 3
 dateStart: "2027-07-18"
 dateEnd: "2027-07-20"
-nights: 2
-extraNightsNote: "Plus 1 pre-flight night on Jul 11 and 1 farewell buffer night on Jul 30 (4 nights total)."
+nights: 3
+extraNightsNote: "Plus 1 pre-Atacama night on Jul 22 and 1 farewell buffer night on Aug 12 (5 Santiago nights total)."
 coordinates: [-33.4372, -70.6506]
 altitudeM: 570
-maxAltitudeM: 880
+maxAltitudeM: 2500
 tempDayC: 16
 tempNightC: 4
 transportFromPrev:
   mode: "flight"
-  label: "Iberia Overnight Flight (LYS → MAD → SCL)"
-  duration: "16h 30m"
+  label: "Iberia Confirmed Flight (IB1186/IB0113 · LYS → MAD → SCL)"
+  duration: "20h 25m (lands 20:35 same day)"
   distanceKm: 11850
 vibes: ["food", "culture", "chill", "photography"]
 familyPitch:
-  teens: "Ride a vintage funicular up Cerro San Cristóbal for snow-capped Andes selfies, explore artsy Barrio Lastarria boutiques, and sample crispy empanadas."
-  parents: "Easy 570 m sea-level-ish landing to shake off jet lag, catch up with friends in Santiago, and ease into South America with fantastic Chilean bistros."
+  teens: "Ride a vintage funicular up Cerro San Cristóbal for snow-capped Andes selfies, explore artsy Barrio Lastarria boutiques, and spend a bonus winter snow/canyon day in the Andes!"
+  parents: "Our Iberia daytime flight lands at 20:35 on Sunday Jul 18 — real hotel beds on Night 1! Three relaxed nights at 570 m to beat jet lag, see friends, and ease into South America."
 photos:
   - category: "landscape"
     url: "images/01-santiago-01.jpg"
@@ -43,31 +43,34 @@ days:
   - day: 1
     date: "2027-07-18"
     weekday: "Sun"
-    title: "Departure from Lyon (LYS → MAD → SCL)"
-    summary: "Evening departure from Lyon via Madrid on Iberia's overnight flight across the Atlantic. Sleep on the plane and wake up over the snowy crest of the Andes!"
-    highlights: ["Overnight flight from Lyon via Madrid", "First aerial glimpse of the snow-covered Andes before landing"]
-    overnight: "In flight (Iberia)"
+    title: "Confirmed Iberia Flight Lyon → Santiago (Same-Evening Arrival!)"
+    summary: "Early departure from Lyon (IB1186 · 06:10 → MAD 08:10) connecting to Iberia's daytime transatlantic flight IB0113 (MAD 13:20 → SCL 20:35). Fly over the snowy crest of the Andes in daylight and head straight to real hotel beds in Barrio Lastarria on Night 1!"
+    highlights: ["Confirmed Iberia IB1186 + IB0113 with 23 kg checked bags included", "Daytime crossing over the Atlantic & snow-capped Andes", "Evening touchdown at SCL (20:35) & first night in real beds!"]
+    overnight: "Santiago"
   - day: 2
     date: "2027-07-19"
     weekday: "Mon"
-    title: "Touchdown in Santiago & Sunset on Cerro San Cristóbal"
-    summary: "Morning arrival in Santiago (570 m). Drop bags, shake off jet lag with coffee and pastries in cobbled Barrio Lastarria, ride the historic funicular up Cerro San Cristóbal for crisp winter Andes views, and celebrate arrival with friends."
-    highlights: ["Barrio Lastarria & Parque Forestal stroll", "Cerro San Cristóbal funicular & golden hour", "Reunion dinner with friends in Santiago"]
+    title: "Santiago with Friends — Lastarria, Markets & Cerro San Cristóbal"
+    summary: "Wake up genuinely rested at 570 m! Stroll cobbled Barrio Lastarria and Parque Forestal, sample exotic fruits at La Vega Central, tour the Museo Chileno de Arte Precolombino (priming our Andean journey!), ride the 1925 funicular up Cerro San Cristóbal for crisp golden hour, and celebrate arrival with friends."
+    highlights: ["Barrio Lastarria, La Vega Central & Pre-Columbian Art Museum", "Cerro San Cristóbal 1925 funicular & sunset Andes panorama", "Reunion dinner with friends in Santiago"]
     overnight: "Santiago"
   - day: 3
     date: "2027-07-20"
     weekday: "Tue"
-    title: "Santiago with Friends — Markets & Mountain Foothills"
-    summary: "A relaxed day exploring with friends: colorful fruit stalls at La Vega & Mercado Central, historic Plaza de Armas, or an optional half-day mountain escape into the Cajón del Maipo canyon."
-    highlights: ["La Vega Central exotic fruit tasting", "Museo Chileno de Arte Precolombino (priming our Andean journey!)", "Evening tapas at Bocanariz or Liguria"]
+    title: "Bonus Andes Day — Cajón del Maipo Canyon or Farellones Snow"
+    summary: "Thanks to our same-evening arrival on Jul 18, we gain a relaxed bonus day in Santiago! Escape 90 minutes into the dramatic Andean foothills for turquoise glacial views at Embalse El Yeso in Cajón del Maipo, or take the girls for winter snow tubing at Farellones — followed by a leisurely evening with friends."
+    highlights: ["Cajón del Maipo mountain gorge & Embalse El Yeso glacier lake", "Optional winter snow tubing & Andes vistas at Farellones", "Evening tapas & pisco sours/mocktails at Bocanariz or Liguria"]
     overnight: "Santiago"
     optionalChoices:
       - id: "santiago-cajon"
-        label: "Half-Day Cajón del Maipo Mountain Escape"
-        note: "Dramatic Andean river gorge just 1 hour east of Santiago — great warmup for the mountains."
+        label: "Cajón del Maipo & Embalse El Yeso Mountain Escape"
+        note: "Dramatic Andean river gorge and emerald glacial reservoir just 90 min east of Santiago."
+      - id: "santiago-snow"
+        label: "Farellones Andean Winter Snow Park"
+        note: "July is peak Chilean ski season — fun snow tubing, sledding & hot chocolate in the Andes!"
       - id: "santiago-museums"
-        label: "Pre-Columbian Museum + Sky Costanera Observatory"
-        note: "South America's tallest observation deck (300 m) + incredible Inca & Atacameño artifacts."
+        label: "Slow City Day + Sky Costanera Observatory (300 m)"
+        note: "Extra relaxed time with friends plus South America's tallest panoramic sky deck."
 culture:
   history: "Founded in 1541 by Pedro de Valdivia beside the Mapocho River and Santa Lucía hill, Santiago grew atop an existing Inca administrative outpost (*tambo*) at the southern frontier of the Tawantinsuyu empire. Today it pairs 19th-century European-inspired plazas with sleek glass towers framed by 5,000-meter snow peaks."
   funFacts:
@@ -93,6 +96,6 @@ culture:
       lang: "Chilean Spanish"
 ---
 
-Few capitals on Earth deliver a first impression quite like **Santiago in July**. After an overnight flight from Lyon, you step out into crisp winter sunlight where the **Cordillera de los Andes** rises like a glistening marble backdrop directly behind leafy 19th-century avenues.
+Few capitals on Earth deliver a first impression quite like **Santiago in July**. Because our confirmed **Iberia daytime flight (`IB0113`) lands at 20:35 on Sunday, July 18**, we sleep in real beds from Night 1 and wake up refreshed beneath crisp winter skies where the **Cordillera de los Andes** rises like a glistening marble wall behind leafy 19th-century avenues.
 
-Starting here is both emotional and strategic: two easy days at 570 meters give everyone time to recover from the 6-hour time shift, reconnect with friends, and discover the **Pre-Columbian Art Museum** — a vivid primer on the Atacameño, Tiwanaku, and Inca civilizations we are about to travel through over the next three weeks.
+Having **three full arrival nights** at 570 meters gives everyone time to beat the 6-hour time shift, enjoy unhurried reunions with friends, add a winter mountain excursion into **Cajón del Maipo or Farellones**, and visit the **Pre-Columbian Art Museum** — priming us for the Atacameño, Tiwanaku, and Inca worlds ahead.

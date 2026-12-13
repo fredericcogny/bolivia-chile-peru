@@ -112,4 +112,4 @@ culture:
 
 Welcome to **Planet Mars**. Stepping out of the airport van into **San Pedro de Atacama**, the streets turn to packed desert earth, the walls to sun-baked adobe, and the horizon to a line of perfectly symmetrical 5,900-meter volcanoes.
 
-Spending **four full nights** here is the single smartest decision in our 25-day itinerary. Not only does it give the family time for e-biking, salt-floating, and mind-blowing Southern Hemisphere stargazing, it lets our bodies practice high altitude on Day 8 (**4,200 m at Laguna Miscanti**) while still sleeping down at **2,400 m** — priming all five of us to cross into Bolivia feeling strong.
+Spending **four full nights** here is the single smartest decision in our 27-day itinerary. Not only does it give the family time for e-biking, salt-floating, and mind-blowing Southern Hemisphere stargazing, it lets our bodies practice high altitude on Day 8 (**4,200 m at Laguna Miscanti**) while still sleeping down at **2,400 m** — priming all five of us to cross into Bolivia feeling strong.

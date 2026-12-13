@@ -7,10 +7,10 @@ country: "Bolivia"
 tagline: "The world's highest aerial cable-car city, surreal clay canyons & bustling Witches' Market"
 planetId: "giant-mirror"
 dayStart: 13
-dayEnd: 14
+dayEnd: 15
 dateStart: "2027-07-30"
-dateEnd: "2027-07-31"
-nights: 2
+dateEnd: "2027-08-01"
+nights: 3
 coordinates: [-16.4897, -68.1193]
 altitudeM: 3640
 maxAltitudeM: 4095
@@ -28,8 +28,8 @@ transportFromPrev:
     note: "Recommended comfort upgrade — skips the bumpy overnight bus after 3 high-altitude Altiplano days."
 vibes: ["culture", "photography", "food", "adventure"]
 familyPitch:
-  teens: "Fly silently above millions of terracotta brick rooftops in futuristic neon-colored cable cars (Mi Teleférico), wander the mysterious Witches' Market, and explore otherworldly eroded clay spires in Valle de la Luna!"
-  parents: "Landing refreshed after a 1-hour flight (instead of a 10-hour overnight bus!), staying in vibrant lower-elevation Sopocachi or Zona Sur, and tasting Bolivia's exciting modern food scene."
+  teens: "Fly silently above millions of terracotta brick rooftops in futuristic neon-colored cable cars (Mi Teleférico), explore the Witches' Market, walk Martian clay spires, and catch El Alto's legendary Sunday Cholitas Wrestling!"
+  parents: "Three relaxed nights in vibrant Sopocachi or lower-elevation Zona Sur: time to recover after Uyuni, explore ancient Tiwanaku ruins on Sunday, and savor Bolivia's acclaimed modern cuisine."
 photos:
   - category: "landscape"
     url: "images/05-la-paz-01.jpg"
@@ -65,12 +65,26 @@ days:
       - id: "lapaz-museums"
         label: "Calle Jaén Textile & Musical Instrument Museums"
         note: "Try playing armadillo-shell charangos and discover Aymara weaving traditions."
+  - day: 15
+    date: "2027-08-01"
+    weekday: "Sun"
+    title: "Sunday Bonus — Pre-Inca Tiwanaku Ruins & Cholitas Wrestling"
+    summary: "Our extra day lands squarely on a Sunday! Spend the morning discovering the monumental 1,500-year-old stone monoliths and Gate of the Sun at UNESCO-listed **Tiwanaku** (the civilization that inspired the Incas!), then return via El Alto for Bolivia's joyous **Sunday Cholitas Wrestling** show — or unwind over hot chocolate and street-art walks in Sopocachi."
+    highlights: ["UNESCO pre-Inca ruins & Gate of the Sun at Tiwanaku", "Optional Sunday Cholitas Wrestling show in El Alto (huge teen hit!)", "Relaxed Sunday coffee & laundry recharge before Lake Titicaca"]
+    overnight: "La Paz (Sopocachi / Zona Sur)"
+    optionalChoices:
+      - id: "lapaz-tiwanaku-cholitas"
+        label: "Tiwanaku Ancient Ruins + Sunday Cholitas Wrestling"
+        note: "Morning pre-Inca archaeology followed by joyful, theatrical Aymara lucha libre in El Alto!"
+      - id: "lapaz-chill-sopocachi"
+        label: "Slow Sunday — El Alto Giant Market & Sopocachi Cafés"
+        note: "Ride the Purple & Blue cable cars over South America's largest Sunday street market, then relax."
 culture:
   history: "Perched in a dramatic river gorge carved into the Altiplano, **Nuestra Señora de La Paz** was founded in 1548 on the Inca caravan route connecting the silver wealth of Potosí to Lima. Today it is the seat of Bolivia's government and the cultural heart of the proud **Aymara** people."
   funFacts:
     - "La Paz is upside-down compared to normal cities: the wealthier neighborhoods sit *lower* down in the warmer canyon bottom (3,200 m), while bustling El Alto sits high on the chilly rim (4,095 m)!"
     - "Opened in 2014, **Mi Teleférico** has 10 color-coded aerial cable-car lines carrying over 300,000 commuters daily — the quietest, most photogenic 'subway' on Earth."
-    - "Look out for the stylish **Cholitas** (indigenous Aymara women) wearing pleated layered skirts (*polleras*), handwoven shawls, and iconic bowler hats perched at a jaunty angle."
+    - "Look out for the stylish **Cholitas** (indigenous Aymara women) wearing pleated layered skirts (*polleras*), handwoven shawls, and iconic bowler hats perched at a jaunty angle — on Sundays, some even star in theatrical wrestling!"
   typicalFoods:
     - name: "Salteñas"
       description: "Baked pastry pockets sealed with a braided crust and packed with sweet-spicy chicken or beef stew, potato, pea, and egg."
@@ -92,4 +106,4 @@ culture:
 
 Nothing prepares you for your first view of **La Paz**. As the plane banks over the rim of the Altiplano, the earth suddenly drops away into a colossal canyon packed wall-to-wall with red-brick houses climbing straight up the cliffs beneath the three glaciers of **Mount Illimani (6,438 m)**.
 
-Instead of getting stuck in hillside traffic, we float right above it all on **Mi Teleférico** — silent glass gondolas gliding over colorful street markets, murals, and stadiums like a sci-fi sky city.
+With **three full nights including Sunday, August 1**, we get both the sci-fi thrill of gliding above the city on **Mi Teleférico** and an unhurried Sunday to visit the ancient **Tiwanaku** temple complex and experience El Alto's joyful **Cholitas Wrestling** before setting off for Lake Titicaca.

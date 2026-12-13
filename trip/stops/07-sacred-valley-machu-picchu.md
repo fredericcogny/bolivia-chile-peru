@@ -6,12 +6,12 @@ region: "Urubamba Valley & Cloud Forest"
 country: "Peru"
 tagline: "Quad-biking past shimmering Inca salt pools, cloud-forest trains & sunrise over Machu Picchu"
 planetId: "lost-empire"
-dayStart: 18
-dayEnd: 20
-dateStart: "2027-08-04"
-dateEnd: "2027-08-06"
-nights: 3
-extraNightsNote: "Night 18 in Sacred Valley (Jul 24), Night 19 in Aguas Calientes (Jul 25), and Night 20 back in Cusco (Jul 26)."
+dayStart: 19
+dayEnd: 22
+dateStart: "2027-08-05"
+dateEnd: "2027-08-08"
+nights: 4
+extraNightsNote: "Nights 19–20 in Sacred Valley (Thu–Fri, Aug 5–6), Night 21 in Aguas Calientes (Sat, Aug 7), and Night 22 back in Cusco (Sun, Aug 8)."
 coordinates: [-13.1631, -72.5450]
 altitudeM: 2430
 maxAltitudeM: 2870
@@ -24,13 +24,13 @@ transportFromPrev:
   distanceKm: 390
   alternativeRoute:
     mode: "train"
-    label: "Upgrade Option (Day 17): PeruRail Titicaca Panoramic Train + Vistadome"
+    label: "Upgrade Option (Day 18): PeruRail Titicaca Panoramic Train + Vistadome"
     duration: "10h 30m open-air observation train (+€1,450 for 5)"
     note: "White-tablecloth lunch, live Andean music, and open-air Altiplano observation car."
 vibes: ["adventure", "culture", "wildlife", "photography"]
 familyPitch:
-  teens: "Feed fuzzy alpacas & llamas at Awana Kancha, tear across the Sacred Valley on quads/mountain bikes to 3,000 dazzling salt terraces, ride a glass-roofed train into the jungle, and stand inside one of the New Seven Wonders of the World!"
-  parents: "Dropping down to 2,800 m (Sacred Valley) and 2,040 m (Aguas Calientes) feels wonderfully lush and oxygen-rich — serene garden haciendas, private guiding, and early-morning Machu Picchu access before midday crowds."
+  teens: "Feed fuzzy alpacas & llamas at Awana Kancha, tear across the Sacred Valley on quads/mountain bikes to 3,000 dazzling salt terraces, fly across canyon ziplines, ride a glass-roofed train into the jungle, and stand inside Machu Picchu!"
+  parents: "With TWO unhurried nights at 2,870 m in a lush Sacred Valley garden hacienda (plus 1 night at 2,040 m in Aguas Calientes), nobody ever feels rushed — warm sunlit afternoons, private guiding, and early-morning Machu Picchu access."
 photos:
   - category: "landscape"
     url: "images/07-sacred-valley-machu-picchu-01.jpg"
@@ -49,30 +49,37 @@ photos:
     caption: "Meet and hand-feed llamas, alpacas, and wild vicuñas in the Sacred Valley."
     credit: "Diego Baravelli, Wikimedia Commons (CC BY-SA 4.0)"
 days:
-  - day: 18
-    date: "2027-08-04"
-    weekday: "Wed"
-    title: "Sacred Valley — Alpacas, Pisac Ruins & Chinchero Weavers"
-    summary: "Drop from Cusco into the lush, warm Sacred Valley (2,870 m) with a private van & guide! Hand-feed llamas, alpacas, and rare vicuñas at Awana Kancha, explore the dramatic mountaintop ruins and vibrant craft market of Pisac, and watch Chinchero artisans dye alpaca wool using cochineal, flowers, and mountain roots."
-    highlights: ["Feed llamas & alpacas at Awana Kancha", "Mountaintop Pisac Inca citadel & artisan market", "Chinchero natural-dye textile workshop", "Peaceful garden stay in the Sacred Valley (Urubamba)"]
-    overnight: "Sacred Valley (Urubamba / Yucay)"
   - day: 19
     date: "2027-08-05"
     weekday: "Thu"
-    title: "Maras & Moray by Bike/Quad, Ollantaytambo & Cloud-Forest Train"
-    summary: "An epic mix of thrills and ancient engineering! Ride mountain bikes or ATV quads across rolling valley trails to the concentric agricultural amphitheater of Moray and the 3,000 gleaming salt pools of Maras. Climb Ollantaytambo's giant stone fortress before boarding the glass-domed Vistadome train down into the cloud forest of Aguas Calientes."
-    highlights: ["Mountain biking or quad/ATV tour through Maras & Moray", "Ollantaytambo's living Inca village & monolithic fortress", "Panoramic Vistadome train alongside the roaring Urubamba River", "French-Peruvian celebratory dinner at Indio Feliz"]
-    overnight: "Aguas Calientes (Machu Picchu Pueblo, 2,040 m)"
-    optionalChoices:
-      - id: "maras-quads"
-        label: "Maras & Moray by ATV / Quad Bikes"
-        note: "Huge hit with teenagers — thrilling dirt trails with snow-capped Andean backdrops!"
-      - id: "maras-mtb"
-        label: "Maras & Moray Downhill Mountain Biking"
-        note: "Mostly gentle downhill dirt tracks with support van following behind."
+    title: "Sacred Valley — Alpacas, Pisac Ruins & Chinchero Weavers"
+    summary: "Drop from Cusco into the lush, warm Sacred Valley (2,870 m) with a private van & guide! Hand-feed llamas, alpacas, and rare vicuñas at Awana Kancha, explore the dramatic mountaintop ruins and vibrant craft market of Pisac, and watch Chinchero artisans dye alpaca wool using cochineal, flowers, and mountain roots."
+    highlights: ["Feed llamas & alpacas at Awana Kancha", "Mountaintop Pisac Inca citadel & artisan market", "Chinchero natural-dye textile workshop", "Check in for TWO unhurried nights in the Sacred Valley (Urubamba / Yucay)"]
+    overnight: "Sacred Valley (Urubamba / Yucay)"
   - day: 20
     date: "2027-08-06"
     weekday: "Fri"
+    title: "Extra Valley Day — Maras & Moray Quads/Bikes & Ziplining"
+    summary: "Our second Sacred Valley night unlocks a dream teen adventure day without packing suitcases! Ride ATV quads or mountain bikes across rolling valley trails to the concentric agricultural terraces of Moray and the 3,000 gleaming pink salt pools of Maras, then choose between soaring across Sacred Valley canyon ziplines or unwinding in our sunny hacienda gardens."
+    highlights: ["ATV quad or downhill mountain bike tour through Maras & Moray", "Walk among 3,000 hand-harvested pink salt pools at Salineras de Maras", "Optional Sacred Valley Via Ferrata & ziplining (or relaxed hacienda afternoon)", "Farm-to-table Pachamanca or wood-fired dinner in Urubamba"]
+    overnight: "Sacred Valley (Urubamba / Yucay)"
+    optionalChoices:
+      - id: "maras-quads"
+        label: "Maras & Moray by ATV / Quad Bikes + Canyon Ziplining"
+        note: "Huge hit with teenagers — thrilling dirt trails plus flying across 7 canyon cables!"
+      - id: "maras-mtb"
+        label: "Maras & Moray Downhill Mountain Biking + Hacienda Chill"
+        note: "Gentle downhill dirt tracks with support van, followed by a relaxed garden afternoon."
+  - day: 21
+    date: "2027-08-07"
+    weekday: "Sat"
+    title: "Ollantaytambo Living Inca Fortress & Cloud-Forest Train"
+    summary: "No rushing today! Enjoy a sunny valley breakfast before exploring Ollantaytambo — South America's best-preserved living Inca town — climbing its colossal rose-granite fortress and wandering original 15th-century stone water channels. After lunch, board the glass-domed Vistadome train winding down the roaring Urubamba gorge into the orchid cloud forest of Aguas Calientes."
+    highlights: ["Unhurried exploration of Ollantaytambo's monolithic fortress & Inca lanes", "Scenic lunch in Ollantaytambo before boarding the train", "Glass-roofed Vistadome train alongside the roaring Urubamba River", "French-Peruvian celebratory dinner at Indio Feliz"]
+    overnight: "Aguas Calientes (Machu Picchu Pueblo, 2,040 m)"
+  - day: 22
+    date: "2027-08-08"
+    weekday: "Sun"
     title: "Machu Picchu — Sunrise Over the Lost Inca Citadel"
     summary: "The dream day! Catch an early shuttle bus winding up the switchbacks to enter Machu Picchu (2,430 m) in crisp morning light with our private historian guide. Walk Circuit 2 (classic postcard overlook + temples, sundial & llamas grazing on the terraces), plus an optional summit hike up Huayna Picchu or Machu Picchu Mountain! Afternoon scenic train & van back to Cusco."
     highlights: ["Early-morning private guided tour of Machu Picchu (Circuit 2)", "Optional Huayna Picchu or Machu Picchu Mountain summit hike (book 6 months ahead!)", "Spot wild orchids, hummingbirds & resident terrace llamas", "Scenic afternoon train & private return to Cusco"]
@@ -109,6 +116,6 @@ culture:
       lang: "Quechua"
 ---
 
-Descending from the windswept Altiplano into Peru's **Sacred Valley of the Incas** feels like exhaling into a green velvet paradise: cascading eucalyptus valleys, towering glacier peaks, terraced cornfields, and warm sunlit days at 2,800 meters.
+Descending from the windswept Altiplano into Peru's **Sacred Valley of the Incas** feels like exhaling into a green velvet paradise: cascading eucalyptus valleys, towering glacier peaks, terraced cornfields, and warm sunlit days at 2,870 meters.
 
-Every stop builds like a film score toward **Monday, July 26**: from feeding fluffy alpacas and biking past shimmering pink salt pools at **Maras**, to boarding the glass-domed **Vistadome train** as the mountains narrow into lush orchid cloud forest — and finally watching morning mist part over **Machu Picchu**.
+Giving ourselves **two consecutive nights in the Sacred Valley** before boarding the glass-domed **Vistadome train** turns the build-up to **Sunday, August 8** into pure joy — time for feeding fluffy alpacas, quad-biking past shimmering pink salt pools at **Maras**, climbing **Ollantaytambo** at a relaxed pace, and finally watching morning mist part over **Machu Picchu**.

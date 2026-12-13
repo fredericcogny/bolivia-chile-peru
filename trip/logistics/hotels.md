@@ -1,18 +1,18 @@
 ---
 title: "Hotels & Family Stays"
-subtitle: "23 nights on the ground · 2 rooms or connecting family units per night (5 travelers)"
+subtitle: "26 nights on the ground · 2 rooms or connecting family units per night (5 travelers)"
 roomsPerNight: 2
-totalGroundNights: 23
+totalGroundNights: 26
 stays:
   - stopId: "01-santiago"
-    location: "Santiago (Arrival + Pre-Atacama + Farewell Buffer)"
-    nights: 4
-    dates: "Late July (~Jul 19–20, Jul 22, Aug 10)"
+    location: "Santiago (Arrival 3n + Pre-Atacama 1n + Farewell Buffer 1n)"
+    nights: 5
+    dates: "Jul 18–20, Jul 22 & Aug 12"
     comfortable:
       name: "Luciano K Hotel (Barrio Lastarria)"
       stars: "4★ Boutique"
       nightlyPerRoomEur: 155
-      totalEur: 1240
+      totalEur: 1550
       neighborhood: "Barrio Lastarria · Historic Center"
       coordinates: [-33.4375, -70.6383]
       photo: "images/places/hotel-santiago-comf.jpg"
@@ -24,7 +24,7 @@ stays:
       name: "The Singular Santiago / W Santiago"
       stars: "5★ Luxury"
       nightlyPerRoomEur: 310
-      totalEur: 2480
+      totalEur: 3100
       neighborhood: "Barrio Lastarria / Las Condes"
       coordinates: [-33.4148, -70.5988]
       photo: "images/places/hotel-santiago-lux.jpg"
@@ -35,7 +35,7 @@ stays:
   - stopId: "02-valparaiso"
     location: "Valparaíso (Cerro Alegre)"
     nights: 1
-    dates: "Day 4 (~Jul 21)"
+    dates: "Day 4 (Wed, Jul 21)"
     comfortable:
       name: "Hotel Fauna (Paseo Dimalow)"
       stars: "3.5–4★ Boutique"
@@ -63,7 +63,7 @@ stays:
   - stopId: "03-san-pedro-atacama"
     location: "San Pedro de Atacama"
     nights: 4
-    dates: "Days 6–9 (~Jul 23–26)"
+    dates: "Days 6–9 (Jul 23–26)"
     comfortable:
       name: "Hotel La Cochera / Hostal Lackuntur"
       stars: "3★ Adobe Boutique"
@@ -91,7 +91,7 @@ stays:
   - stopId: "04-uyuni-expedition"
     location: "Altiplano & Salar de Uyuni (1 Desert Night + 2 Salt Hotel Nights)"
     nights: 3
-    dates: "Days 10–12 (~Jul 27–29)"
+    dates: "Days 10–12 (Jul 27–29)"
     comfortable:
       name: "Villa Mar Eco-Refuge + Hotel de Sal Cristal Samaña"
       stars: "Refuge + 3.5★ Salt Hotel"
@@ -117,14 +117,14 @@ stays:
       amenities: ["Iconic Salt Architecture", "Heated Spa & Steam Room", "Panoramic Dining", "Private Heated Suites"]
       highlight: "The world's most famous Salt Hotel — heated floors, hot spa, and sunset views directly onto the salt flat."
   - stopId: "05-la-paz"
-    location: "La Paz (Sopocachi / Zona Sur)"
-    nights: 2
-    dates: "Days 13–14 (~Jul 30–31)"
+    location: "La Paz (Sopocachi / Zona Sur — 3 Nights incl. Sunday!)"
+    nights: 3
+    dates: "Days 13–15 (Jul 30 – Aug 1)"
     comfortable:
       name: "Stannum Boutique Hotel & Spa"
       stars: "4★ Boutique"
       nightlyPerRoomEur: 120
-      totalEur: 480
+      totalEur: 720
       neighborhood: "Sopocachi · Near Yellow & White Teleférico Lines"
       coordinates: [-16.5103, -68.1228]
       photo: "images/places/hotel-lapaz-comf.jpg"
@@ -136,7 +136,7 @@ stays:
       name: "Atix Hotel (Calacoto, Zona Sur)"
       stars: "5★ Design Hotel"
       nightlyPerRoomEur: 250
-      totalEur: 1000
+      totalEur: 1500
       neighborhood: "Zona Sur · Lower Elevation (3,250 m)"
       coordinates: [-16.5418, -68.0811]
       photo: "images/places/hotel-lapaz-lux.jpg"
@@ -147,7 +147,7 @@ stays:
   - stopId: "06-lake-titicaca"
     location: "Lake Titicaca (1 Night Isla del Sol + 1 Night Puno)"
     nights: 2
-    dates: "Days 15–16 (~Aug 1–2)"
+    dates: "Days 16–17 (Aug 2–3)"
     comfortable:
       name: "Ecolodge La Estancia (Isla del Sol) + Sonesta Posadas Puno"
       stars: "Eco-Lodge + 4★ Lakefront"
@@ -173,37 +173,37 @@ stays:
       amenities: ["Private Island Setting", "360° Lake Panoramas", "Heated Blankets & Oxygen", "Private Dock"]
       highlight: "Perched on its own island in Lake Titicaca with sweeping sunrise views and warm suites."
   - stopId: "07-sacred-valley-machu-picchu"
-    location: "Sacred Valley (1 Night) + Aguas Calientes (1 Night)"
-    nights: 2
-    dates: "Days 18–19 (~Aug 4–5)"
+    location: "Sacred Valley (2 Nights!) + Aguas Calientes (1 Night)"
+    nights: 3
+    dates: "Days 19–21 (Aug 5–7)"
     comfortable:
-      name: "Sonesta Posadas Yucay + Tierra Viva Machu Picchu"
+      name: "Sonesta Posadas Yucay (2n) + Tierra Viva Machu Picchu (1n)"
       stars: "3.5–4★ Hacienda & River"
       nightlyPerRoomEur: 170
-      totalEur: 680
+      totalEur: 1020
       neighborhood: "Yucay (Sacred Valley) + Urubamba Riverfront (Aguas Calientes)"
       coordinates: [-13.3212, -72.0865]
       photo: "images/places/hotel-sacred-comf.jpg"
       bookingUrl: "https://www.booking.com/searchresults.html?ss=Sonesta+Posadas+del+Inca+Yucay+Peru"
       mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sonesta+Posadas+del+Inca+Yucay"
-      amenities: ["18th-Century Monastery Gardens", "Steps from MP Shuttle Bus", "Early 5 AM Breakfast"]
-      highlight: "Lush colonial courtyard gardens in the warm valley + tranquil riverfront rooms right before Machu Picchu."
+      amenities: ["18th-Century Monastery Gardens", "2 Relaxed Valley Nights", "Steps from MP Shuttle Bus"]
+      highlight: "Two unhurried nights in lush colonial valley gardens + tranquil riverfront rooms right before Machu Picchu."
     luxury:
-      name: "Tambo del Inka / Sol y Luna + Inkaterra Machu Picchu Pueblo"
+      name: "Tambo del Inka / Sol y Luna (2n) + Inkaterra Machu Picchu Pueblo (1n)"
       stars: "5★ Cloud-Forest Luxury"
       nightlyPerRoomEur: 430
-      totalEur: 1720
+      totalEur: 2580
       neighborhood: "Urubamba + Aguas Calientes Cloud Forest Reserve"
       coordinates: [-13.1544, -72.5236]
       photo: "images/places/hotel-sacred-lux.jpg"
       bookingUrl: "https://www.booking.com/searchresults.html?ss=Inkaterra+Machu+Picchu+Pueblo+Hotel"
       mapsUrl: "https://www.google.com/maps/search/?api=1&query=Inkaterra+Machu+Picchu+Pueblo+Hotel"
       amenities: ["Private Train Station", "Orchid & Hummingbird Reserve", "Private Casitas", "Andean Spa"]
-      highlight: "Bucket-list cloud-forest casitas surrounded by wild orchids, spectacled bears, and mountain streams."
+      highlight: "Two nights unwinding at a flagship Sacred Valley spa resort + bucket-list cloud-forest casitas at Machu Picchu."
   - stopId: "08-cusco"
-    location: "Cusco Historic Center (Arrival Night + Final 4 Nights)"
+    location: "Cusco Historic Center (Aug 4 Arrival + Aug 8–11 Final 4 Nights)"
     nights: 5
-    dates: "Day 17 & Days 20–23 (~Aug 3 & Aug 6–9)"
+    dates: "Day 18 & Days 22–25 (Aug 4 & Aug 8–11)"
     comfortable:
       name: "Hilton Garden Inn Cusco / Sonesta Hotel Cusco"
       stars: "3.5–4★ Historic Comfort"
@@ -234,4 +234,4 @@ stays:
 
 - **2 Rooms vs. Family Suites:** Boutique hotels across Chile, Bolivia, and Peru handle a family of 5 seamlessly with **1 Double Room (parents) + 1 Triple Room (3 daughters)**, often connecting or side-by-side.
 - **Heating matters in July–August!** Peak Andean winter brings crisp blue skies by day and sub-zero nights at high altitude. Every property above was chosen for **reliable heating, thick duvets, and hot water**.
-- **Reserve Early for Late July (Peru):** Peru's *Fiestas Patrias* (July 28–29) fills Sacred Valley and Cusco rooms months in advance — lock refundable rates 5–6 months ahead.
+- **Reserve Early for Early August (Peru):** Even after Peru's late-July *Fiestas Patrias* rush, early August is peak dry season in the Sacred Valley and Cusco — lock refundable rates 5–6 months ahead.

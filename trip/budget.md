@@ -1,31 +1,31 @@
 ---
-title: "25-Day Family Budget Estimator"
-subtitle: "Transparent cost breakdown for 5 travelers (2 Adults, 3 Teens) — mix & match comfort levels"
+title: "27-Day Family Budget Estimator"
+subtitle: "Actual booked Iberia airfare (€4,673) + 26 ground nights for 5 travelers (2 Adults, 3 Teens)"
 currency: "EUR"
 symbol: "€"
 travelers: 5
-durationDays: 25
-groundNights: 23
+durationDays: 27
+groundNights: 26
 categories:
   - id: "flights"
     label: "Flights"
     icon: "plane"
-    description: "International LYS ↔ SCL (Iberia) + regional nonstop hops SCL → CJC & CUZ → SCL (LATAM)"
-    comfortableEur: 5210
-    luxuryEur: 5650
+    description: "Booked Iberia LYS ↔ SCL (€4,673 actual) + regional nonstop hops SCL → CJC & CUZ → SCL"
+    comfortableEur: 5810
+    luxuryEur: 5873
     items:
-      - name: "International Round-Trip LYS ↔ SCL (Iberia via Madrid, 5 pax)"
-        comfortableEur: 4073
-        luxuryEur: 4450
-        note: "~€815/pp Comfort Economy (~€890/pp with extra legroom/seat selection)"
+      - name: "International Round-Trip LYS ↔ SCL (Iberia BOOKED · 5 pax w/ 1PC checked bag each)"
+        comfortableEur: 4673
+        luxuryEur: 4673
+        note: "Actual paid: €934.53 × 5 = €4,672.65 (IB1186/IB0113 Jul 18 · IB0118/IB1179 Aug 13)"
       - name: "Domestic Outbound SCL → Calama (LATAM nonstop, 5 pax w/ bags)"
         comfortableEur: 337
         luxuryEur: 370
-        note: "JetSMART alternative ~€229 base; LATAM recommended for baggage & reliability"
+        note: "Fri Jul 23 morning flight (JetSMART base ~€229; LATAM recommended for baggage & reliability)"
       - name: "Regional Return Cusco → Santiago (LATAM nonstop, 5 pax)"
         comfortableEur: 800
         luxuryEur: 830
-        note: "Scheduled Jul 30 (1 day before international return for zero stress)"
+        note: "Thu Aug 12 — arrives day before our 10:40 AM Iberia departure for zero connection stress"
   - id: "transports"
     label: "Local Transports"
     icon: "bus"
@@ -60,14 +60,14 @@ categories:
   - id: "tours"
     label: "Guided Tours & Adventures"
     icon: "compass"
-    description: "Private 4x4 Uyuni expedition, Atacama stargazing & lagoons, Sacred Valley & Machu Picchu"
-    comfortableEur: 7450
-    luxuryEur: 8550
+    description: "Private 4x4 Uyuni, Cajón del Maipo, Atacama lagoons, Tiwanaku/Cholitas, Sacred Valley & Machu Picchu"
+    comfortableEur: 7950
+    luxuryEur: 9150
     items:
-      - name: "Valparaíso street-art guide + Concón sandboarding gear & instructor"
-        comfortableEur: 360
-        luxuryEur: 450
-        note: "Private local muralist walk + boards/wax on the Pacific dunes"
+      - name: "Santiago Andes day (Cajón del Maipo / Farellones snow) + Valparaíso street-art & Concón sandboarding"
+        comfortableEur: 680
+        luxuryEur: 820
+        note: "Includes private van/guide for Cajón del Maipo or snow park + Valpo muralist & sandboards"
       - name: "San Pedro de Atacama excursions (Valle de la Luna, Cejar, Miscanti/Piedras Rojas, El Tatio, e-bikes & private stargazing)"
         comfortableEur: 1350
         luxuryEur: 1650
@@ -76,67 +76,67 @@ categories:
         comfortableEur: 2150
         luxuryEur: 2450
         note: "Add bilingual guide / 2nd 4x4 toggle below if wanting extra space + dedicated guide"
-      - name: "La Paz private half-day Valle de la Luna & historic walking tour"
-        comfortableEur: 220
-        luxuryEur: 290
-        note: "Includes Teleférico loop & Witches' Market cultural context"
-      - name: "Sacred Valley & Machu Picchu private family package (van, guide, Vistadome train, buses, MP permits)"
+      - name: "La Paz adventures (Valle de la Luna, Tiwanaku ruins & Sunday Cholitas Wrestling)"
+        comfortableEur: 400
+        luxuryEur: 520
+        note: "3 full days in La Paz including Sunday Aug 1 culture highlights"
+      - name: "Sacred Valley & Machu Picchu private package (van, guide, Vistadome train, buses, MP permits)"
         comfortableEur: 2550
         luxuryEur: 2750
         note: "Includes Circuit 2 permits + optional Huayna Picchu hike fees"
-      - name: "Cusco adventures (Maras/Moray bikes or quads, Palcoyo Rainbow Mountain, chocolate/cooking class & rafting)"
+      - name: "Cusco & Sacred Valley thrills (Maras/Moray quads, ziplining, Palcoyo Rainbow Mountain, chocolate class & rafting)"
         comfortableEur: 820
         luxuryEur: 960
-        note: "Teen-favorite active days in Cusco & Sacred Valley"
+        note: "Teen-favorite active days in Sacred Valley & Cusco"
   - id: "accommodation"
     label: "Hotels & Stays"
     icon: "bed"
-    description: "23 nights on ground × 2 rooms (1 Double + 1 Triple/Family unit) across all 8 stops"
-    comfortableEur: 6880
-    luxuryEur: 15430
+    description: "26 nights on ground × 2 rooms (1 Double + 1 Triple/Family unit) across all 8 stops"
+    comfortableEur: 7770
+    luxuryEur: 17410
     items:
-      - name: "Santiago (4 nights: ~Jul 19–20, Jul 22, Aug 10 · 2 rooms)"
-        comfortableEur: 1240
-        luxuryEur: 2480
-        note: "4★ Gran Palace/Lastarria vs. 5★ The Singular/W Santiago"
-      - name: "Valparaíso (1 night: ~Jul 21 · 2 rooms)"
+      - name: "Santiago (5 nights: Jul 18–20, Jul 22 & Aug 12 · 2 rooms)"
+        comfortableEur: 1550
+        luxuryEur: 3100
+        note: "4★ Luciano K Lastarria vs. 5★ The Singular / W Santiago"
+      - name: "Valparaíso (1 night: Jul 21 · 2 rooms)"
         comfortableEur: 290
         luxuryEur: 590
         note: "Hotel Fauna vs. Casa Higueras boutique mansion"
-      - name: "San Pedro de Atacama (4 nights: ~Jul 23–26 · 2 rooms)"
+      - name: "San Pedro de Atacama (4 nights: Jul 23–26 · 2 rooms)"
         comfortableEur: 1160
         luxuryEur: 2720
         note: "3★ Adobe boutique vs. 4.5–5★ Terrantai / Nayara"
-      - name: "Altiplano & Uyuni Salt Hotels (3 nights: ~Jul 27–29 · 2 rooms)"
+      - name: "Altiplano & Uyuni Salt Hotels (3 nights: Jul 27–29 · 2 rooms)"
         comfortableEur: 990
         luxuryEur: 2280
         note: "Private desert lodge + 2 nights Salt Hotel (Cristal Samaña vs. Palacio de Sal)"
-      - name: "La Paz (2 nights: ~Jul 30–31 · 2 rooms)"
-        comfortableEur: 480
-        luxuryEur: 1000
+      - name: "La Paz (3 nights: Jul 30 – Aug 1 · 2 rooms)"
+        comfortableEur: 720
+        luxuryEur: 1500
         note: "4★ Stannum Boutique vs. 5★ Atix Hotel"
-      - name: "Lake Titicaca — Isla del Sol + Puno (2 nights: ~Aug 1–2 · 2 rooms)"
+      - name: "Lake Titicaca — Isla del Sol + Puno (2 nights: Aug 2–3 · 2 rooms)"
         comfortableEur: 540
         luxuryEur: 1040
         note: "Ecolodge La Estancia + lakefront Puno hotel"
-      - name: "Sacred Valley + Aguas Calientes (2 nights: ~Aug 4–5 · 2 rooms)"
-        comfortableEur: 680
-        luxuryEur: 1720
+      - name: "Sacred Valley (2 nights) + Aguas Calientes (1 night: Aug 5–7 · 2 rooms)"
+        comfortableEur: 1020
+        luxuryEur: 2580
         note: "Sonesta Yucay + Tierra Viva vs. Tambo del Inka + Inkaterra"
-      - name: "Cusco Historic Center (5 nights: ~Aug 3 & Aug 6–9 · 2 rooms)"
+      - name: "Cusco Historic Center (5 nights: Aug 4 & Aug 8–11 · 2 rooms)"
         comfortableEur: 1500
         luxuryEur: 3600
         note: "Hilton Garden Inn / Sonesta vs. JW Marriott El Convento"
   - id: "food"
     label: "Food & Dining"
     icon: "utensils"
-    description: "23 days on ground — lively local bistros, markets & street-food tastings (minus tour-included meals)"
-    comfortableEur: 3450
-    luxuryEur: 5980
+    description: "26 days on ground — lively local bistros, markets & street-food tastings (minus tour-included meals)"
+    comfortableEur: 3900
+    luxuryEur: 6760
     items:
-      - name: "Daily family meals, markets, cafes & treats (23 days, ~€150/day comfortable vs ~€260/day luxury)"
-        comfortableEur: 3450
-        luxuryEur: 5980
+      - name: "Daily family meals, markets, cafes & treats (26 days, ~€150/day comfortable vs ~€260/day luxury)"
+        comfortableEur: 3900
+        luxuryEur: 6760
         note: "Includes ~€30/person/day casual local dining, or ~€52/person/day with 3–4 fine-dining nights (Bocanariz, Gustu, Cicciolina)"
 optionalUpgrades:
   - id: "fly-uyuni-lapaz"
@@ -171,10 +171,6 @@ optionalUpgrades:
     rationale: "Keep casual local dining daily, plus 3 unforgettable celebratory nights in Santiago, La Paz, and Cusco."
 ---
 
-## Budget Philosophy: Smart Comfort Over Blank-Check Luxury
+## Budget Philosophy: Real Booked Airfare + Smart Comfort
 
-You don't need 5-star hotels everywhere to make this trip feel extraordinary. Our **recommended sweet spot** keeps most hotels in the charming 3.5–4★ Comfortable tier while selectively splurging where it transforms the experience for a family of 5:
-
-1. **Fly Uyuni → La Paz (+€275 net):** Saves 9 hours of bumpy overnight bus sleep.
-2. **Salt Hotel & Heated Altiplano Lodge (+€1,290):** Hot showers and heated rooms when outside temperatures drop to -10°C.
-3. **Private Guides & Transfers:** With 5 travelers, private vans and guides often cost *the same or less* than 5 individual group-tour tickets — while letting you move at your family's pace.
+Our **Iberia international flights are locked in at €4,673 total (€934.53/person including checked luggage)** — right in the sweet spot for peak French summer holidays. Keeping most stays in the charming 3.5–4★ Comfortable tier while selectively upgrading the Uyuni Salt Hotel and the Uyuni → La Paz flight gives the whole family a 27-day dream trip without blank-check luxury pricing.

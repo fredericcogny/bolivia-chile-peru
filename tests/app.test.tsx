@@ -41,7 +41,7 @@ describe('Across the High Andes Web App', () => {
 
     expect(document.getElementById('brand-home-btn')).toHaveTextContent('Across the High Andes');
     expect(document.getElementById('open-pitch-btn')).toBeNull();
-    expect(screen.getByText('25-Day Timeline')).toBeInTheDocument();
+    expect(screen.getByText('27-Day Timeline')).toBeInTheDocument();
 
     // Click San Pedro de Atacama in timeline
     fireEvent.click(document.getElementById('timeline-stop-03-san-pedro-atacama')!);
@@ -57,9 +57,9 @@ describe('Across the High Andes Web App', () => {
     fireEvent.click(document.getElementById('bottom-tab-transport')!);
     expect(screen.getByText('Getting to San Pedro de Atacama')).toBeInTheDocument();
 
-    // Switch timeline to 25-day view
+    // Switch timeline to 27-day view
     fireEvent.click(document.getElementById('timeline-mode-days')!);
-    expect(document.getElementById('timeline-day-20')).toBeInTheDocument();
+    expect(document.getElementById('timeline-day-27')).toBeInTheDocument();
   });
 
   it('navigates cleanly to top-level Hotels & Stays, Logistics, Culture & History, and Budget pages', () => {

@@ -167,7 +167,7 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
         .on('click', () => onSelectStop(curr.id))
         .addTo(map);
 
-      // Alternative / Upgrade Route (e.g., Day 13 BoA Flight vs Bus, Day 17 PeruRail Train vs Coach)
+      // Alternative / Upgrade Route (e.g., Day 13 BoA Flight vs Bus, Day 18 PeruRail Train vs Coach)
       if (tr.alternativeRoute) {
         const alt = tr.alternativeRoute;
         const altPts = buildCurvedPath(prev.coordinates, curr.coordinates, 0.28);
@@ -214,7 +214,7 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
         dashArray: '5, 9',
         opacity: 0.55,
       })
-        .bindTooltip('Day 24 Return Nonstop Flight: Cusco (CUZ) → Santiago (SCL)', {
+        .bindTooltip('Day 26 Return Nonstop Flight: Cusco (CUZ) → Santiago (SCL)', {
           sticky: true,
           className: 'andes-tooltip',
         })
@@ -231,7 +231,7 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
           iconAnchor: [12, 12],
         }),
       })
-        .bindTooltip('<strong>Return Flight (Day 24)</strong><br/>LATAM Nonstop Cusco (CUZ) → Santiago (SCL)', {
+        .bindTooltip('<strong>Return Flight (Day 26 · Thu Aug 12)</strong><br/>LATAM Nonstop Cusco (CUZ) → Santiago (SCL)', {
           direction: 'top',
           offset: [0, -10],
           className: 'andes-tooltip',
@@ -393,7 +393,7 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
           </span>
           <span className="legend-item">
             <span className="legend-swatch upgrade-dashed" />
-            Upgrade Alt (Day 13 / 17)
+            Upgrade Alt (Day 13 / 18)
           </span>
         </div>
 

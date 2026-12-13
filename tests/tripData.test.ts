@@ -16,24 +16,25 @@ function expectBundledOrHttps(url: string) {
 }
 
 describe('Trip Markdown Data Integrity (trip/)', () => {
-  it('loads trip overview metadata for 25 days starting July 18 onwards', () => {
-    expect(tripData.overview.durationDays).toBe(25);
+  it('loads trip overview metadata for 27 days confirmed Jul 18 – Aug 13, 2027', () => {
+    expect(tripData.overview.durationDays).toBe(27);
     expect(tripData.overview.travelers.total).toBe(5);
     expect(tripData.overview.travelers.adults).toBe(2);
     expect(tripData.overview.travelers.teens).toBe(3);
-    expect(tripData.overview.startDate >= '2027-07-18').toBe(true);
+    expect(tripData.overview.startDate).toBe('2027-07-18');
+    expect(tripData.overview.endDate).toBe('2027-08-13');
   });
 
-  it('loads all 8 stops in sequential order with contiguous Days 1–25 and upgrade routes', () => {
+  it('loads all 8 stops in sequential order with contiguous Days 1–27 and upgrade routes', () => {
     expect(tripData.stops).toHaveLength(8);
     expect(tripData.stops.map((s) => s.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
 
     const allDays = tripData.stops.flatMap((s) => s.days);
-    expect(allDays).toHaveLength(25);
-    expect(allDays.map((d) => d.day)).toEqual(Array.from({ length: 25 }, (_, i) => i + 1));
+    expect(allDays).toHaveLength(27);
+    expect(allDays.map((d) => d.day)).toEqual(Array.from({ length: 27 }, (_, i) => i + 1));
 
     expect(allDays[0].date).toBe('2027-07-18');
-    expect(allDays[24].date).toBe('2027-08-11');
+    expect(allDays[26].date).toBe('2027-08-13');
     for (let i = 1; i < allDays.length; i++) {
       const prev = new Date(allDays[i - 1].date + 'T00:00:00Z').getTime();
       const curr = new Date(allDays[i].date + 'T00:00:00Z').getTime();
@@ -89,9 +90,9 @@ describe('Trip Markdown Data Integrity (trip/)', () => {
     }
   });
 
-  it('verifies hotel nights match the 23 ground nights and budget categories reconcile accurately', () => {
+  it('verifies hotel nights match the 26 ground nights and budget categories reconcile accurately', () => {
     const hotelNights = tripData.hotels.stays.reduce((sum, s) => sum + s.nights, 0);
-    expect(hotelNights).toBe(23);
+    expect(hotelNights).toBe(26);
 
     const hotelsComfTotal = tripData.hotels.stays.reduce((sum, s) => sum + s.comfortable.totalEur, 0);
     const hotelsLuxTotal = tripData.hotels.stays.reduce((sum, s) => sum + s.luxury.totalEur, 0);

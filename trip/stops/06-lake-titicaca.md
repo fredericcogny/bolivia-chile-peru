@@ -6,12 +6,12 @@ region: "Copacabana (Bolivia) → Puno (Peru)"
 country: "Bolivia → Peru"
 tagline: "Car-free sacred island sunsets at 3,812 m, azure highland waters & crossing into Peru"
 planetId: "lost-empire"
-dayStart: 15
-dayEnd: 17
-dateStart: "2027-08-01"
-dateEnd: "2027-08-03"
+dayStart: 16
+dayEnd: 18
+dateStart: "2027-08-02"
+dateEnd: "2027-08-04"
 nights: 3
-extraNightsNote: "Night 15 on Isla del Sol (Jul 21), Night 16 in Puno (Jul 22), and Night 17 arriving in Cusco (Jul 23)."
+extraNightsNote: "Night 16 on Isla del Sol (Mon, Aug 2), Night 17 in Puno (Tue, Aug 3), and Night 18 arriving in Cusco (Wed, Aug 4)."
 coordinates: [-16.0172, -69.1778]
 altitudeM: 3812
 maxAltitudeM: 4335
@@ -25,7 +25,7 @@ transportFromPrev:
 vibes: ["chill", "culture", "photography", "wildlife"]
 familyPitch:
   teens: "No cars, no roads — just donkeys carrying bags up ancient Inca stone stairways to our cliffside cabins on Isla del Sol, kayaking on the world's highest lake, and candlelit wood-fired dinner under the stars!"
-  parents: "Slowing down from the rushed 2-day sprint into a serene 3-day crossing gives everyone a deep breath on Lake Titicaca, smooth assisted border formalities, and an unhurried scenic journey to Cusco."
+  parents: "Slowing down from the rushed 2-day sprint into a serene 3-day crossing gives everyone a deep breath on Lake Titicaca, smooth assisted border formalities, and an unhurried post-Fiestas Patrias arrival in Cusco."
 photos:
   - category: "landscape"
     url: "images/06-lake-titicaca-01.jpg"
@@ -40,16 +40,16 @@ photos:
     caption: "Crisp fresh Lake Titicaca trout (*trucha a la plancha*) served lakeside overlooking Copacabana harbor."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
-  - day: 15
-    date: "2027-08-01"
-    weekday: "Sun"
+  - day: 16
+    date: "2027-08-02"
+    weekday: "Mon"
     title: "Cordillera Real Drive & Sunset on Car-Free Isla del Sol"
     summary: "Leave La Paz along the glittering snowy wall of the Cordillera Real, cross the Strait of Tiquina by tiny wooden passenger ferry, and board a private motorboat from Copacabana to Isla del Sol. Climb the stone Inca steps (donkeys carry the bags!) to our solar-heated eco-lodge for an unforgettable crimson sunset."
     highlights: ["Tiquina Strait ferry crossing", "Private boat across sapphire Lake Titicaca", "Climb Yumani's Inca Stairway to our hilltop eco-lodge", "Candlelit trout & pasta dinner under pure starlight"]
     overnight: "Isla del Sol (Ecolodge La Estancia)"
-  - day: 16
-    date: "2027-08-02"
-    weekday: "Mon"
+  - day: 17
+    date: "2027-08-03"
+    weekday: "Tue"
     title: "Island Sunrise, Kayaking & Crossing the Border into Peru"
     summary: "Wake to sunrise lighting up the 6,000 m Cordillera Real peaks across the water. Hike to the Pilkokaina Sun Temple ruins (or paddle kayaks in the calm morning cove), boat back to Copacabana for lakeside lunch, and cross smoothly through the Kasani border into Peru to unwind at our lakefront hotel in Puno."
     highlights: ["Sunrise over the Cordillera Real from Isla del Sol", "Pilkokaina Inca ruins & optional morning kayaking", "Smooth assisted Kasani border crossing into Peru", "Relaxed lakefront evening in Puno"]
@@ -61,9 +61,9 @@ days:
       - id: "titicaca-uros"
         label: "Sunset Visit to Uros Floating Reed Islands (near Puno)"
         note: "Step onto man-made islands woven entirely out of floating totora reeds!"
-  - day: 17
-    date: "2027-08-03"
-    weekday: "Tue"
+  - day: 18
+    date: "2027-08-04"
+    weekday: "Wed"
     title: "Ruta del Sol — Scenic Altiplano Journey to Cusco"
     summary: "Turn the transfer from Puno to Cusco into a curated cultural road trip along the legendary Ruta del Sol (or upgrade to the PeruRail Titicaca luxury panoramic train!). Stop at Pukará's pre-Inca museum, snap family photos at La Raya Pass (4,335 m), walk the colossal mud-brick columns of Raqchi, and visit baroque Andahuaylillas before rolling into Cusco."
     highlights: ["La Raya mountain pass (4,335 m) — the divide between Altiplano & Amazon watershed", "Raqchi Temple of Wiracocha (massive Inca granaries)", "Andahuaylillas church ('Sistine Chapel of the Andes')", "Evening arrival in historic Cusco (3,399 m)"]
@@ -102,4 +102,4 @@ culture:
 
 After the dramatic canyons of La Paz, **Lake Titicaca** feels like stepping into another century. The air is thin and crystal-clear, the water is a surreal Mediterranean cobalt, and the white summits of the **Cordillera Real** gleam across the horizon like floating icebergs.
 
-Sleeping **one peaceful night on car-free Isla del Sol** is the hidden gem that transforms our 25-day itinerary: once the afternoon day-trip boats depart back to Copacabana, the island falls totally silent except for waves lapping the cove and wind whistling through eucalyptus groves.
+Sleeping **one peaceful night on car-free Isla del Sol** is the hidden gem that transforms our 27-day itinerary: once the afternoon day-trip boats depart back to Copacabana, the island falls totally silent except for waves lapping the cove and wind whistling through eucalyptus groves.

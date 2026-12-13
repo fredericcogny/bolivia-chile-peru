@@ -11,7 +11,7 @@ dayEnd: 5
 dateStart: "2027-07-21"
 dateEnd: "2027-07-22"
 nights: 2
-extraNightsNote: "1 night in Valparaíso (Jul 10) + 1 night back in Santiago (Jul 11) for an effortless morning flight to Atacama."
+extraNightsNote: "1 night in Valparaíso (Wed, Jul 21) + 1 night back in Santiago (Thu, Jul 22) for an effortless morning flight to Atacama."
 coordinates: [-33.0472, -71.6127]
 altitudeM: 20
 maxAltitudeM: 120
@@ -81,4 +81,4 @@ culture:
 
 Before climbing five kilometers into the sky, we drop straight to **sea level** on the Pacific Ocean. **Valparaíso** feels like someone tipped a box of oil pastels over San Francisco and Lisbon combined: 42 steep hills stitched together by winding tiled stairways, murals that span entire apartment blocks, and century-old wooden funiculars.
 
-Pair a Saturday wandering Cerro Alegre's street art with a Sunday morning carving down the **Concón dunes** on sandboards above the Pacific surf, and the teenagers will already be hooked on the trip before we even board the plane to the desert.
+Pair a Wednesday wandering Cerro Alegre's street art with a Thursday morning carving down the **Concón dunes** on sandboards above the Pacific surf, and the teenagers will already be hooked on the trip before we even board the plane to the desert.

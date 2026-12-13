@@ -4,14 +4,14 @@ order: 8
 name: "Cusco, Rainbow Mountain & Farewell"
 region: "Imperial Inca Capital → Safe Return via Santiago"
 country: "Peru → Chile"
-tagline: "Inca stone alleys, chocolate workshops, Rainbow Mountain, Fiestas Patrias & a stress-free Santiago finale"
+tagline: "Inca stone alleys, chocolate workshops, Palcoyo Rainbow Mountain & a stress-free Santiago finale"
 planetId: "lost-empire"
-dayStart: 21
-dayEnd: 25
-dateStart: "2027-08-07"
-dateEnd: "2027-08-11"
+dayStart: 23
+dayEnd: 27
+dateStart: "2027-08-09"
+dateEnd: "2027-08-13"
 nights: 5
-extraNightsNote: "Nights 21–23 in Cusco (Jul 27, 28, 29), Night 24 farewell buffer in Santiago (Jul 30), Night 25 overnight flight home (Jul 31)."
+extraNightsNote: "Nights 23–25 in Cusco (Aug 9–11), Night 26 farewell buffer in Santiago (Aug 12), Night 27 overnight Iberia flight home (Aug 13 → Lyon Aug 14)."
 coordinates: [-13.5319, -71.9675]
 altitudeM: 3399
 maxAltitudeM: 4900
@@ -24,8 +24,8 @@ transportFromPrev:
   distanceKm: 75
 vibes: ["food", "adventure", "culture", "photography", "chill"]
 familyPitch:
-  teens: "Make your own Peruvian bean-to-bar chocolate, run an exotic-fruit tasting challenge at San Pedro Market, hike psychedelic Palcoyo Rainbow Mountain, raft the Urubamba River, and experience Peru's vibrant Fiestas Patrias parades!"
-  parents: "Three rich, flexible days in South America's most charismatic historic city — world-class Peruvian cuisine, artisan alleys in San Blas, AND a stress-free final night in Santiago protecting our flight home to Lyon."
+  teens: "Make your own Peruvian bean-to-bar chocolate, run an exotic-fruit tasting challenge at San Pedro Market, hike psychedelic Palcoyo Rainbow Mountain, and raft the Urubamba River under crisp August blue skies!"
+  parents: "Three rich, flexible days in South America's most charismatic historic city — world-class Peruvian cuisine, artisan alleys in San Blas, AND a mandatory calm buffer night in Santiago ahead of our 10:40 AM Iberia flight home."
 photos:
   - category: "landscape"
     url: "images/08-cusco-01.jpg"
@@ -44,9 +44,9 @@ photos:
     caption: "Peru's beloved Lomo Saltado — wok-seared beef strips with tomatoes, red onions, crispy fries, and jasmine rice."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
-  - day: 21
-    date: "2027-08-07"
-    weekday: "Sat"
+  - day: 23
+    date: "2027-08-09"
+    weekday: "Mon"
     title: "Imperial Cusco, San Pedro Market & Chocolate Workshop"
     summary: "Explore Cusco's magical blend of Inca stone walls and Spanish colonial courtyards: the colossal zigzag stones of Sacsayhuamán, golden Qorikancha (Temple of the Sun), bohemian San Blas alleys, an exotic-fruit tasting challenge at San Pedro Market, and an afternoon family bean-to-bar chocolate or Peruvian cooking workshop!"
     highlights: ["Sacsayhuamán megalithic fortress & Qorikancha Temple of the Sun", "San Pedro Market exotic fruit challenge (chirimoya, lúcuma, granadilla)", "Family Peruvian Chocolate Workshop (ChocoMuseo) or Cooking Class", "Dinner at Morena Peruvian Kitchen"]
@@ -58,12 +58,12 @@ days:
       - id: "cusco-cooking"
         label: "Family Peruvian Cooking Class (Market + Ceviche & Lomo Saltado)"
         note: "Hands-on market shopping followed by cooking a 3-course Peruvian feast together."
-  - day: 22
-    date: "2027-08-08"
-    weekday: "Sun"
-    title: "Palcoyo Rainbow Mountain & Fiestas Patrias Festivities"
-    summary: "Celebrate Peru's Independence Day (*Fiestas Patrias*) with an unforgettable excursion to **Palcoyo** — the serene, crowd-free cousin of Vinicunca! A gentle 45-minute ridge walk (4,900 m — completely doable now that we're fully acclimatized!) reveals three striped rainbow peaks, a surreal Stone Forest, and herds of alpacas. Return for festive music and parades on Plaza de Armas!"
-    highlights: ["Palcoyo Rainbow Mountain (3 colorful ridges + Stone Forest, gentler trail)", "Herds of alpacas with Ausangate glacier towering behind", "Peru Independence Day (Fiestas Patrias) parades & lights in Cusco", "Celebratory family dinner at Cicciolina"]
+  - day: 24
+    date: "2027-08-10"
+    weekday: "Tue"
+    title: "Palcoyo Rainbow Mountain (or Humantay Glacial Lake)"
+    summary: "Head into the dazzling southern Andes for **Palcoyo** — the serene, crowd-free cousin of Vinicunca! A gentle 45-minute ridge walk (4,900 m — completely doable now that we're fully acclimatized!) reveals three mineral-striped rainbow peaks, a surreal Stone Forest, and herds of alpacas framed by Ausangate glacier."
+    highlights: ["Palcoyo Rainbow Mountain (3 colorful ridges + Stone Forest, gentler trail)", "Herds of alpacas with snow-clad Ausangate glacier towering behind", "Crisp August dry-season skies & crowd-free viewpoints", "Celebratory family dinner at Cicciolina"]
     overnight: "Cusco (Historic Center)"
     optionalChoices:
       - id: "cusco-palcoyo"
@@ -72,43 +72,40 @@ days:
       - id: "cusco-humantay"
         label: "Turquoise Humantay Glacial Lake Hike"
         note: "Stunning emerald glacial lagoon tucked beneath snow-clad Mount Salkantay (4,200 m)."
-  - day: 23
-    date: "2027-08-09"
-    weekday: "Mon"
+  - day: 25
+    date: "2027-08-11"
+    weekday: "Wed"
     title: "Choose-Your-Adventure Day — Rafting, Ziplining or San Blas"
-    summary: "Our golden flex day! Choose high-adrenaline fun — Class II–III family white-water rafting on the Urubamba River or soaring across the Sacred Valley on a Via Ferrata & zipline course — or keep it relaxed with café hopping, alpaca-sweater shopping in San Blas, and packing up our Andean treasures."
-    highlights: ["Optional family white-water rafting on the Urubamba River", "Optional Sacred Valley ziplining & Via Ferrata", "Last souvenir hunt in bohemian San Blas & farewell Cusco pisco/mocktail toast"]
+    summary: "Our golden flex day! Choose high-adrenaline fun — Class II–III family white-water rafting on the Urubamba River or exploring Cusco's hidden artisan workshops — or keep it relaxed with café hopping, alpaca-sweater shopping in San Blas, and packing up our Andean treasures."
+    highlights: ["Optional family white-water rafting on the Urubamba River", "Last souvenir & alpaca-sweater hunt in bohemian San Blas", "Farewell Cusco pisco/mocktail toast on Plaza de Armas"]
     overnight: "Cusco (Historic Center)"
     optionalChoices:
       - id: "cusco-rafting"
         label: "Urubamba River Family White-Water Rafting (Class II–III)"
         note: "Exciting, safe splashes with professional river guides, wetsuits & riverside lunch."
-      - id: "cusco-zipline"
-        label: "Sacred Valley Ziplining & Via Ferrata"
-        note: "Fly across 7 canyon cables high above the Urubamba valley!"
       - id: "cusco-chill"
-        label: "Slow Cusco Café & Alpaca Boutique Day"
+        label: "Slow Cusco Café, Museums & Alpaca Boutique Day"
         note: "Recharge batteries, journal, and enjoy relaxed shopping in San Blas."
-  - day: 24
-    date: "2027-08-10"
-    weekday: "Tue"
+  - day: 26
+    date: "2027-08-12"
+    weekday: "Thu"
     title: "Nonstop Flight Cusco → Santiago & Farewell Chilean Dinner"
-    summary: "Board the late-morning LATAM nonstop flight from Cusco back to Santiago (11:30 AM – 3:55 PM). Having this dedicated buffer night in Santiago removes 100% of connection stress from Andean winter flight schedules — and gives us one last joyful farewell dinner with friends in Chile!"
-    highlights: ["Nonstop flight CUZ → SCL across the entire Andes spine", "Zero-stress 24-hour buffer before transatlantic flight", "Farewell Chilean dinner with friends in Santiago"]
+    summary: "Board the LATAM nonstop flight from Cusco back to Santiago across the entire spine of the Andes. Because our Iberia flight home departs tomorrow morning at 10:40 AM, this dedicated Santiago night is both mandatory and wonderful — zero connection stress and one final joyful farewell dinner with friends in Chile!"
+    highlights: ["Nonstop flight CUZ → SCL across the entire Andes spine", "Mandatory zero-stress buffer before tomorrow's 10:40 AM Iberia flight", "Farewell Chilean dinner with friends in Santiago"]
     overnight: "Santiago (Farewell Buffer Night)"
-  - day: 25
-    date: "2027-08-11"
-    weekday: "Wed"
-    title: "Final Morning in Santiago & Overnight Return to Lyon"
-    summary: "Sleep in, grab last-minute Chilean pastries or wine, and head to SCL airport for the evening Iberia flight via Madrid — touching down back in Lyon on Sunday morning, August 1, 2027 with thousands of photos and stories for life."
-    highlights: ["Relaxed final morning & souvenir packing in Santiago", "Evening Iberia flight SCL → MAD → LYS", "Arrive home in Lyon Sunday morning, August 1, 2027"]
-    overnight: "In flight (Iberia — arrives Lyon Aug 1)"
+  - day: 27
+    date: "2027-08-13"
+    weekday: "Fri"
+    title: "Confirmed Iberia Return Home (IB0118/IB1179 · SCL → MAD → LYS)"
+    summary: "Morning transfer to Santiago Airport Terminal 2 for our confirmed 10:40 AM Iberia flight IB0118 to Madrid (lands Sat Aug 14 at 05:20), connecting seamlessly to IB1179 (MAD 10:00 → LYS 11:50) — touching down back in Lyon on Saturday morning, August 14, 2027 with thousands of photos and stories for life!"
+    highlights: ["Confirmed Iberia IB0118 (SCL T2 10:40 → MAD 05:20 +1)", "Seamless connection IB1179 (MAD T4 10:00 → LYS T1 11:50)", "Arrive home in Lyon Saturday morning, August 14, 2027"]
+    overnight: "In flight (Iberia — lands Lyon Sat Aug 14, 11:50)"
 culture:
   history: "**Qosqo** ('Navel of the World' in Quechua) was the glittering capital of the **Inca Empire (Tawantinsuyu)**, laid out in the shape of a sacred puma with **Sacsayhuamán** as its toothed head and **Plaza de Armas** as its heart. When the Spanish arrived in 1533, they built baroque churches directly atop indestructible Inca stone foundations."
   funFacts:
     - "Look for the famous **Twelve-Angled Stone** on Hatun Rumiyoc street — a single interlocking granite block carved with 12 exact corners that has survived centuries of earthquakes without mortar."
     - "Peru is home to over **3,800 varieties of native potatoes** (purple, pink, yellow, striped!) and **50+ types of corn** — the Incas literally engineered freeze-dried potatoes (*chuño*) for mountain expeditions."
-    - "July 28–29 is **Fiestas Patrias**, Peru's joyous Independence Day celebration — expect red-and-white flags on every balcony, brass bands, folk dancers, and festive street energy!"
+    - "August is **Pachamama Raymi** (Mother Earth month) in the Peruvian Andes — crisp, crystal-clear dry-season skies after the late-July *Fiestas Patrias* holiday rush, with traditional offerings of coca leaves and flowers to the mountains."
   typicalFoods:
     - name: "Lomo Saltado"
       description: "Peru's iconic Chinese-Peruvian (*Chifa*) fusion classic: smoky wok-seared beef strips with soy, vinegar, tomatoes, red onions, crispy fries, and steamed rice."
@@ -130,4 +127,4 @@ culture:
 
 Few cities on the planet blend history, energy, food, and mountain grandeur like **Cusco**. Every narrow cobblestone street pairs 500-year-old interlocking **Inca monoliths** with turquoise colonial balconies, lively cafés, and warm-hearted artisans.
 
-Ending our Peru chapter right during **Fiestas Patrias** (July 28) with **Palcoyo Rainbow Mountain**, a hands-on **Peruvian chocolate workshop**, and an optional white-water rafting finale — followed by a calm **buffer night back in Santiago** — closes the circle of our 25-day Andean adventure in unforgettable style.
+Arriving in early **August** brings peak dry-season sunshine right after Peru's late-July holiday crowds fade — wrapping up our 27-day Andean adventure with **Palcoyo Rainbow Mountain**, a hands-on **Peruvian chocolate workshop**, optional rafting, and a calm **farewell night in Santiago** ahead of our confirmed Iberia flight home.

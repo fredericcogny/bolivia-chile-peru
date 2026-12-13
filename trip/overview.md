@@ -1,13 +1,13 @@
 ---
 title: "Across the High Andes"
-subtitle: "A 25-Day Family Expedition Through Chile, Bolivia & Peru"
-windowLabel: "Late July – Mid-August 2027 · Flexible from Jul 18 (Sample: Jul 18 – Aug 11)"
-flexibilityNote: "Flexible departure from July 18, 2027 onwards — exact weekday flexible."
+subtitle: "A 27-Day Family Expedition Through Chile, Bolivia & Peru"
+windowLabel: "July 18 – August 13, 2027 (Iberia Booked · Landing Lyon Aug 14)"
+flexibilityNote: "Transatlantic flights confirmed on Iberia (IB1186/IB0113 out Jul 18 · IB0118/IB1179 back Aug 13)."
 startDate: "2027-07-18"
-endDate: "2027-08-11"
-durationDays: 25
-groundNights: 23
-flightNights: 2
+endDate: "2027-08-13"
+durationDays: 27
+groundNights: 26
+flightNights: 1
 originCity: "Lyon, France (LYS)"
 countries:
   - Chile
@@ -28,23 +28,23 @@ travelers:
       detail: "Age 12–13 — sandboarding, salt flats & llamas"
 stats:
   - label: "Duration"
-    value: "25 Days"
-    detail: "23 nights on ground + 2 overnight flights"
+    value: "27 Days"
+    detail: "26 nights on ground + 1 overnight flight home"
   - label: "Countries"
     value: "3 Nations"
     detail: "Chile · Bolivia · Peru"
   - label: "Peak Elevation"
     value: "5,000 m"
     detail: "Gradual step-up from Pacific sea level"
-  - label: "Travelers"
-    value: "Family of 5"
-    detail: "Private 4x4s, curated lodges & teen-tested thrills"
+  - label: "Flights"
+    value: "Booked ✓"
+    detail: "Iberia LYS ↔ SCL (Jul 18 – Aug 13)"
 planets:
   - id: "pacific-foothills"
     numeral: "I"
     title: "Pacific Cliffs & Andean Foothills"
     places: "Santiago & Valparaíso"
-    hook: "Colorful street-art hills, century-old wooden funiculars, sandboarding over the Pacific, and dinner with friends beneath snow-dusted peaks."
+    hook: "Colorful street-art hills, century-old wooden funiculars, sandboarding over the Pacific, Cajón del Maipo glaciers, and dinner with friends beneath snow-dusted peaks."
     stops: ["01-santiago", "02-valparaiso"]
   - id: "red-mars"
     numeral: "II"
@@ -56,24 +56,18 @@ planets:
     numeral: "III"
     title: "The Infinite Salt Mirror & Sky City"
     places: "Salar de Uyuni & La Paz"
-    hook: "A 3-day 4x4 crossing past crimson flamingo lagoons to sleeping inside a hotel built of salt, followed by riding aerial cable cars over a canyon metropolis."
+    hook: "A 3-day 4x4 crossing past crimson flamingo lagoons to sleeping inside a hotel built of salt, followed by riding aerial cable cars and Sunday culture in La Paz."
     stops: ["04-uyuni-expedition", "05-la-paz"]
   - id: "lost-empire"
     numeral: "IV"
     title: "Sacred Waters & The Lost Inca Empire"
     places: "Lake Titicaca, Sacred Valley & Cusco"
-    hook: "Car-free island sunsets at 3,812 m, quad-biking past Inca salt terraces, sunrise over Machu Picchu, and rainbow mountains in Peru."
+    hook: "Car-free island sunsets at 3,812 m, two unhurried nights in the Sacred Valley with quad-biking & ziplining, sunrise over Machu Picchu, and Rainbow Mountain."
     stops: ["06-lake-titicaca", "07-sacred-valley-machu-picchu", "08-cusco"]
 ---
 
-# Why This Trip, Why July 2027?
+# Why This Trip, Why July–August 2027?
 
-Every few years there is a rare window where a family can pull off a truly mythic journey together. In **July 2027**, our three daughters will be **13, 15, and 17** — old enough to handle high-altitude 4x4 expeditions, desert sandboarding, e-biking, and ancient mountain trails, while still sharing the thrill of discovering the world as one crew.
+With our **Iberia transatlantic flights booked and confirmed** (landing in Santiago on **Sunday evening, July 18** and flying back on **Friday morning, August 13**), we have **26 full nights on the ground** across Chile, Bolivia, and Peru.
 
-Rather than racing through the Andes in three breathless weeks, this **25-day itinerary** builds in smart altitude acclimatization, warm comfort anchors (including two nights in a real Bolivian Salt Hotel and a 1-hour flight that replaces an exhausting overnight bus), car-free island sunsets on Lake Titicaca, and a stress-free farewell night in Santiago before flying back to Lyon.
-
-## How to Use This Expedition Book
-
-- **Explore the Interactive Map:** Click any stop on the map or any day in the timeline to inspect routes, elevation jumps, photography, and daily plans.
-- **Vote on Optional Adventures:** Each family member can star favorite activities (like *Palcoyo vs. Humantay*, *Rafting vs. Quads*, or *Salt Hotel upgrades*) to co-create the final schedule.
-- **Edit Anything in Markdown:** Every detail lives in clean Markdown files under `trip/` — edit a hotel, swap a restaurant, or tweak a budget line and the whole app updates automatically.
+Those extra days over a standard 3-week rush let us travel at a genuinely comfortable family pace: real hotel beds on Night 1 in Santiago, an extra Andes day (**Cajón del Maipo or snow at Farellones**), a **3rd night in La Paz** landing cleanly on Sunday (Tiwanaku + optional Cholitas Wrestling!), **2 full nights in the warm Sacred Valley** before Machu Picchu, and a stress-free final night in Santiago ahead of our 10:40 AM flight home.
