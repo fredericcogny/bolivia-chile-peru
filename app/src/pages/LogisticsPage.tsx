@@ -131,8 +131,67 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
             ))}
           </div>
 
+          {data.flights.routingComparison && data.flights.routingComparison.length > 0 && (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              <div>
+                <span className="kicker">Return Ticket Strategy · Family of 5 Comparison</span>
+                <h3 style={{ margin: '4px 0 0', fontSize: '1.22rem' }}>
+                  Open-Jaw (Lima / Cusco) vs. Round-Trip via Santiago
+                </h3>
+              </div>
+
+              <div className="editorial-grid-3">
+                {data.flights.routingComparison.map((opt) => (
+                  <article
+                    key={opt.id}
+                    className="editorial-card"
+                    style={{
+                      background: opt.id === 'open-jaw-lim' ? 'rgba(59, 130, 246, 0.1)' : 'var(--bg-paper)',
+                      borderColor: opt.id === 'open-jaw-lim' ? '#3b82f6' : 'var(--border-hairline)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 8,
+                    }}
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
+                      <span className={`tag-inline ${opt.id === 'open-jaw-lim' ? 'terracotta' : 'sage'}`}>
+                        {opt.badge}
+                      </span>
+                    </div>
+                    <h4 style={{ margin: '2px 0 0', fontSize: '0.94rem', lineHeight: 1.35 }}>{opt.title}</h4>
+                    <div>
+                      <div className="serif-title" style={{ fontSize: '1.35rem', color: '#93c5fd' }}>
+                        {opt.flightTotalRangeEur}
+                      </div>
+                      <div className="mono" style={{ fontSize: '0.74rem', color: 'var(--ink-muted)' }}>
+                        {opt.perPersonRangeEur} · {opt.deltaVsBaseline}
+                      </div>
+                    </div>
+                    <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--ink-primary)' }}>
+                      <strong style={{ color: '#60a5fa' }}>Pros:</strong> {opt.pros}
+                    </p>
+                    <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--ink-secondary)' }}>
+                      <strong>Trade-off:</strong> {opt.cons}
+                    </p>
+                    <div
+                      style={{
+                        marginTop: 'auto',
+                        paddingTop: 8,
+                        borderTop: '1px dashed var(--border-hairline)',
+                        fontSize: '0.75rem',
+                        color: 'var(--ink-muted)',
+                      }}
+                    >
+                      {opt.bufferNightNote}
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+          )}
+
           <div className="editorial-card" style={{ background: 'var(--bg-paper)' }}>
-            <span className="kicker">Smart Alternative to Check</span>
+            <span className="kicker">How Airline Open-Jaw Fares Work</span>
             <h3>{data.flights.alternativeOption.title}</h3>
             <p style={{ margin: 0, color: 'var(--ink-secondary)' }}>{data.flights.alternativeOption.summary}</p>
           </div>

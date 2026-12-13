@@ -8,8 +8,8 @@ tagline: "Car-free sacred island sunsets at 3,812 m, azure highland waters & cro
 planetId: "lost-empire"
 dayStart: 15
 dayEnd: 17
-dateStart: "2027-07-26"
-dateEnd: "2027-07-28"
+dateStart: "2027-08-01"
+dateEnd: "2027-08-03"
 nights: 3
 extraNightsNote: "Night 15 on Isla del Sol (Jul 21), Night 16 in Puno (Jul 22), and Night 17 arriving in Cusco (Jul 23)."
 coordinates: [-16.0172, -69.1778]
@@ -41,15 +41,15 @@ photos:
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
   - day: 15
-    date: "2027-07-26"
-    weekday: "Mon"
+    date: "2027-08-01"
+    weekday: "Sun"
     title: "Cordillera Real Drive & Sunset on Car-Free Isla del Sol"
     summary: "Leave La Paz along the glittering snowy wall of the Cordillera Real, cross the Strait of Tiquina by tiny wooden passenger ferry, and board a private motorboat from Copacabana to Isla del Sol. Climb the stone Inca steps (donkeys carry the bags!) to our solar-heated eco-lodge for an unforgettable crimson sunset."
     highlights: ["Tiquina Strait ferry crossing", "Private boat across sapphire Lake Titicaca", "Climb Yumani's Inca Stairway to our hilltop eco-lodge", "Candlelit trout & pasta dinner under pure starlight"]
     overnight: "Isla del Sol (Ecolodge La Estancia)"
   - day: 16
-    date: "2027-07-27"
-    weekday: "Tue"
+    date: "2027-08-02"
+    weekday: "Mon"
     title: "Island Sunrise, Kayaking & Crossing the Border into Peru"
     summary: "Wake to sunrise lighting up the 6,000 m Cordillera Real peaks across the water. Hike to the Pilkokaina Sun Temple ruins (or paddle kayaks in the calm morning cove), boat back to Copacabana for lakeside lunch, and cross smoothly through the Kasani border into Peru to unwind at our lakefront hotel in Puno."
     highlights: ["Sunrise over the Cordillera Real from Isla del Sol", "Pilkokaina Inca ruins & optional morning kayaking", "Smooth assisted Kasani border crossing into Peru", "Relaxed lakefront evening in Puno"]
@@ -62,8 +62,8 @@ days:
         label: "Sunset Visit to Uros Floating Reed Islands (near Puno)"
         note: "Step onto man-made islands woven entirely out of floating totora reeds!"
   - day: 17
-    date: "2027-07-28"
-    weekday: "Wed"
+    date: "2027-08-03"
+    weekday: "Tue"
     title: "Ruta del Sol — Scenic Altiplano Journey to Cusco"
     summary: "Turn the transfer from Puno to Cusco into a curated cultural road trip along the legendary Ruta del Sol (or upgrade to the PeruRail Titicaca luxury panoramic train!). Stop at Pukará's pre-Inca museum, snap family photos at La Raya Pass (4,335 m), walk the colossal mud-brick columns of Raqchi, and visit baroque Andahuaylillas before rolling into Cusco."
     highlights: ["La Raya mountain pass (4,335 m) — the divide between Altiplano & Amazon watershed", "Raqchi Temple of Wiracocha (massive Inca granaries)", "Andahuaylillas church ('Sistine Chapel of the Andes')", "Evening arrival in historic Cusco (3,399 m)"]

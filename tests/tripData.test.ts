@@ -16,12 +16,12 @@ function expectBundledOrHttps(url: string) {
 }
 
 describe('Trip Markdown Data Integrity (trip/)', () => {
-  it('loads trip overview metadata for 25 days starting mid-July (not before July 11)', () => {
+  it('loads trip overview metadata for 25 days starting July 18 onwards', () => {
     expect(tripData.overview.durationDays).toBe(25);
     expect(tripData.overview.travelers.total).toBe(5);
     expect(tripData.overview.travelers.adults).toBe(2);
     expect(tripData.overview.travelers.teens).toBe(3);
-    expect(tripData.overview.startDate >= '2027-07-11').toBe(true);
+    expect(tripData.overview.startDate >= '2027-07-18').toBe(true);
   });
 
   it('loads all 8 stops in sequential order with contiguous Days 1–25 and upgrade routes', () => {
@@ -32,8 +32,8 @@ describe('Trip Markdown Data Integrity (trip/)', () => {
     expect(allDays).toHaveLength(25);
     expect(allDays.map((d) => d.day)).toEqual(Array.from({ length: 25 }, (_, i) => i + 1));
 
-    expect(allDays[0].date).toBe('2027-07-12');
-    expect(allDays[24].date).toBe('2027-08-05');
+    expect(allDays[0].date).toBe('2027-07-18');
+    expect(allDays[24].date).toBe('2027-08-11');
     for (let i = 1; i < allDays.length; i++) {
       const prev = new Date(allDays[i - 1].date + 'T00:00:00Z').getTime();
       const curr = new Date(allDays[i].date + 'T00:00:00Z').getTime();

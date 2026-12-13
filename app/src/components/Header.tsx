@@ -28,7 +28,7 @@ export function Header({ overview, activeTab, onSelectTab }: HeaderProps) {
           onClick={() => onSelectTab('map')}
         >
           <span className="brand-eyebrow">
-            {overview.countries.join(' · ')} · Mid-July 2027 (Flexible)
+            {overview.countries.join(' · ')} · Jul 18+ 2027 (Flexible)
           </span>
           <span className="brand-title">{overview.title}</span>
         </button>

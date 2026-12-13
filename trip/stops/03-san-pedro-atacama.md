@@ -8,8 +8,8 @@ tagline: "Planet Mars canyons, zero-gravity salt lagoons, steaming geysers & the
 planetId: "red-mars"
 dayStart: 6
 dayEnd: 9
-dateStart: "2027-07-17"
-dateEnd: "2027-07-20"
+dateStart: "2027-07-23"
+dateEnd: "2027-07-26"
 nights: 4
 coordinates: [-22.9087, -68.1997]
 altitudeM: 2400
@@ -44,15 +44,15 @@ photos:
     credit: "Diego Delso, Wikimedia Commons (CC BY-SA 4.0)"
 days:
   - day: 6
-    date: "2027-07-17"
-    weekday: "Sat"
+    date: "2027-07-23"
+    weekday: "Fri"
     title: "Fly to the Atacama & Valle de la Luna Sunset"
     summary: "Morning nonstop flight from Santiago to Calama, then drive across the Martian Cordillera de la Sal into adobe-walled San Pedro de Atacama (2,400 m). Spend late afternoon exploring Valle de la Luna's salt sculptures as the Licancabur volcano turns rose-gold."
     highlights: ["Nonstop flight SCL → CJC & scenic desert transfer", "Settle into San Pedro's dusty adobe oasis", "Valle de la Luna salt amphitheater & sunset ridge"]
     overnight: "San Pedro de Atacama"
   - day: 7
-    date: "2027-07-18"
-    weekday: "Sun"
+    date: "2027-07-24"
+    weekday: "Sat"
     title: "E-Biking Red Canyons, Salt Floating & Milky Way Stargazing"
     summary: "Active desert adventure day! Morning e-bike ride past the 12th-century Pukará de Quitor fortress into the twisting red cliffs of Garganta del Diablo (plus optional sandboarding in Valle de la Muerte). Afternoon zero-gravity float in hypersaline Laguna Cejar, then a private astronomy tour beneath the Southern Milky Way."
     highlights: ["E-bike adventure to Pukará de Quitor & Garganta del Diablo", "Effortless Dead-Sea-style float in Laguna Cejar", "Private telescope stargazing + hot chocolate under the Milky Way"]
@@ -65,15 +65,15 @@ days:
         label: "Hidden Turquoise Lagoons of Baltinache"
         note: "Seven crystal-clear salt pools in the middle of the flat white salt crust (fewer crowds than Cejar)."
   - day: 8
-    date: "2027-07-19"
-    weekday: "Mon"
+    date: "2027-07-25"
+    weekday: "Sun"
     title: "High-Altitude Acclimatization — Piedras Rojas & Miscanti Lagoons"
     summary: "Our strategic 'climb high, sleep low' day before Bolivia! Ascend into the Andean highlands (4,200 m) to walk beside crimson volcanic stones at Piedras Rojas, deep-blue Miscanti & Miñiques lagoons, wild vicuñas, and pink flamingos at Laguna Chaxa — then return to sleep comfortably at 2,400 m."
     highlights: ["Flamingos at Salar de Atacama (Laguna Chaxa)", "Piedras Rojas red-rock salt flat", "Altiplanic Lagoons Miscanti & Miñiques (4,200 m)", "Smart altitude conditioning before crossing into Bolivia"]
     overnight: "San Pedro de Atacama"
   - day: 9
-    date: "2027-07-20"
-    weekday: "Tue"
+    date: "2027-07-26"
+    weekday: "Mon"
     title: "El Tatio Sunrise Geysers & Slow Desert Afternoon"
     summary: "Early thermal-layered departure to watch 80+ steaming geysers erupt at sunrise in freezing crisp mountain air (4,320 m), spotting wild Andean foxes and vicuñas on the drive down. Enjoy a leisurely afternoon of rica-rica ice cream, artisan crafts, and packing daypacks for tomorrow's 4x4 crossing."
     highlights: ["El Tatio Geyser field at sunrise (4,320 m)", "Machuca wetland llamas & freshly grilled cheese empanadas", "Artisanal desert ice cream at Babalu & bonfire dinner at Adobe"]

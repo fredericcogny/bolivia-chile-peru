@@ -7,7 +7,7 @@ stays:
   - stopId: "01-santiago"
     location: "Santiago (Arrival + Pre-Atacama + Farewell Buffer)"
     nights: 4
-    dates: "Mid-July (~Jul 13–14, Jul 16, Aug 4)"
+    dates: "Late July (~Jul 19–20, Jul 22, Aug 10)"
     comfortable:
       name: "Luciano K Hotel (Barrio Lastarria)"
       stars: "4★ Boutique"
@@ -35,7 +35,7 @@ stays:
   - stopId: "02-valparaiso"
     location: "Valparaíso (Cerro Alegre)"
     nights: 1
-    dates: "Day 4 (~Jul 15)"
+    dates: "Day 4 (~Jul 21)"
     comfortable:
       name: "Hotel Fauna (Paseo Dimalow)"
       stars: "3.5–4★ Boutique"
@@ -63,7 +63,7 @@ stays:
   - stopId: "03-san-pedro-atacama"
     location: "San Pedro de Atacama"
     nights: 4
-    dates: "Days 6–9 (~Jul 17–20)"
+    dates: "Days 6–9 (~Jul 23–26)"
     comfortable:
       name: "Hotel La Cochera / Hostal Lackuntur"
       stars: "3★ Adobe Boutique"
@@ -91,7 +91,7 @@ stays:
   - stopId: "04-uyuni-expedition"
     location: "Altiplano & Salar de Uyuni (1 Desert Night + 2 Salt Hotel Nights)"
     nights: 3
-    dates: "Days 10–12 (~Jul 21–23)"
+    dates: "Days 10–12 (~Jul 27–29)"
     comfortable:
       name: "Villa Mar Eco-Refuge + Hotel de Sal Cristal Samaña"
       stars: "Refuge + 3.5★ Salt Hotel"
@@ -119,7 +119,7 @@ stays:
   - stopId: "05-la-paz"
     location: "La Paz (Sopocachi / Zona Sur)"
     nights: 2
-    dates: "Days 13–14 (~Jul 24–25)"
+    dates: "Days 13–14 (~Jul 30–31)"
     comfortable:
       name: "Stannum Boutique Hotel & Spa"
       stars: "4★ Boutique"
@@ -147,7 +147,7 @@ stays:
   - stopId: "06-lake-titicaca"
     location: "Lake Titicaca (1 Night Isla del Sol + 1 Night Puno)"
     nights: 2
-    dates: "Days 15–16 (~Jul 26–27)"
+    dates: "Days 15–16 (~Aug 1–2)"
     comfortable:
       name: "Ecolodge La Estancia (Isla del Sol) + Sonesta Posadas Puno"
       stars: "Eco-Lodge + 4★ Lakefront"
@@ -175,7 +175,7 @@ stays:
   - stopId: "07-sacred-valley-machu-picchu"
     location: "Sacred Valley (1 Night) + Aguas Calientes (1 Night)"
     nights: 2
-    dates: "Days 18–19 (~Jul 29–30)"
+    dates: "Days 18–19 (~Aug 4–5)"
     comfortable:
       name: "Sonesta Posadas Yucay + Tierra Viva Machu Picchu"
       stars: "3.5–4★ Hacienda & River"
@@ -203,7 +203,7 @@ stays:
   - stopId: "08-cusco"
     location: "Cusco Historic Center (Arrival Night + Final 4 Nights)"
     nights: 5
-    dates: "Day 17 & Days 20–23 (~Jul 28 & Jul 31–Aug 3)"
+    dates: "Day 17 & Days 20–23 (~Aug 3 & Aug 6–9)"
     comfortable:
       name: "Hilton Garden Inn Cusco / Sonesta Hotel Cusco"
       stars: "3.5–4★ Historic Comfort"

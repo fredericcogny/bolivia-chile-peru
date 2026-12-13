@@ -139,12 +139,25 @@ export interface FlightLeg {
   notes: string;
 }
 
+export interface RoutingComparisonOption {
+  id: string;
+  title: string;
+  badge: string;
+  flightTotalRangeEur: string;
+  perPersonRangeEur: string;
+  deltaVsBaseline: string;
+  bufferNightNote: string;
+  pros: string;
+  cons: string;
+}
+
 export interface FlightsData {
   title: string;
   subtitle: string;
   currency: string;
   travelers: number;
   legs: FlightLeg[];
+  routingComparison?: RoutingComparisonOption[];
   alternativeOption: {
     title: string;
     summary: string;

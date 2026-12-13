@@ -8,8 +8,8 @@ tagline: "Private 4x4 crossing past crimson flamingo lagoons, boiling geysers & 
 planetId: "giant-mirror"
 dayStart: 10
 dayEnd: 12
-dateStart: "2027-07-21"
-dateEnd: "2027-07-23"
+dateStart: "2027-07-27"
+dateEnd: "2027-07-29"
 nights: 3
 coordinates: [-20.1338, -67.4891]
 altitudeM: 3656
@@ -48,22 +48,22 @@ photos:
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
   - day: 10
-    date: "2027-07-21"
-    weekday: "Wed"
+    date: "2027-07-27"
+    weekday: "Tue"
     title: "Into Bolivia — Emerald & Crimson Volcano Lagoons"
     summary: "Cross the high Hito Cajón pass into Bolivia's Eduardo Avaroa Reserve in our private 4x4(s)! Marvel at emerald Laguna Verde beneath Licancabur, wind-carved Salvador Dalí Desert, steaming Polques Hot Springs, roaring Sol de Mañana mud geysers (4,850 m), and crimson Laguna Colorada filled with flamingos."
     highlights: ["Hito Cajón border crossing into the Bolivian Altiplano", "Laguna Verde, Salvador Dalí Desert & Polques Hot Springs", "Sol de Mañana geothermal craters (4,850 m)", "Sunset flamingos at crimson Laguna Colorada"]
     overnight: "Siloli Desert Heated Lodge (Tayka del Desierto / Ojo de Perdiz)"
   - day: 11
-    date: "2027-07-22"
-    weekday: "Thu"
+    date: "2027-07-28"
+    weekday: "Wed"
     title: "Árbol de Piedra, Andean Lagoons & Arrival at the Salt Hotel"
     summary: "Cross the surreal Siloli Desert past the famous Stone Tree (Árbol de Piedra) and a necklace of sapphire lakes (Cañapa, Hedionda, Honda) dotted with flamingos and grazing llamas. Gaze at smoking Ollagüe Volcano before arriving at the edge of Salar de Uyuni to check into a real hotel built entirely of salt blocks!"
     highlights: ["Siloli Desert & Árbol de Piedra rock formations", "High-altitude flamingo lagoons & active Ollagüe Volcano", "Check into an iconic Salt Hotel (walls, floors & beds of salt!)"]
     overnight: "Uyuni Salt Hotel (Colchani)"
   - day: 12
-    date: "2027-07-23"
-    weekday: "Fri"
+    date: "2027-07-29"
+    weekday: "Thu"
     title: "Salar de Uyuni — Cactus Island, Perspective Photos & Train Cemetery"
     summary: "The centerpiece day of the expedition! Watch sunrise turn the 10,582 km² salt flat pink, hike among 1,000-year-old giant cacti on Incahuasi Island, stage a hilarious family forced-perspective photo competition with props, climb rusted steam engines at the Train Cemetery, and finish with a sunset & stargazing excursion before a second cozy night at the Salt Hotel."
     highlights: ["Sunrise over the hexagonal salt polygons", "Incahuasi Island giant cacti panorama", "Family forced-perspective photo contest (bring toy dinosaurs!)", "Train Cemetery & golden-hour sunset on the Salar"]

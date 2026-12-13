@@ -8,8 +8,8 @@ tagline: "Inca stone alleys, chocolate workshops, Rainbow Mountain, Fiestas Patr
 planetId: "lost-empire"
 dayStart: 21
 dayEnd: 25
-dateStart: "2027-08-01"
-dateEnd: "2027-08-05"
+dateStart: "2027-08-07"
+dateEnd: "2027-08-11"
 nights: 5
 extraNightsNote: "Nights 21–23 in Cusco (Jul 27, 28, 29), Night 24 farewell buffer in Santiago (Jul 30), Night 25 overnight flight home (Jul 31)."
 coordinates: [-13.5319, -71.9675]
@@ -45,8 +45,8 @@ photos:
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
   - day: 21
-    date: "2027-08-01"
-    weekday: "Sun"
+    date: "2027-08-07"
+    weekday: "Sat"
     title: "Imperial Cusco, San Pedro Market & Chocolate Workshop"
     summary: "Explore Cusco's magical blend of Inca stone walls and Spanish colonial courtyards: the colossal zigzag stones of Sacsayhuamán, golden Qorikancha (Temple of the Sun), bohemian San Blas alleys, an exotic-fruit tasting challenge at San Pedro Market, and an afternoon family bean-to-bar chocolate or Peruvian cooking workshop!"
     highlights: ["Sacsayhuamán megalithic fortress & Qorikancha Temple of the Sun", "San Pedro Market exotic fruit challenge (chirimoya, lúcuma, granadilla)", "Family Peruvian Chocolate Workshop (ChocoMuseo) or Cooking Class", "Dinner at Morena Peruvian Kitchen"]
@@ -59,8 +59,8 @@ days:
         label: "Family Peruvian Cooking Class (Market + Ceviche & Lomo Saltado)"
         note: "Hands-on market shopping followed by cooking a 3-course Peruvian feast together."
   - day: 22
-    date: "2027-08-02"
-    weekday: "Mon"
+    date: "2027-08-08"
+    weekday: "Sun"
     title: "Palcoyo Rainbow Mountain & Fiestas Patrias Festivities"
     summary: "Celebrate Peru's Independence Day (*Fiestas Patrias*) with an unforgettable excursion to **Palcoyo** — the serene, crowd-free cousin of Vinicunca! A gentle 45-minute ridge walk (4,900 m — completely doable now that we're fully acclimatized!) reveals three striped rainbow peaks, a surreal Stone Forest, and herds of alpacas. Return for festive music and parades on Plaza de Armas!"
     highlights: ["Palcoyo Rainbow Mountain (3 colorful ridges + Stone Forest, gentler trail)", "Herds of alpacas with Ausangate glacier towering behind", "Peru Independence Day (Fiestas Patrias) parades & lights in Cusco", "Celebratory family dinner at Cicciolina"]
@@ -73,8 +73,8 @@ days:
         label: "Turquoise Humantay Glacial Lake Hike"
         note: "Stunning emerald glacial lagoon tucked beneath snow-clad Mount Salkantay (4,200 m)."
   - day: 23
-    date: "2027-08-03"
-    weekday: "Tue"
+    date: "2027-08-09"
+    weekday: "Mon"
     title: "Choose-Your-Adventure Day — Rafting, Ziplining or San Blas"
     summary: "Our golden flex day! Choose high-adrenaline fun — Class II–III family white-water rafting on the Urubamba River or soaring across the Sacred Valley on a Via Ferrata & zipline course — or keep it relaxed with café hopping, alpaca-sweater shopping in San Blas, and packing up our Andean treasures."
     highlights: ["Optional family white-water rafting on the Urubamba River", "Optional Sacred Valley ziplining & Via Ferrata", "Last souvenir hunt in bohemian San Blas & farewell Cusco pisco/mocktail toast"]
@@ -90,15 +90,15 @@ days:
         label: "Slow Cusco Café & Alpaca Boutique Day"
         note: "Recharge batteries, journal, and enjoy relaxed shopping in San Blas."
   - day: 24
-    date: "2027-08-04"
-    weekday: "Wed"
+    date: "2027-08-10"
+    weekday: "Tue"
     title: "Nonstop Flight Cusco → Santiago & Farewell Chilean Dinner"
     summary: "Board the late-morning LATAM nonstop flight from Cusco back to Santiago (11:30 AM – 3:55 PM). Having this dedicated buffer night in Santiago removes 100% of connection stress from Andean winter flight schedules — and gives us one last joyful farewell dinner with friends in Chile!"
     highlights: ["Nonstop flight CUZ → SCL across the entire Andes spine", "Zero-stress 24-hour buffer before transatlantic flight", "Farewell Chilean dinner with friends in Santiago"]
     overnight: "Santiago (Farewell Buffer Night)"
   - day: 25
-    date: "2027-08-05"
-    weekday: "Thu"
+    date: "2027-08-11"
+    weekday: "Wed"
     title: "Final Morning in Santiago & Overnight Return to Lyon"
     summary: "Sleep in, grab last-minute Chilean pastries or wine, and head to SCL airport for the evening Iberia flight via Madrid — touching down back in Lyon on Sunday morning, August 1, 2027 with thousands of photos and stories for life."
     highlights: ["Relaxed final morning & souvenir packing in Santiago", "Evening Iberia flight SCL → MAD → LYS", "Arrive home in Lyon Sunday morning, August 1, 2027"]

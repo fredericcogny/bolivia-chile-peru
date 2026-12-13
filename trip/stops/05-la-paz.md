@@ -8,8 +8,8 @@ tagline: "The world's highest aerial cable-car city, surreal clay canyons & bust
 planetId: "giant-mirror"
 dayStart: 13
 dayEnd: 14
-dateStart: "2027-07-24"
-dateEnd: "2027-07-25"
+dateStart: "2027-07-30"
+dateEnd: "2027-07-31"
 nights: 2
 coordinates: [-16.4897, -68.1193]
 altitudeM: 3640
@@ -45,15 +45,15 @@ photos:
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
   - day: 13
-    date: "2027-07-24"
-    weekday: "Sat"
+    date: "2027-07-30"
+    weekday: "Fri"
     title: "Flight to La Paz & Golden-Hour Cable-Car Loop"
     summary: "Enjoy a warm Salt Hotel breakfast before boarding the 1-hour morning BoA flight from Uyuni to La Paz. Settle into our hotel in leafy Sopocachi or Zona Sur, then spend late afternoon gliding across the canyon on the Yellow, Silver, and Red lines of Mi Teleférico as city lights flicker on below Mount Illimani."
     highlights: ["1-hour scenic flight Uyuni → La Paz (zero overnight bus fatigue!)", "Golden-hour aerial loop on Mi Teleférico (Yellow, Silver & Red lines)", "Breathtaking panorama of snow-covered Mount Illimani (6,438 m)"]
     overnight: "La Paz (Sopocachi / Zona Sur)"
   - day: 14
-    date: "2027-07-25"
-    weekday: "Sun"
+    date: "2027-07-31"
+    weekday: "Sat"
     title: "Valle de la Luna, Calle Jaén & Witches' Market"
     summary: "Start with steaming morning salteñas before heading south to walk through the surreal clay canyons of Valle de la Luna (named by Neil Armstrong!). Afternoon walking tour of colonial Calle Jaén, Plaza Murillo, and the colorful Witches' Market (*Mercado de las Brujas*) — plus a memorable contemporary Bolivian dinner."
     highlights: ["Morning salteña tasting ritual", "Hike the eroded clay labyrinth of Valle de la Luna", "Historic Calle Jaén & colorful Witches' Market (alpaca sweaters & folk crafts)", "Modern Bolivian dining at Popular Cocina or Gustu"]
