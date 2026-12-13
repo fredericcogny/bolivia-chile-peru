@@ -1,0 +1,10 @@
+# Dependencies & build output
+app/node_modules/
+app/dist/
+*.local
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
