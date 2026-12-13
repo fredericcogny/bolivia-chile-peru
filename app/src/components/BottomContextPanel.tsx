@@ -24,14 +24,33 @@ export function BottomContextPanel({
 }: BottomContextPanelProps) {
   const [selectedDishFilter, setSelectedDishFilter] = useState<'all' | 'Casual' | 'Comfortable' | 'Splurge'>('all');
 
-  const stayForStop = data.hotels.stays.find((s) => s.stopId === selectedStop.id);
+  const isChuquicamataStopover = selectedStop.id === '02-chuquicamata-calama';
+  const stayForStop =
+    data.hotels.stays.find((s) => s.stopId === selectedStop.id) ??
+    (isChuquicamataStopover
+      ? data.hotels.stays.find((s) => s.stopId === '03-san-pedro-atacama')
+      : undefined);
   const diningForStop = data.restaurants.stops.find((r) => r.stopId === selectedStop.id);
+
+  const segmentMap: Record<string, string[]> = {
+    '01-santiago': ['scl-cajon'],
+    '02-chuquicamata-calama': ['cjc-chuqui-sanpedro'],
+    '03-san-pedro-atacama': ['cjc-chuqui-sanpedro'],
+    '04-uyuni-expedition': ['atacama-uyuni-4x4'],
+    '05-la-paz': ['uyuni-lapaz', 'lapaz-teleferico'],
+    '06-lake-titicaca': ['lapaz-titicaca-puno'],
+    '07-sacred-valley-machu-picchu': ['puno-cusco', 'sacred-valley-mp'],
+    '08-cusco': ['sacred-valley-mp'],
+  };
+  const matchingSegments = data.transport.segments.filter((seg) =>
+    (segmentMap[selectedStop.id] ?? []).includes(seg.id),
+  );
 
   const tabs: Array<{ id: BottomTab; label: string; icon: typeof Mountain }> = [
     { id: 'altitude', label: 'Altitude & Climate', icon: Mountain },
     { id: 'stay', label: `Where to Stay (${selectedStop.name.split('&')[0].trim()})`, icon: BedDouble },
     { id: 'eat', label: `Where to Eat (${selectedStop.name.split('&')[0].trim()})`, icon: Utensils },
-    { id: 'transport', label: 'Getting Here & Upgrades', icon: Navigation },
+    { id: 'transport', label: 'Getting Here & Operators', icon: Navigation },
   ];
 
   const diningSpots = diningForStop?.spots ?? [];
@@ -95,10 +114,30 @@ export function BottomContextPanel({
                   Stop {String(selectedStop.order).padStart(2, '0')} · {stayForStop.nights}{' '}
                   {stayForStop.nights === 1 ? 'Night' : 'Nights'} · {stayForStop.dates}
                 </span>
-                <h2>Where to Stay in {selectedStop.name}</h2>
+                <h2>
+                  {isChuquicamataStopover
+                    ? 'Overnight Base After Chuquicamata: San Pedro de Atacama'
+                    : `Where to Stay in ${selectedStop.name}`}
+                </h2>
               </div>
               <span className="tag-inline">2 Family Rooms (1 Double + 1 Triple)</span>
             </div>
+
+            {isChuquicamataStopover && (
+              <div
+                style={{
+                  fontSize: '0.84rem',
+                  color: '#93c5fd',
+                  background: 'rgba(37, 99, 235, 0.12)',
+                  border: '1px solid rgba(59, 130, 246, 0.35)',
+                  borderRadius: 'var(--radius-sm)',
+                  padding: '10px 14px',
+                }}
+              >
+                <strong>No night in industrial Calama:</strong> After Codelco&apos;s free 1:00–5:00 PM Chuquicamata
+                tour, our Spanish-speaking private van drives 1h 15m directly to San Pedro de Atacama (Night 1 of 5).
+              </div>
+            )}
 
             <HotelVisualCards
               stay={stayForStop}
@@ -279,6 +318,58 @@ export function BottomContextPanel({
                 </article>
               )}
             </div>
+
+            {matchingSegments.length > 0 && (
+              <div className="editorial-grid-2">
+                {matchingSegments.map((seg) => (
+                  <article key={seg.id} className="editorial-card" style={{ background: 'var(--bg-paper)' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+                      <span className="kicker">Verified Companies to Check · {seg.from} → {seg.to}</span>
+                      <span className="mono" style={{ fontSize: '0.78rem', color: '#93c5fd' }}>
+                        ~€{seg.estCostEur.toLocaleString()}
+                      </span>
+                    </div>
+                    {seg.languageNote && (
+                      <p style={{ margin: '6px 0 10px', fontSize: '0.8rem', color: '#93c5fd' }}>
+                        <strong>Language:</strong> {seg.languageNote}
+                      </p>
+                    )}
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+                      {(seg.operators ?? []).map((op) => (
+                        <a
+                          key={op.url}
+                          href={op.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'flex-start',
+                            gap: 10,
+                            padding: '8px 10px',
+                            background: 'var(--bg-canvas)',
+                            border: '1px solid var(--border-hairline)',
+                            borderRadius: 'var(--radius-sm)',
+                            textDecoration: 'none',
+                            color: 'inherit',
+                          }}
+                        >
+                          <span>
+                            <strong style={{ display: 'block', fontSize: '0.82rem', color: '#93c5fd' }}>
+                              {op.name}
+                            </strong>
+                            <small style={{ display: 'block', fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
+                              {op.note}
+                            </small>
+                          </span>
+                          <ExternalLink size={14} color="#60a5fa" style={{ flexShrink: 0, marginTop: 2 }} />
+                        </a>
+                      ))}
+                    </div>
+                  </article>
+                ))}
+              </div>
+            )}
           </div>
         )}
       </div>

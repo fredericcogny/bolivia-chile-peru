@@ -18,8 +18,8 @@ legs:
     status: "Booked · Confirmed"
     notes: "IB1186 LYS 06:10 → MAD 08:10 (T4), then daytime transatlantic IB0113 MAD 13:20 → SCL 20:35 same evening! Sleep in real Santiago hotel beds Night 1."
   - id: "scl-cjc"
-    day: 6
-    date: "2027-07-23"
+    day: 5
+    date: "2027-07-22"
     route: "SCL → CJC"
     from: "Santiago (SCL)"
     to: "Calama (CJC)"
@@ -29,7 +29,7 @@ legs:
     perPersonEur: 67
     baggage: "Add checked bags upfront for JetSMART; LATAM Plus includes bags"
     status: "To Book (3–4 mo out)"
-    notes: "Morning flight gets you into San Pedro de Atacama by early afternoon in time for Valle de la Luna sunset. JetSMART base is ~€229; LATAM (~€337) gives better reliability and baggage flexibility."
+    notes: "Early-morning Thursday flight (landing ~10:30 AM) lines up directly with Codelco's free 1:00–5:00 PM Chuquicamata copper mine tour before driving 1h 15m to San Pedro de Atacama!"
   - id: "uyu-lpb"
     day: 13
     date: "2027-07-30"
@@ -77,6 +77,6 @@ alternativeOption:
 ## Key Regional Booking Notes
 
 1. **Book `CUZ → SCL` (Thu, Aug 12) 4–6 months ahead:** Because `IB0118` leaves Santiago at **10:40 AM on Friday, Aug 13**, flying Cusco → Santiago on **Thursday, Aug 12** (LATAM daily nonstop) is mandatory and removes 100% of connection stress.
-2. **Book `SCL → CJC` (Fri, Jul 23) 3–4 months ahead:** Compare LATAM Standard/Plus vs. JetSMART + bags — for 5 travelers carrying winter layers (each with a 23 kg Iberia checked bag), LATAM usually matches JetSMART's net price with smoother operations.
+2. **Book `SCL → CJC` (Thu, Jul 22 morning) 3–4 months ahead:** Pick an early morning departure landing in Calama by **10:30–11:00 AM** so we arrive comfortably at Codelco Norte (`Av. Granaderos 4025`) before the **1:00 PM Chuquicamata mine tour**. Compare LATAM Standard/Plus vs. JetSMART + bags.
 3. **BoA `UYU → LPB` (Fri, Jul 30):** Book directly on BoA's website 2–3 months ahead and reconfirm 48 hours before departure.
 4. **All 5 Iberia e-ticket PDFs** are archived safely in your private Google Drive folder (`2027-07 - Bolivia-Chile-Peru / Flight Tickets - Iberia`).

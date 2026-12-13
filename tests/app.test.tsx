@@ -71,9 +71,12 @@ describe('Across the High Andes Web App', () => {
     fireEvent.click(document.getElementById('hotels-filter-04-uyuni-expedition')!);
     expect(screen.getByText(/Tayka del Desierto/)).toBeInTheDocument();
 
-    // Logistics page
+    // Logistics page + verified operator links
     fireEvent.click(document.getElementById('nav-tab-logistics')!);
     expect(screen.getByText('Moving Smoothly Across Three Countries')).toBeInTheDocument();
+    fireEvent.click(document.getElementById('logistics-tab-transport')!);
+    expect(screen.getByText(/World White Travel/)).toBeInTheDocument();
+    expect(screen.getByText(/Larus Tour/)).toBeInTheDocument();
 
     // Culture & History page
     fireEvent.click(document.getElementById('nav-tab-culture')!);
@@ -88,6 +91,14 @@ describe('Across the High Andes Web App', () => {
 
     fireEvent.click(document.getElementById('budget-preset-luxury')!);
     expect(totalEl!.textContent).not.toBe(initialText);
+
+    // Options to Discuss page + interactive starring
+    fireEvent.click(document.getElementById('nav-tab-options')!);
+    expect(screen.getByRole('heading', { name: 'Family Options to Discuss', level: 1 })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /Isla Damas/, level: 3 })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /Ojos del Salado/, level: 3 })).toBeInTheDocument();
+    fireEvent.click(document.getElementById('star-option-opt-isla-damas')!);
+    expect(document.getElementById('star-option-opt-isla-damas')).toHaveTextContent('Interested');
   });
 
   it('opens the View Full photo carousel with footnotes, next/prev navigation, and All Trip gallery toggle', () => {

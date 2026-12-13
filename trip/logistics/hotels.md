@@ -5,9 +5,9 @@ roomsPerNight: 2
 totalGroundNights: 26
 stays:
   - stopId: "01-santiago"
-    location: "Santiago (Arrival 3n + Pre-Atacama 1n + Farewell Buffer 1n)"
+    location: "Santiago (Arrival 4n + Farewell Buffer 1n)"
     nights: 5
-    dates: "Jul 18–20, Jul 22 & Aug 12"
+    dates: "Jul 18–21 & Aug 12"
     comfortable:
       name: "Luciano K Hotel (Barrio Lastarria)"
       stars: "4★ Boutique"
@@ -32,43 +32,15 @@ stays:
       mapsUrl: "https://www.google.com/maps/search/?api=1&query=The+Singular+Santiago+Lastarria"
       amenities: ["Andes Skyline Pool", "Spa & Sauna", "24h Concierge", "Connecting Suites"]
       highlight: "Refined 5-star design with panoramic winter Andes views and effortless family suites."
-  - stopId: "02-valparaiso"
-    location: "Valparaíso (Cerro Alegre)"
-    nights: 1
-    dates: "Day 4 (Wed, Jul 21)"
-    comfortable:
-      name: "Hotel Fauna (Paseo Dimalow)"
-      stars: "3.5–4★ Boutique"
-      nightlyPerRoomEur: 145
-      totalEur: 290
-      neighborhood: "Cerro Alegre · Steps from Ascensor Reina Victoria"
-      coordinates: [-33.0439, -71.6274]
-      photo: "images/places/hotel-valpo-comf.jpg"
-      bookingUrl: "https://www.booking.com/searchresults.html?ss=Hotel+Fauna+Valparaiso+Chile"
-      mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Fauna+Valparaiso+Chile"
-      amenities: ["Bay View Restaurant Terrace", "Street-Art Walkable", "Breakfast Included"]
-      highlight: "Warm timber boutique perched directly on Cerro Alegre with sweeping sunset views over the harbor."
-    luxury:
-      name: "Casa Higueras (Cerro Alegre)"
-      stars: "4.5★ Historic Mansion"
-      nightlyPerRoomEur: 295
-      totalEur: 590
-      neighborhood: "Cerro Alegre · Calle Higuera"
-      coordinates: [-33.0445, -71.6292]
-      photo: "images/places/hotel-valpo-lux.jpg"
-      bookingUrl: "https://www.booking.com/searchresults.html?ss=Casa+Higueras+Valparaiso+Chile"
-      mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa+Higueras+Valparaiso+Chile"
-      amenities: ["Heated Bay-View Terrace", "Restored 1920s Mansion", "Fine Bistro", "Spa"]
-      highlight: "Valparaíso's signature restored hillside mansion with harbor-facing balconies and warm hospitality."
   - stopId: "03-san-pedro-atacama"
-    location: "San Pedro de Atacama"
-    nights: 4
-    dates: "Days 6–9 (Jul 23–26)"
+    location: "San Pedro de Atacama (5 Nights — Arriving Thu Jul 22 after Chuquicamata)"
+    nights: 5
+    dates: "Days 5–9 (Jul 22–26)"
     comfortable:
       name: "Hotel La Cochera / Hostal Lackuntur"
       stars: "3★ Adobe Boutique"
       nightlyPerRoomEur: 145
-      totalEur: 1160
+      totalEur: 1450
       neighborhood: "Town Center · 5 min walk to Calle Caracoles"
       coordinates: [-22.9102, -68.1984]
       photo: "images/places/hotel-atacama-comf.jpg"
@@ -80,7 +52,7 @@ stays:
       name: "Terrantai Lodge / Nayara Alto Atacama"
       stars: "4.5–5★ Desert Lodge"
       nightlyPerRoomEur: 340
-      totalEur: 2720
+      totalEur: 3400
       neighborhood: "Centro / Catarpe Valley"
       coordinates: [-22.8935, -68.2102]
       photo: "images/places/hotel-atacama-lux.jpg"

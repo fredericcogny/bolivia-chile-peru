@@ -102,7 +102,7 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
                   <span className="mono" style={{ color: '#60a5fa', fontWeight: 700 }}>
                     DAY {leg.day}
                   </span>
-                  <div className="mono" style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>~{leg.date}</div>
+                  <div className="mono" style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>{leg.date}</div>
                   <span
                     className={`tag-inline ${leg.status.includes('Upgrade') ? 'ochre' : 'sage'}`}
                     style={{ marginTop: 6 }}
@@ -269,18 +269,83 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
 
           <div className="editorial-grid-2">
             {data.transport.segments.map((seg) => (
-              <article key={seg.id} className="editorial-card">
+              <article
+                key={seg.id}
+                className="editorial-card"
+                style={{ display: 'flex', flexDirection: 'column', gap: 10 }}
+              >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
                   <span className="tag-inline cobalt">{seg.modeLabel}</span>
                   <span className="mono" style={{ fontWeight: 600 }}>~€{seg.estCostEur.toLocaleString()}</span>
                 </div>
-                <h3>
+                <h3 style={{ margin: 0 }}>
                   {seg.from} → {seg.to}
                 </h3>
-                <div className="mono" style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginBottom: 8 }}>
+                <div className="mono" style={{ fontSize: '0.78rem', color: 'var(--ink-muted)' }}>
                   Duration: {seg.duration}
                 </div>
-                <p style={{ margin: 0, fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>{seg.highlights}</p>
+                {seg.languageNote && (
+                  <div
+                    style={{
+                      fontSize: '0.79rem',
+                      color: '#93c5fd',
+                      background: 'rgba(37, 99, 235, 0.12)',
+                      border: '1px solid rgba(59, 130, 246, 0.35)',
+                      borderRadius: 'var(--radius-sm)',
+                      padding: '7px 10px',
+                    }}
+                  >
+                    <strong>Language / Driver:</strong> {seg.languageNote}
+                  </div>
+                )}
+                <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--ink-secondary)' }}>{seg.highlights}</p>
+
+                {seg.operators && seg.operators.length > 0 && (
+                  <div
+                    style={{
+                      marginTop: 'auto',
+                      paddingTop: 10,
+                      borderTop: '1px solid var(--border-hairline)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 7,
+                    }}
+                  >
+                    <span className="kicker" style={{ fontSize: '0.67rem' }}>
+                      Verified Companies & Booking Links
+                    </span>
+                    {seg.operators.map((op) => (
+                      <a
+                        key={op.url}
+                        href={op.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{
+                          display: 'flex',
+                          justifyContent: 'space-between',
+                          alignItems: 'flex-start',
+                          gap: 10,
+                          padding: '8px 10px',
+                          background: 'var(--bg-canvas)',
+                          border: '1px solid var(--border-hairline)',
+                          borderRadius: 'var(--radius-sm)',
+                          textDecoration: 'none',
+                          color: 'inherit',
+                        }}
+                      >
+                        <span>
+                          <strong style={{ display: 'block', fontSize: '0.82rem', color: '#93c5fd' }}>
+                            {op.name}
+                          </strong>
+                          <small style={{ display: 'block', fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
+                            {op.note}
+                          </small>
+                        </span>
+                        <ExternalLink size={14} color="#60a5fa" style={{ flexShrink: 0, marginTop: 2 }} />
+                      </a>
+                    ))}
+                  </div>
+                )}
               </article>
             ))}
           </div>

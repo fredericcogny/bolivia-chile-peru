@@ -11,20 +11,21 @@ dayEnd: 9
 dateStart: "2027-07-23"
 dateEnd: "2027-07-26"
 nights: 4
+extraNightsNote: "Plus arrival night Thu, Jul 22 after Chuquicamata (5 full nights total in San Pedro: Jul 22–26)."
 coordinates: [-22.9087, -68.1997]
 altitudeM: 2400
 maxAltitudeM: 4320
 tempDayC: 21
 tempNightC: -2
 transportFromPrev:
-  mode: "flight"
-  label: "LATAM Nonstop Flight (SCL → Calama CJC) + Private Transfer"
-  duration: "2h 10m flight + 1h 15m van"
-  distanceKm: 1580
+  mode: "van"
+  label: "Private Spanish-Speaking Van (Codelco Norte / Calama → San Pedro)"
+  duration: "1h 15m scenic desert drive"
+  distanceKm: 100
 vibes: ["adventure", "photography", "wildlife", "chill"]
 familyPitch:
   teens: "Bike through red Martian canyons, float weightlessly in a hypersaline desert lagoon, spot pink flamingos under 6,000 m volcanoes, and capture the Milky Way through research-grade telescopes with hot chocolate!"
-  parents: "Four nights at 2,400 m is the gold-standard altitude acclimatization base before Bolivia — cozy adobe boutique lodges with fireplaces, blue skies every single day, and zero hotel-hopping."
+  parents: "Arriving Thursday evening after Chuquicamata gives us FIVE relaxed nights at 2,400 m — the gold-standard altitude acclimatization base before Bolivia, with cozy adobe lodges, fireplaces, and zero rushing."
 photos:
   - category: "landscape"
     url: "images/03-san-pedro-atacama-01.jpg"
@@ -46,21 +47,21 @@ days:
   - day: 6
     date: "2027-07-23"
     weekday: "Fri"
-    title: "Fly to the Atacama & Valle de la Luna Sunset"
-    summary: "Morning nonstop flight from Santiago to Calama, then drive across the Martian Cordillera de la Sal into adobe-walled San Pedro de Atacama (2,400 m). Spend late afternoon exploring Valle de la Luna's salt sculptures as the Licancabur volcano turns rose-gold."
-    highlights: ["Nonstop flight SCL → CJC & scenic desert transfer", "Settle into San Pedro's dusty adobe oasis", "Valle de la Luna salt amphitheater & sunset ridge"]
+    title: "E-Biking Martian Canyons & Valle de la Luna Sunset"
+    summary: "Wake up already settled in adobe-walled San Pedro (2,400 m)! Morning e-bike ride past the 12th-century Pukará de Quitor fortress into the twisting red cliffs of Garganta del Diablo (plus optional sandboarding in Valle de la Muerte). Late afternoon exploring Valle de la Luna's salt sculptures as Licancabur volcano turns rose-gold."
+    highlights: ["Morning e-bike ride to Pukará de Quitor & Garganta del Diablo", "Optional sandboarding in red Valle de la Muerte", "Valle de la Luna salt amphitheater & sunset ridge"]
     overnight: "San Pedro de Atacama"
   - day: 7
     date: "2027-07-24"
     weekday: "Sat"
-    title: "E-Biking Red Canyons, Salt Floating & Milky Way Stargazing"
-    summary: "Active desert adventure day! Morning e-bike ride past the 12th-century Pukará de Quitor fortress into the twisting red cliffs of Garganta del Diablo (plus optional sandboarding in Valle de la Muerte). Afternoon zero-gravity float in hypersaline Laguna Cejar, then a private astronomy tour beneath the Southern Milky Way."
-    highlights: ["E-bike adventure to Pukará de Quitor & Garganta del Diablo", "Effortless Dead-Sea-style float in Laguna Cejar", "Private telescope stargazing + hot chocolate under the Milky Way"]
+    title: "Zero-Gravity Salt Floating & Milky Way Stargazing"
+    summary: "Playful desert water & cosmos day! Sleep in, browse Calle Caracoles craft shops, then head out for a weightless Dead-Sea-style float in hypersaline Laguna Cejar (or the 7 turquoise Hidden Lagoons of Baltinache) plus sunset reflections at Ojos del Salar. After dark, join a private astronomy tour beneath the Southern Milky Way with hot chocolate!"
+    highlights: ["Effortless zero-gravity float in Laguna Cejar or Baltinache", "Ojos del Salar & Tebinquinche sunset reflections", "Private telescope stargazing + hot chocolate under the Milky Way"]
     overnight: "San Pedro de Atacama"
     optionalChoices:
       - id: "atacama-ebike"
-        label: "E-Bike Garganta del Diablo + Valle de la Muerte Sandboarding"
-        note: "High-energy teen favorite — easy pedal-assist through dramatic red slot canyons."
+        label: "Laguna Cejar Salt Float + Valle de la Muerte Sandboarding"
+        note: "High-energy teen favorite — classic Atacama thrills close to town."
       - id: "atacama-baltinache"
         label: "Hidden Turquoise Lagoons of Baltinache"
         note: "Seven crystal-clear salt pools in the middle of the flat white salt crust (fewer crowds than Cejar)."
@@ -110,6 +111,6 @@ culture:
       lang: "Andean Spanish"
 ---
 
-Welcome to **Planet Mars**. Stepping out of the airport van into **San Pedro de Atacama**, the streets turn to packed desert earth, the walls to sun-baked adobe, and the horizon to a line of perfectly symmetrical 5,900-meter volcanoes.
+Welcome to **Planet Mars**. Arriving Thursday evening straight from Chuquicamata into **San Pedro de Atacama**, the streets turn to packed desert earth, the walls to sun-baked adobe, and the horizon to a line of perfectly symmetrical 5,900-meter volcanoes.
 
-Spending **four full nights** here is the single smartest decision in our 27-day itinerary. Not only does it give the family time for e-biking, salt-floating, and mind-blowing Southern Hemisphere stargazing, it lets our bodies practice high altitude on Day 8 (**4,200 m at Laguna Miscanti**) while still sleeping down at **2,400 m** — priming all five of us to cross into Bolivia feeling strong.
+Spending **five full nights (four full desert days)** here is the single smartest decision in our 27-day itinerary. Not only does it give the family an unhurried pace for e-biking, salt-floating, and mind-blowing Southern Hemisphere stargazing, it lets our bodies practice high altitude on Day 8 (**4,200 m at Laguna Miscanti**) while still sleeping down at **2,400 m** — priming all five of us to cross into Bolivia feeling strong.

@@ -70,19 +70,21 @@ export function HotelsPage({ data }: HotelsPageProps) {
           className={`vibe-chip ${selectedStopId === 'all' ? 'active' : ''}`}
           onClick={() => setSelectedStopId('all')}
         >
-          All 8 Stops
+          All {data.hotels.stays.length} Overnight Hubs
         </button>
-        {data.stops.map((stop) => (
-          <button
-            key={stop.id}
-            id={`hotels-filter-${stop.id}`}
-            type="button"
-            className={`vibe-chip ${selectedStopId === stop.id ? 'active' : ''}`}
-            onClick={() => setSelectedStopId(stop.id)}
-          >
-            {String(stop.order).padStart(2, '0')} · {stop.name.split('&')[0].trim()}
-          </button>
-        ))}
+        {data.stops
+          .filter((stop) => data.hotels.stays.some((s) => s.stopId === stop.id))
+          .map((stop) => (
+            <button
+              key={stop.id}
+              id={`hotels-filter-${stop.id}`}
+              type="button"
+              className={`vibe-chip ${selectedStopId === stop.id ? 'active' : ''}`}
+              onClick={() => setSelectedStopId(stop.id)}
+            >
+              {String(stop.order).padStart(2, '0')} · {stop.name.split('&')[0].trim()}
+            </button>
+          ))}
       </div>
 
       {/* Visual Hotel Cards + Local Map per Stop */}

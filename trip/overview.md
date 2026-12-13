@@ -42,21 +42,21 @@ stats:
 planets:
   - id: "pacific-foothills"
     numeral: "I"
-    title: "Pacific Cliffs & Andean Foothills"
-    places: "Santiago & Valparaíso"
-    hook: "Colorful street-art hills, century-old wooden funiculars, sandboarding over the Pacific, Cajón del Maipo glaciers, and dinner with friends beneath snow-dusted peaks."
-    stops: ["01-santiago", "02-valparaiso"]
+    title: "Andean Foothills & Capital Warmup"
+    places: "Santiago & Cajón del Maipo"
+    hook: "Four unhurried arrival nights at 570 m: warm reunions with friends, historic funiculars, Cajón del Maipo glacier views, and vibrant Chilean bistros."
+    stops: ["01-santiago"]
   - id: "red-mars"
     numeral: "II"
-    title: "Planet Mars & Endless Starlight"
-    places: "San Pedro de Atacama"
-    hook: "The driest desert on Earth: zero-gravity salt lagoons, flaming red canyons, steaming 4,300 m geysers, and the clearest Milky Way on the planet."
-    stops: ["03-san-pedro-atacama"]
+    title: "Copper Giant, Planet Mars & Starlight"
+    places: "Chuquicamata & San Pedro de Atacama"
+    hook: "Tour the colossal Chuquicamata open-pit copper mine en route from Calama, then spend 5 nights floating in salt lagoons, biking red canyons, and stargazing."
+    stops: ["02-chuquicamata-calama", "03-san-pedro-atacama"]
   - id: "giant-mirror"
     numeral: "III"
     title: "The Infinite Salt Mirror & Sky City"
     places: "Salar de Uyuni & La Paz"
-    hook: "A 3-day 4x4 crossing past crimson flamingo lagoons to sleeping inside a hotel built of salt, followed by riding aerial cable cars and Sunday culture in La Paz."
+    hook: "A 3-day private 4x4 crossing past crimson flamingo lagoons to sleeping inside a hotel built of salt, followed by riding aerial cable cars and Sunday culture in La Paz."
     stops: ["04-uyuni-expedition", "05-la-paz"]
   - id: "lost-empire"
     numeral: "IV"
@@ -70,4 +70,4 @@ planets:
 
 With our **Iberia transatlantic flights booked and confirmed** (landing in Santiago on **Sunday evening, July 18** and flying back on **Friday morning, August 13**), we have **26 full nights on the ground** across Chile, Bolivia, and Peru.
 
-Those extra days over a standard 3-week rush let us travel at a genuinely comfortable family pace: real hotel beds on Night 1 in Santiago, an extra Andes day (**Cajón del Maipo or snow at Farellones**), a **3rd night in La Paz** landing cleanly on Sunday (Tiwanaku + optional Cholitas Wrestling!), **2 full nights in the warm Sacred Valley** before Machu Picchu, and a stress-free final night in Santiago ahead of our 10:40 AM flight home.
+Skipping an overnight Valparaíso detour (saved in our **Options to Discuss** list alongside Isla Damas, Pan de Azúcar, Mendoza, Elqui Valley, and Ojos del Salado) lets us travel at a genuinely comfortable family pace: **3 full days in Santiago** (Jul 19–21) with Cajón del Maipo & friends, a seamless **Thursday, Jul 22 Chuquicamata copper mine stopover** straight from Calama Airport into **5 nights in San Pedro de Atacama**, a **Sunday bonus day in La Paz**, **2 full nights in the Sacred Valley** before Machu Picchu, and a stress-free final night in Santiago ahead of our 10:40 AM flight home.

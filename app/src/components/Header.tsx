@@ -1,7 +1,7 @@
-import { Map, BedDouble, Briefcase, BookOpen, Wallet } from 'lucide-react';
+import { Map, BedDouble, Briefcase, BookOpen, Wallet, Compass } from 'lucide-react';
 import type { TripOverview } from '../data/types';
 
-export type PageTab = 'map' | 'hotels' | 'logistics' | 'culture' | 'budget';
+export type PageTab = 'map' | 'hotels' | 'logistics' | 'culture' | 'budget' | 'options';
 
 interface HeaderProps {
   overview: TripOverview;
@@ -16,6 +16,7 @@ export function Header({ overview, activeTab, onSelectTab }: HeaderProps) {
     { id: 'logistics', label: 'Logistics', icon: Briefcase },
     { id: 'culture', label: 'Culture & History', icon: BookOpen },
     { id: 'budget', label: 'Budget', icon: Wallet },
+    { id: 'options', label: 'Options to Discuss', icon: Compass },
   ];
 
   return (

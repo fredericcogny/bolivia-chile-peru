@@ -107,4 +107,22 @@ describe('Trip Markdown Data Integrity (trip/)', () => {
       expect(sumLux).toBe(cat.luxuryEur);
     }
   });
+
+  it('validates all 6 Family Options to Discuss and verified transport operator links', () => {
+    expect(tripData.options.options).toHaveLength(6);
+    for (const opt of tripData.options.options) {
+      expectBundledOrHttps(opt.photo);
+      expect(opt.mapsUrl).toMatch(/^https:\/\//);
+      expect(opt.infoUrl).toMatch(/^https:\/\//);
+      expect(opt.coordinates[0]).toBeLessThan(-20);
+      expect(opt.coordinates[1]).toBeLessThan(-65);
+    }
+
+    for (const seg of tripData.transport.segments) {
+      expect(seg.operators && seg.operators.length).toBeGreaterThanOrEqual(1);
+      for (const op of seg.operators ?? []) {
+        expect(op.url).toMatch(/^https:\/\//);
+      }
+    }
+  });
 });

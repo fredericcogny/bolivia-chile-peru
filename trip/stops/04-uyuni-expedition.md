@@ -70,8 +70,8 @@ days:
     overnight: "Uyuni Salt Hotel (Colchani)"
     optionalChoices:
       - id: "uyuni-two-4x4"
-        label: "Two 4x4 Vehicles + Dedicated Bilingual Guide"
-        note: "Gives all 5 family members guaranteed window seats and room for a separate French/English guide."
+        label: "Optional Extra-Space Upgrade: Two 4x4 Vehicles"
+        note: "Not needed for translation (our 2 Spanish speakers + basic EN/FR driver fit easily in 1 Land Cruiser!) — purely for guaranteed window seats for all 5."
       - id: "uyuni-stargaze"
         label: "Nighttime Mirror & Starlight Excursion on the Salar"
         note: "Hunt for shallow salt-edge pools where stars reflect beneath your boots!"

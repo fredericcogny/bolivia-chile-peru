@@ -6,12 +6,20 @@ import { HotelsPage } from './pages/HotelsPage';
 import { LogisticsPage, type LogisticsSubTab } from './pages/LogisticsPage';
 import { CulturePage } from './pages/CulturePage';
 import { BudgetPage } from './pages/BudgetPage';
+import { OptionsPage } from './pages/OptionsPage';
 
 const VOTES_STORAGE_KEY = 'andes-2027-family-votes-v1';
 
 function parseHashTab(): PageTab {
   const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
-  if (hash === 'hotels' || hash === 'logistics' || hash === 'culture' || hash === 'budget' || hash === 'map') {
+  if (
+    hash === 'hotels' ||
+    hash === 'logistics' ||
+    hash === 'culture' ||
+    hash === 'budget' ||
+    hash === 'options' ||
+    hash === 'map'
+  ) {
     return hash;
   }
   return 'map';
@@ -26,9 +34,9 @@ export function App() {
   const [votes, setVotes] = useState<Record<string, boolean>>(() => {
     try {
       const saved = localStorage.getItem(VOTES_STORAGE_KEY);
-      return saved ? (JSON.parse(saved) as Record<string, boolean>) : { 'valpo-sandboard': true, 'cusco-palcoyo': true };
+      return saved ? (JSON.parse(saved) as Record<string, boolean>) : { 'santiago-cajon': true, 'cusco-palcoyo': true };
     } catch {
-      return { 'valpo-sandboard': true, 'cusco-palcoyo': true };
+      return { 'santiago-cajon': true, 'cusco-palcoyo': true };
     }
   });
 
@@ -98,6 +106,10 @@ export function App() {
         {activeTab === 'culture' && <CulturePage data={tripData} initialStopId={selectedStopId} />}
 
         {activeTab === 'budget' && <BudgetPage data={tripData} />}
+
+        {activeTab === 'options' && (
+          <OptionsPage data={tripData} votes={votes} onToggleVote={handleToggleVote} />
+        )}
       </div>
 
       <footer className="editorial-footer">

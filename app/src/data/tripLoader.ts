@@ -2,6 +2,7 @@ import YAML from 'yaml';
 import { marked } from 'marked';
 import type {
   BudgetData,
+  FamilyOptionsData,
   FlightsData,
   HotelsData,
   PackingData,
@@ -63,6 +64,7 @@ export function loadTripData(): TripData {
   const restaurantsParsed = parseMarkdownDocument<Omit<RestaurantsData, 'bodyHtml'>>(getRawBySuffix('trip/logistics/restaurants.md'));
   const packingParsed = parseMarkdownDocument<Omit<PackingData, 'bodyHtml'>>(getRawBySuffix('trip/logistics/packing-and-prep.md'));
   const budgetParsed = parseMarkdownDocument<Omit<BudgetData, 'bodyHtml'>>(getRawBySuffix('trip/budget.md'));
+  const optionsParsed = parseMarkdownDocument<Omit<FamilyOptionsData, 'bodyHtml'>>(getRawBySuffix('trip/options.md'));
 
   return {
     overview,
@@ -73,6 +75,7 @@ export function loadTripData(): TripData {
     restaurants: { ...restaurantsParsed.frontmatter, bodyHtml: restaurantsParsed.bodyHtml },
     packing: { ...packingParsed.frontmatter, bodyHtml: packingParsed.bodyHtml },
     budget: { ...budgetParsed.frontmatter, bodyHtml: budgetParsed.bodyHtml },
+    options: { ...optionsParsed.frontmatter, bodyHtml: optionsParsed.bodyHtml },
   };
 }
 

@@ -21,7 +21,7 @@ categories:
       - name: "Domestic Outbound SCL → Calama (LATAM nonstop, 5 pax w/ bags)"
         comfortableEur: 337
         luxuryEur: 370
-        note: "Fri Jul 23 morning flight (JetSMART base ~€229; LATAM recommended for baggage & reliability)"
+        note: "Thu Jul 22 morning flight (lands ~10:30 AM directly in time for Codelco's 1:00 PM Chuquicamata tour!)"
       - name: "Regional Return Cusco → Santiago (LATAM nonstop, 5 pax)"
         comfortableEur: 800
         luxuryEur: 830
@@ -29,18 +29,18 @@ categories:
   - id: "transports"
     label: "Local Transports"
     icon: "bus"
-    description: "Private airport vans, Valparaíso transfer, Lake Titicaca boat & border assist, Ruta del Sol"
-    comfortableEur: 1655
-    luxuryEur: 1950
+    description: "Private Santiago Andes van, Calama–Chuquicamata–San Pedro van, Titicaca boat & border assist, Ruta del Sol"
+    comfortableEur: 1675
+    luxuryEur: 1990
     items:
-      - name: "Santiago ↔ Valparaíso & Concón private family van (2 days)"
-        comfortableEur: 320
-        luxuryEur: 380
-        note: "Door-to-door private Sprinter van with luggage space"
-      - name: "Calama Airport ↔ San Pedro private transfers"
-        comfortableEur: 140
-        luxuryEur: 160
-        note: "Pre-booked private van meeting morning flight"
+      - name: "Santiago → Cajón del Maipo / Farellones private family van (full day)"
+        comfortableEur: 260
+        luxuryEur: 320
+        note: "Door-to-door private minivan on Tue Jul 20 (Spanish driver fine)"
+      - name: "Calama Airport → Chuquicamata (4h wait w/ luggage) → San Pedro private van"
+        comfortableEur: 220
+        luxuryEur: 260
+        note: "Thu Jul 22 Spanish-speaking private van + Codelco's Chuquicamata tour itself is FREE!"
       - name: "Uyuni → La Paz transfer (baseline: overnight tourist bus)"
         comfortableEur: 200
         luxuryEur: 200
@@ -60,22 +60,22 @@ categories:
   - id: "tours"
     label: "Guided Tours & Adventures"
     icon: "compass"
-    description: "Private 4x4 Uyuni, Cajón del Maipo, Atacama lagoons, Tiwanaku/Cholitas, Sacred Valley & Machu Picchu"
-    comfortableEur: 7950
-    luxuryEur: 9150
+    description: "Private 4x4 Uyuni, Atacama lagoons & stargazing, Tiwanaku/Cholitas, Sacred Valley & Machu Picchu"
+    comfortableEur: 7630
+    luxuryEur: 8790
     items:
-      - name: "Santiago Andes day (Cajón del Maipo / Farellones snow) + Valparaíso street-art & Concón sandboarding"
-        comfortableEur: 680
-        luxuryEur: 820
-        note: "Includes private van/guide for Cajón del Maipo or snow park + Valpo muralist & sandboards"
-      - name: "San Pedro de Atacama excursions (Valle de la Luna, Cejar, Miscanti/Piedras Rojas, El Tatio, e-bikes & private stargazing)"
+      - name: "Santiago activities (Cajón del Maipo picnic / Farellones snow, Sky Costanera & museums · Chuquicamata is FREE!)"
+        comfortableEur: 360
+        luxuryEur: 460
+        note: "Skipping Valparaíso saves ~€320; Codelco's 4-hour Chuquicamata mine tour is €0!"
+      - name: "San Pedro de Atacama excursions (Valle de la Luna, Cejar/Baltinache, Miscanti/Piedras Rojas, El Tatio, e-bikes & stargazing)"
         comfortableEur: 1350
         luxuryEur: 1650
-        note: "4 full days of desert highlights & high-altitude acclimatization"
-      - name: "San Pedro → Uyuni Private 4x4 Expedition (3D/2N+ vehicle, driver, meals, park fees)"
+        note: "4 full relaxed desert days after arriving Thu Jul 22 evening"
+      - name: "San Pedro → Uyuni Private 4x4 Expedition (1 Land Cruiser, driver w/ basic EN/FR, meals, park fees)"
         comfortableEur: 2150
         luxuryEur: 2450
-        note: "Add bilingual guide / 2nd 4x4 toggle below if wanting extra space + dedicated guide"
+        note: "With 2 strong Spanish speakers in the family, 1 private Land Cruiser fits all 5 smoothly!"
       - name: "La Paz adventures (Valle de la Luna, Tiwanaku ruins & Sunday Cholitas Wrestling)"
         comfortableEur: 400
         luxuryEur: 520
@@ -91,22 +91,18 @@ categories:
   - id: "accommodation"
     label: "Hotels & Stays"
     icon: "bed"
-    description: "26 nights on ground × 2 rooms (1 Double + 1 Triple/Family unit) across all 8 stops"
+    description: "26 nights on ground × 2 rooms (1 Double + 1 Triple/Family unit) across all stops"
     comfortableEur: 7770
-    luxuryEur: 17410
+    luxuryEur: 17500
     items:
-      - name: "Santiago (5 nights: Jul 18–20, Jul 22 & Aug 12 · 2 rooms)"
+      - name: "Santiago (5 nights: Jul 18–21 arrival + Aug 12 farewell · 2 rooms)"
         comfortableEur: 1550
         luxuryEur: 3100
         note: "4★ Luciano K Lastarria vs. 5★ The Singular / W Santiago"
-      - name: "Valparaíso (1 night: Jul 21 · 2 rooms)"
-        comfortableEur: 290
-        luxuryEur: 590
-        note: "Hotel Fauna vs. Casa Higueras boutique mansion"
-      - name: "San Pedro de Atacama (4 nights: Jul 23–26 · 2 rooms)"
-        comfortableEur: 1160
-        luxuryEur: 2720
-        note: "3★ Adobe boutique vs. 4.5–5★ Terrantai / Nayara"
+      - name: "San Pedro de Atacama (5 nights: Jul 22–26 incl. post-Chuquicamata arrival · 2 rooms)"
+        comfortableEur: 1450
+        luxuryEur: 3400
+        note: "3★ Adobe boutique vs. 4.5–5★ Terrantai / Nayara (zero night in Calama!)"
       - name: "Altiplano & Uyuni Salt Hotels (3 nights: Jul 27–29 · 2 rooms)"
         comfortableEur: 990
         luxuryEur: 2280
@@ -152,11 +148,11 @@ optionalUpgrades:
     category: "accommodation"
     rationale: "Turns the coldest 3 nights of the trip into the most memorable comfort highlight (only applies if Hotels are on Comfortable)."
   - id: "second-4x4-guide"
-    label: "Second 4x4 Vehicle + Dedicated French/English Guide (Atacama → Uyuni)"
+    label: "Optional Extra-Space Upgrade: Second 4x4 Vehicle (Atacama → Uyuni)"
     deltaEur: 1150
     defaultEnabled: false
     category: "tours"
-    rationale: "Guaranteed window seats for all 5 travelers, zero roof-rack cramping, and a dedicated private guide."
+    rationale: "Not needed for language (your 2 Spanish speakers + basic EN/FR driver fit in 1 Land Cruiser!) — purely for extra legroom & guaranteed window seats."
   - id: "perurail-titicaca"
     label: "Upgrade Puno → Cusco to PeruRail Titicaca Luxury Panoramic Train"
     deltaEur: 1450
@@ -173,4 +169,4 @@ optionalUpgrades:
 
 ## Budget Philosophy: Real Booked Airfare + Smart Comfort
 
-Our **Iberia international flights are locked in at €4,673 total (€934.53/person including checked luggage)** — right in the sweet spot for peak French summer holidays. Keeping most stays in the charming 3.5–4★ Comfortable tier while selectively upgrading the Uyuni Salt Hotel and the Uyuni → La Paz flight gives the whole family a 27-day dream trip without blank-check luxury pricing.
+Our **Iberia international flights are locked in at €4,673 total (€934.53/person including checked luggage)** — right in the sweet spot for peak French summer holidays. Skipping Valparaíso for a free **Chuquicamata copper mine** stopover on Thursday Jul 22 actually reduces total tour costs slightly while giving us a calmer pace in Santiago and San Pedro de Atacama.

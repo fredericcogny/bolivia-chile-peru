@@ -197,6 +197,12 @@ export interface HotelsData {
   bodyHtml: string;
 }
 
+export interface TransportOperator {
+  name: string;
+  url: string;
+  note: string;
+}
+
 export interface TransportSegment {
   id: string;
   from: string;
@@ -205,7 +211,9 @@ export interface TransportSegment {
   modeLabel: string;
   duration: string;
   estCostEur: number;
+  languageNote?: string;
   highlights: string;
+  operators?: TransportOperator[];
 }
 
 export interface TransportData {
@@ -299,6 +307,31 @@ export interface BudgetData {
   bodyHtml: string;
 }
 
+export interface DiscussionOption {
+  id: string;
+  name: string;
+  region: string;
+  country: string;
+  coordinates: [number, number];
+  photo: string;
+  credit: string;
+  daysNeeded: string;
+  winterFit: string;
+  vibe: string;
+  whyCool: string;
+  tradeOff: string;
+  howToSwap: string;
+  mapsUrl: string;
+  infoUrl: string;
+}
+
+export interface FamilyOptionsData {
+  title: string;
+  subtitle: string;
+  options: DiscussionOption[];
+  bodyHtml: string;
+}
+
 export interface TripData {
   overview: TripOverview;
   stops: TripStop[];
@@ -308,4 +341,5 @@ export interface TripData {
   restaurants: RestaurantsData;
   packing: PackingData;
   budget: BudgetData;
+  options: FamilyOptionsData;
 }
