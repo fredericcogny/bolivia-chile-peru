@@ -8,8 +8,8 @@ tagline: "Quad-biking past shimmering Inca salt pools, cloud-forest trains & sun
 planetId: "lost-empire"
 dayStart: 18
 dayEnd: 20
-dateStart: "2027-07-24"
-dateEnd: "2027-07-26"
+dateStart: "2027-07-29"
+dateEnd: "2027-07-31"
 nights: 3
 extraNightsNote: "Night 18 in Sacred Valley (Jul 24), Night 19 in Aguas Calientes (Jul 25), and Night 20 back in Cusco (Jul 26)."
 coordinates: [-13.1631, -72.5450]
@@ -18,10 +18,15 @@ maxAltitudeM: 2870
 tempDayC: 21
 tempNightC: 6
 transportFromPrev:
-  mode: "train"
-  label: "Private Sacred Valley Van + Panoramic Vistadome Train"
-  duration: "1h 35m scenic rail"
-  distanceKm: 112
+  mode: "bus"
+  label: "Ruta del Sol Curated Coach (Puno → Cusco) + Sacred Valley Van"
+  duration: "9h 30m scenic stops + 1h 35m Vistadome rail"
+  distanceKm: 390
+  alternativeRoute:
+    mode: "train"
+    label: "Upgrade Option (Day 17): PeruRail Titicaca Panoramic Train + Vistadome"
+    duration: "10h 30m open-air observation train (+€1,450 for 5)"
+    note: "White-tablecloth lunch, live Andean music, and open-air Altiplano observation car."
 vibes: ["adventure", "culture", "wildlife", "photography"]
 familyPitch:
   teens: "Feed fuzzy alpacas & llamas at Awana Kancha, tear across the Sacred Valley on quads/mountain bikes to 3,000 dazzling salt terraces, ride a glass-roofed train into the jungle, and stand inside one of the New Seven Wonders of the World!"
@@ -45,15 +50,15 @@ photos:
     credit: "Diego Baravelli, Wikimedia Commons (CC BY-SA 4.0)"
 days:
   - day: 18
-    date: "2027-07-24"
-    weekday: "Sat"
+    date: "2027-07-29"
+    weekday: "Thu"
     title: "Sacred Valley — Alpacas, Pisac Ruins & Chinchero Weavers"
     summary: "Drop from Cusco into the lush, warm Sacred Valley (2,870 m) with a private van & guide! Hand-feed llamas, alpacas, and rare vicuñas at Awana Kancha, explore the dramatic mountaintop ruins and vibrant craft market of Pisac, and watch Chinchero artisans dye alpaca wool using cochineal, flowers, and mountain roots."
     highlights: ["Feed llamas & alpacas at Awana Kancha", "Mountaintop Pisac Inca citadel & artisan market", "Chinchero natural-dye textile workshop", "Peaceful garden stay in the Sacred Valley (Urubamba)"]
     overnight: "Sacred Valley (Urubamba / Yucay)"
   - day: 19
-    date: "2027-07-25"
-    weekday: "Sun"
+    date: "2027-07-30"
+    weekday: "Fri"
     title: "Maras & Moray by Bike/Quad, Ollantaytambo & Cloud-Forest Train"
     summary: "An epic mix of thrills and ancient engineering! Ride mountain bikes or ATV quads across rolling valley trails to the concentric agricultural amphitheater of Moray and the 3,000 gleaming salt pools of Maras. Climb Ollantaytambo's giant stone fortress before boarding the glass-domed Vistadome train down into the cloud forest of Aguas Calientes."
     highlights: ["Mountain biking or quad/ATV tour through Maras & Moray", "Ollantaytambo's living Inca village & monolithic fortress", "Panoramic Vistadome train alongside the roaring Urubamba River", "French-Peruvian celebratory dinner at Indio Feliz"]
@@ -66,8 +71,8 @@ days:
         label: "Maras & Moray Downhill Mountain Biking"
         note: "Mostly gentle downhill dirt tracks with support van following behind."
   - day: 20
-    date: "2027-07-26"
-    weekday: "Mon"
+    date: "2027-07-31"
+    weekday: "Sat"
     title: "Machu Picchu — Sunrise Over the Lost Inca Citadel"
     summary: "The dream day! Catch an early shuttle bus winding up the switchbacks to enter Machu Picchu (2,430 m) in crisp morning light with our private historian guide. Walk Circuit 2 (classic postcard overlook + temples, sundial & llamas grazing on the terraces), plus an optional summit hike up Huayna Picchu or Machu Picchu Mountain! Afternoon scenic train & van back to Cusco."
     highlights: ["Early-morning private guided tour of Machu Picchu (Circuit 2)", "Optional Huayna Picchu or Machu Picchu Mountain summit hike (book 6 months ahead!)", "Spot wild orchids, hummingbirds & resident terrace llamas", "Scenic afternoon train & private return to Cusco"]

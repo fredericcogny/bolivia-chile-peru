@@ -29,8 +29,8 @@ export function TimelinePanel({
     <aside className="atlas-panel timeline-panel" aria-label="25-Day Calendar Timeline">
       <div className="panel-header">
         <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
-          <CalendarDays size={16} color="var(--accent-terracotta)" />
-          <h2>July 2027 Timeline</h2>
+          <CalendarDays size={16} color="#60a5fa" />
+          <h2>25-Day Timeline</h2>
         </div>
 
         <div className="timeline-mode-toggle" role="group" aria-label="Timeline granularity">
@@ -72,7 +72,7 @@ export function TimelinePanel({
                       {String(stop.order).padStart(2, '0')} · DAYS {stop.dayStart}–{stop.dayEnd}
                     </span>
                     <span className="timeline-dates">
-                      {formatShortDate(stop.dateStart)} – {formatShortDate(stop.dateEnd)}
+                      ~{formatShortDate(stop.dateStart)} – {formatShortDate(stop.dateEnd)}
                     </span>
                   </div>
                   <div className="timeline-stop-name">{stop.name}</div>
@@ -103,7 +103,7 @@ export function TimelinePanel({
                       fontWeight: 700,
                       letterSpacing: '0.09em',
                       textTransform: 'uppercase',
-                      color: 'var(--accent-terracotta)',
+                      color: '#60a5fa',
                       display: 'flex',
                       justifyContent: 'space-between',
                     }}
@@ -125,9 +125,7 @@ export function TimelinePanel({
                       >
                         <div className="timeline-day-meta">
                           <span>DAY {d.day}</span>
-                          <span>
-                            {d.weekday}, {formatShortDate(d.date)}
-                          </span>
+                          <span>~{formatShortDate(d.date)}</span>
                         </div>
                         <div className="timeline-day-title">{d.title}</div>
                       </button>

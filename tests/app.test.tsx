@@ -14,6 +14,7 @@ vi.mock('leaflet', () => {
     fitBounds: () => chainable,
     flyToBounds: () => chainable,
     flyTo: () => chainable,
+    setView: () => chainable,
     getZoom: () => 5,
     remove: () => {},
   };
@@ -35,33 +36,44 @@ describe('Across the High Andes Web App', () => {
     localStorage.clear();
   });
 
-  it('renders the editorial masthead, 3-panel atlas, and syncs timeline clicks to the visual detail panel', () => {
+  it('renders clean header without Family Pitch/Wishlist and syncs timeline clicks to detail panel & bottom tabs', () => {
     render(<App />);
 
     expect(document.getElementById('brand-home-btn')).toHaveTextContent('Across the High Andes');
-    expect(screen.getByText('July 2027 Timeline')).toBeInTheDocument();
+    expect(document.getElementById('open-pitch-btn')).toBeNull();
+    expect(screen.getByText('25-Day Timeline')).toBeInTheDocument();
 
     // Click San Pedro de Atacama in timeline
-    const atacamaBtn = document.getElementById('timeline-stop-03-san-pedro-atacama');
-    expect(atacamaBtn).not.toBeNull();
-    fireEvent.click(atacamaBtn!);
-
-    // Right panel updates to San Pedro de Atacama
+    fireEvent.click(document.getElementById('timeline-stop-03-san-pedro-atacama')!);
     expect(screen.getByRole('heading', { name: 'San Pedro de Atacama', level: 2 })).toBeInTheDocument();
+
+    // Switch bottom panel to Where to Stay, Where to Eat, and Getting Here & Upgrades
+    fireEvent.click(document.getElementById('bottom-tab-stay')!);
+    expect(screen.getByText('Where to Stay in San Pedro de Atacama')).toBeInTheDocument();
+
+    fireEvent.click(document.getElementById('bottom-tab-eat')!);
+    expect(screen.getByText('Where to Eat in San Pedro de Atacama')).toBeInTheDocument();
+
+    fireEvent.click(document.getElementById('bottom-tab-transport')!);
+    expect(screen.getByText('Getting to San Pedro de Atacama')).toBeInTheDocument();
 
     // Switch timeline to 25-day view
     fireEvent.click(document.getElementById('timeline-mode-days')!);
     expect(document.getElementById('timeline-day-20')).toBeInTheDocument();
   });
 
-  it('navigates cleanly to Logistics, Culture & History, and Budget pages', () => {
+  it('navigates cleanly to top-level Hotels & Stays, Logistics, Culture & History, and Budget pages', () => {
     render(<App />);
+
+    // Top-level visual Hotels & Stays page
+    fireEvent.click(document.getElementById('nav-tab-hotels')!);
+    expect(screen.getByRole('heading', { name: 'Hotels & Family Stays', level: 1 })).toBeInTheDocument();
+    fireEvent.click(document.getElementById('hotels-filter-04-uyuni-expedition')!);
+    expect(screen.getByText(/Tayka del Desierto/)).toBeInTheDocument();
 
     // Logistics page
     fireEvent.click(document.getElementById('nav-tab-logistics')!);
     expect(screen.getByText('Moving Smoothly Across Three Countries')).toBeInTheDocument();
-    fireEvent.click(document.getElementById('logistics-tab-hotels')!);
-    expect(screen.getByText('Accommodations & Family Stays')).toBeInTheDocument();
 
     // Culture & History page
     fireEvent.click(document.getElementById('nav-tab-culture')!);
@@ -78,14 +90,6 @@ describe('Across the High Andes Web App', () => {
     expect(totalEl!.textContent).not.toBe(initialText);
   });
 
-  it('opens the Family Pitch modal with the Four Planets story', () => {
-    render(<App />);
-    fireEvent.click(document.getElementById('open-pitch-btn')!);
-    expect(screen.getByText('Four Planets in One Summer')).toBeInTheDocument();
-    fireEvent.click(document.getElementById('close-pitch-modal')!);
-    expect(screen.queryByText('Four Planets in One Summer')).not.toBeInTheDocument();
-  });
-
   it('opens the View Full photo carousel with footnotes, next/prev navigation, and All Trip gallery toggle', () => {
     render(<App />);
     const viewFullBtn = document.getElementById('photo-expand-btn');
@@ -96,15 +100,12 @@ describe('Across the High Andes Web App', () => {
     expect(modal).not.toBeNull();
     expect(modal).toHaveTextContent('01 / 03');
 
-    // Step forward with Next button
     fireEvent.click(document.getElementById('carousel-next-btn')!);
     expect(modal).toHaveTextContent('02 / 03');
 
-    // Switch to full 29-photo expedition slideshow
     fireEvent.click(document.getElementById('carousel-scope-all')!);
     expect(modal).toHaveTextContent('/ 29');
 
-    // Close via Escape key
     fireEvent.keyDown(window, { key: 'Escape' });
     expect(document.getElementById('photo-carousel-modal')).toBeNull();
   });

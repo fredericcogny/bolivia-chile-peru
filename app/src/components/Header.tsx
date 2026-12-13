@@ -1,19 +1,18 @@
-import { Compass, Map, Briefcase, BookOpen, Wallet, Sparkles, Heart } from 'lucide-react';
+import { Map, BedDouble, Briefcase, BookOpen, Wallet } from 'lucide-react';
 import type { TripOverview } from '../data/types';
 
-export type PageTab = 'map' | 'logistics' | 'culture' | 'budget';
+export type PageTab = 'map' | 'hotels' | 'logistics' | 'culture' | 'budget';
 
 interface HeaderProps {
   overview: TripOverview;
   activeTab: PageTab;
   onSelectTab: (tab: PageTab) => void;
-  onOpenPitch: () => void;
-  voteCount: number;
 }
 
-export function Header({ overview, activeTab, onSelectTab, onOpenPitch, voteCount }: HeaderProps) {
+export function Header({ overview, activeTab, onSelectTab }: HeaderProps) {
   const navItems: Array<{ id: PageTab; label: string; icon: typeof Map }> = [
     { id: 'map', label: 'Expedition Map', icon: Map },
+    { id: 'hotels', label: 'Hotels & Stays', icon: BedDouble },
     { id: 'logistics', label: 'Logistics', icon: Briefcase },
     { id: 'culture', label: 'Culture & History', icon: BookOpen },
     { id: 'budget', label: 'Budget', icon: Wallet },
@@ -29,7 +28,7 @@ export function Header({ overview, activeTab, onSelectTab, onOpenPitch, voteCoun
           onClick={() => onSelectTab('map')}
         >
           <span className="brand-eyebrow">
-            {overview.countries.join(' · ')} · July 2027
+            {overview.countries.join(' · ')} · Mid-July 2027 (Flexible)
           </span>
           <span className="brand-title">{overview.title}</span>
         </button>
@@ -49,30 +48,6 @@ export function Header({ overview, activeTab, onSelectTab, onOpenPitch, voteCoun
             </button>
           ))}
         </nav>
-
-        <div className="masthead-actions">
-          <button
-            id="open-pitch-btn"
-            type="button"
-            className="btn-editorial primary"
-            onClick={onOpenPitch}
-          >
-            <Sparkles size={15} />
-            <span>Family Pitch</span>
-          </button>
-          <span
-            className="btn-editorial"
-            title="Optional adventures starred by the family"
-            style={{ cursor: 'default' }}
-          >
-            <Heart size={14} fill={voteCount > 0 ? 'currentColor' : 'none'} />
-            <span>Wishlist</span>
-            <span className="vote-counter-badge">{voteCount}</span>
-          </span>
-          <span className="mono" style={{ color: 'var(--ink-muted)', display: 'none' }}>
-            <Compass size={14} />
-          </span>
-        </div>
       </div>
     </header>
   );

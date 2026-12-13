@@ -4,6 +4,7 @@ interface AltitudeChartProps {
   stops: TripStop[];
   selectedStopId: string;
   onSelectStop: (stopId: string) => void;
+  embedded?: boolean;
 }
 
 const SHORT_LABELS: Record<string, string> = {
@@ -17,7 +18,7 @@ const SHORT_LABELS: Record<string, string> = {
   '08-cusco': 'Cusco',
 };
 
-export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeChartProps) {
+export function AltitudeChart({ stops, selectedStopId, onSelectStop, embedded = false }: AltitudeChartProps) {
   const width = 1080;
   const height = 240;
   const padLeft = 58;
@@ -68,7 +69,7 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
   const gridLevels = [0, 1500, 3000, 4500];
 
   return (
-    <section className="elevation-section" aria-label="Altitude and July Climate Profile">
+    <section className={embedded ? '' : 'elevation-section'} aria-label="Altitude and July Climate Profile">
       <div className="section-header-row">
         <div>
           <span className="kicker">Smart Acclimatization Strategy · July Andean Winter</span>

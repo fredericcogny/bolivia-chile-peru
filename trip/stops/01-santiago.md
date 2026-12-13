@@ -8,8 +8,8 @@ tagline: "Snow-crowned Andes skyline, leafy bohemian barrios & warm reunions wit
 planetId: "pacific-foothills"
 dayStart: 1
 dayEnd: 3
-dateStart: "2027-07-07"
-dateEnd: "2027-07-09"
+dateStart: "2027-07-12"
+dateEnd: "2027-07-14"
 nights: 2
 extraNightsNote: "Plus 1 pre-flight night on Jul 11 and 1 farewell buffer night on Jul 30 (4 nights total)."
 coordinates: [-33.4372, -70.6506]
@@ -41,22 +41,22 @@ photos:
     credit: "Wikimedia Commons (CC BY-SA 2.0)"
 days:
   - day: 1
-    date: "2027-07-07"
-    weekday: "Wed"
+    date: "2027-07-12"
+    weekday: "Mon"
     title: "Departure from Lyon (LYS → MAD → SCL)"
     summary: "Evening departure from Lyon via Madrid on Iberia's overnight flight across the Atlantic. Sleep on the plane and wake up over the snowy crest of the Andes!"
     highlights: ["Overnight flight from Lyon via Madrid", "First aerial glimpse of the snow-covered Andes before landing"]
     overnight: "In flight (Iberia)"
   - day: 2
-    date: "2027-07-08"
-    weekday: "Thu"
+    date: "2027-07-13"
+    weekday: "Tue"
     title: "Touchdown in Santiago & Sunset on Cerro San Cristóbal"
     summary: "Morning arrival in Santiago (570 m). Drop bags, shake off jet lag with coffee and pastries in cobbled Barrio Lastarria, ride the historic funicular up Cerro San Cristóbal for crisp winter Andes views, and celebrate arrival with friends."
     highlights: ["Barrio Lastarria & Parque Forestal stroll", "Cerro San Cristóbal funicular & golden hour", "Reunion dinner with friends in Santiago"]
     overnight: "Santiago"
   - day: 3
-    date: "2027-07-09"
-    weekday: "Fri"
+    date: "2027-07-14"
+    weekday: "Wed"
     title: "Santiago with Friends — Markets & Mountain Foothills"
     summary: "A relaxed day exploring with friends: colorful fruit stalls at La Vega & Mercado Central, historic Plaza de Armas, or an optional half-day mountain escape into the Cajón del Maipo canyon."
     highlights: ["La Vega Central exotic fruit tasting", "Museo Chileno de Arte Precolombino (priming our Andean journey!)", "Evening tapas at Bocanariz or Liguria"]

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import { Plane, BedDouble, Bus, Utensils, Backpack, CheckCircle2, Clock } from 'lucide-react';
+import { Plane, BedDouble, Bus, Utensils, Backpack, CheckCircle2, Clock, ExternalLink, MapPin } from 'lucide-react';
 import type { TripData } from '../data/types';
+import { HotelVisualCards } from '../components/HotelVisualCards';
 
 export type LogisticsSubTab = 'flights' | 'hotels' | 'transport' | 'restaurants' | 'packing';
 
@@ -86,7 +87,7 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
         <section style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12, alignItems: 'baseline' }}>
             <div>
-              <h2 className="serif-title" style={{ fontSize: '1.8rem', margin: 0 }}>{data.flights.title}</h2>
+              <h2 className="serif-title" style={{ fontSize: '1.5rem', margin: 0 }}>{data.flights.title}</h2>
               <p style={{ margin: '4px 0 0', color: 'var(--ink-secondary)' }}>{data.flights.subtitle}</p>
             </div>
             <div className="tag-inline terracotta">
@@ -98,10 +99,10 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
             {data.flights.legs.map((leg) => (
               <article key={leg.id} className="flight-leg-card">
                 <div>
-                  <span className="mono" style={{ color: 'var(--accent-terracotta)', fontWeight: 700 }}>
+                  <span className="mono" style={{ color: '#60a5fa', fontWeight: 700 }}>
                     DAY {leg.day}
                   </span>
-                  <div className="mono" style={{ fontSize: '0.78rem', color: 'var(--ink-muted)' }}>{leg.date}</div>
+                  <div className="mono" style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>~{leg.date}</div>
                   <span
                     className={`tag-inline ${leg.status.includes('Upgrade') ? 'ochre' : 'sage'}`}
                     style={{ marginTop: 6 }}
@@ -116,13 +117,13 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
                     <span style={{ fontWeight: 600, fontSize: '0.9rem' }}>{leg.airline}</span>
                     <span style={{ fontSize: '0.82rem', color: 'var(--ink-muted)' }}>· {leg.duration}</span>
                   </div>
-                  <p style={{ margin: '6px 0 4px', fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>{leg.notes}</p>
-                  <div style={{ fontSize: '0.78rem', color: 'var(--ink-muted)' }}>Baggage: {leg.baggage}</div>
+                  <p style={{ margin: '6px 0 4px', fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>{leg.notes}</p>
+                  <div style={{ fontSize: '0.76rem', color: 'var(--ink-muted)' }}>Baggage: {leg.baggage}</div>
                 </div>
 
                 <div style={{ textAlign: 'right' }}>
-                  <div className="serif-title" style={{ fontSize: '1.65rem' }}>€{leg.totalEur.toLocaleString()}</div>
-                  <div className="mono" style={{ fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
+                  <div className="serif-title" style={{ fontSize: '1.35rem' }}>€{leg.totalEur.toLocaleString()}</div>
+                  <div className="mono" style={{ fontSize: '0.74rem', color: 'var(--ink-muted)' }}>
                     ~€{leg.perPersonEur}/person
                   </div>
                 </div>
@@ -142,10 +143,10 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
 
       {/* HOTELS */}
       {subTab === 'hotels' && (
-        <section style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 14, alignItems: 'center' }}>
             <div>
-              <h2 className="serif-title" style={{ fontSize: '1.8rem', margin: 0 }}>{data.hotels.title}</h2>
+              <h2 className="serif-title" style={{ fontSize: '1.5rem', margin: 0 }}>{data.hotels.title}</h2>
               <p style={{ margin: '4px 0 0', color: 'var(--ink-secondary)' }}>{data.hotels.subtitle}</p>
             </div>
             <div className="tier-segmented" role="group" aria-label="Hotel tier display">
@@ -173,47 +174,24 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
             </div>
           </div>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
             {data.hotels.stays.map((stay) => (
               <article key={stay.stopId} className="editorial-card">
-                <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
                   <div>
                     <span className="kicker">
                       {stay.nights} {stay.nights === 1 ? 'Night' : 'Nights'} · {stay.dates} · 2 Family Rooms
                     </span>
-                    <h3>{stay.location}</h3>
+                    <h3 style={{ margin: '4px 0 0' }}>{stay.location}</h3>
                   </div>
                 </div>
 
-                <div className="hotel-compare-grid">
-                  <div className={`hotel-tier-box ${hotelTierHighlight === 'comfortable' ? 'highlighted' : ''}`}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 8 }}>
-                      <span className="tag-inline sage">Comfortable · {stay.comfortable.stars}</span>
-                      <strong className="mono">€{stay.comfortable.totalEur.toLocaleString()}</strong>
-                    </div>
-                    <h4 style={{ margin: '8px 0 4px', fontSize: '0.98rem' }}>{stay.comfortable.name}</h4>
-                    <p style={{ margin: '0 0 6px', fontSize: '0.84rem', color: 'var(--ink-secondary)' }}>
-                      {stay.comfortable.highlight}
-                    </p>
-                    <div className="mono" style={{ fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
-                      ~€{stay.comfortable.nightlyPerRoomEur}/room/night
-                    </div>
-                  </div>
-
-                  <div className={`hotel-tier-box ${hotelTierHighlight === 'luxury' ? 'highlighted' : ''}`}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 8 }}>
-                      <span className="tag-inline ochre">Boutique / Luxury · {stay.luxury.stars}</span>
-                      <strong className="mono">€{stay.luxury.totalEur.toLocaleString()}</strong>
-                    </div>
-                    <h4 style={{ margin: '8px 0 4px', fontSize: '0.98rem' }}>{stay.luxury.name}</h4>
-                    <p style={{ margin: '0 0 6px', fontSize: '0.84rem', color: 'var(--ink-secondary)' }}>
-                      {stay.luxury.highlight}
-                    </p>
-                    <div className="mono" style={{ fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
-                      ~€{stay.luxury.nightlyPerRoomEur}/room/night
-                    </div>
-                  </div>
-                </div>
+                <HotelVisualCards
+                  stay={stay}
+                  highlightTier={hotelTierHighlight}
+                  showLocalMap
+                  mapIdPrefix="logistics-hotel-map"
+                />
               </article>
             ))}
           </div>
@@ -226,7 +204,7 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
       {subTab === 'transport' && (
         <section style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
           <div>
-            <h2 className="serif-title" style={{ fontSize: '1.8rem', margin: 0 }}>{data.transport.title}</h2>
+            <h2 className="serif-title" style={{ fontSize: '1.5rem', margin: 0 }}>{data.transport.title}</h2>
             <p style={{ margin: '4px 0 0', color: 'var(--ink-secondary)' }}>{data.transport.subtitle}</p>
           </div>
 
@@ -243,7 +221,7 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
                 <div className="mono" style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginBottom: 8 }}>
                   Duration: {seg.duration}
                 </div>
-                <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>{seg.highlights}</p>
+                <p style={{ margin: 0, fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>{seg.highlights}</p>
               </article>
             ))}
           </div>
@@ -254,55 +232,73 @@ export function LogisticsPage({ data, initialSubTab = 'flights' }: LogisticsPage
 
       {/* RESTAURANTS */}
       {subTab === 'restaurants' && (
-        <section style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
           <div>
-            <h2 className="serif-title" style={{ fontSize: '1.8rem', margin: 0 }}>{data.restaurants.title}</h2>
+            <h2 className="serif-title" style={{ fontSize: '1.5rem', margin: 0 }}>{data.restaurants.title}</h2>
             <p style={{ margin: '4px 0 0', color: 'var(--ink-secondary)' }}>{data.restaurants.subtitle}</p>
           </div>
 
-          <div className="editorial-grid-2">
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
             {data.restaurants.stops.map((cityBlock) => (
               <article key={cityBlock.stopId} className="editorial-card">
                 <span className="kicker">Culinary Guide</span>
-                <h3>{cityBlock.city}</h3>
+                <h3 style={{ marginBottom: 8 }}>{cityBlock.city}</h3>
 
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: '8px 0 14px' }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: '0 0 16px' }}>
                   {cityBlock.mustTry.map((dish) => (
-                    <span key={dish} className="tag-inline">
+                    <span key={dish} className="tag-inline cobalt">
                       {dish}
                     </span>
                   ))}
                 </div>
 
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div className="editorial-grid-3">
                   {cityBlock.spots.map((spot) => (
-                    <div
-                      key={spot.name}
-                      style={{
-                        padding: '10px 12px',
-                        background: 'var(--bg-canvas)',
-                        borderRadius: 'var(--radius-sm)',
-                        border: '1px solid var(--border-hairline)',
-                      }}
-                    >
-                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-                        <strong style={{ fontSize: '0.92rem' }}>{spot.name}</strong>
-                        <span
-                          className={`tag-inline ${
-                            spot.tier.includes('Splurge')
-                              ? 'terracotta'
-                              : spot.tier.includes('Casual')
-                                ? 'sage'
-                                : 'cobalt'
-                          }`}
-                        >
-                          {spot.tier}
-                        </span>
+                    <div key={spot.name} className="visual-place-card">
+                      <div className="place-card-media">
+                        <img src={spot.photo} alt={spot.name} loading="lazy" />
+                        <div className="place-card-media-badges">
+                          <span className={`tag-inline ${spot.tier.includes('Splurge') ? 'terracotta' : 'sage'}`}>
+                            {spot.tier}
+                          </span>
+                          <span className="place-price-pill">{spot.priceRange}</span>
+                        </div>
                       </div>
-                      <div style={{ fontSize: '0.78rem', color: 'var(--ink-muted)', marginTop: 2 }}>{spot.style}</div>
-                      <p style={{ margin: '5px 0 0', fontSize: '0.83rem', color: 'var(--ink-secondary)' }}>
-                        {spot.note}
-                      </p>
+                      <div className="place-card-body">
+                        <h4 className="place-card-title">{spot.name}</h4>
+                        <div className="place-card-meta">
+                          <span>{spot.style}</span>
+                        </div>
+                        <div className="place-dish-callout">
+                          <strong>Signature:</strong> {spot.signatureDish}
+                        </div>
+                        <p className="place-card-desc">{spot.note}</p>
+                        <div className="place-card-footer">
+                          <span style={{ fontSize: '0.72rem', color: 'var(--ink-muted)' }}>{spot.neighborhood.split('·')[0].trim()}</span>
+                          <div className="place-card-actions">
+                            <a
+                              href={spot.mapsUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn-editorial"
+                              style={{ padding: '4px 8px', fontSize: '0.72rem' }}
+                            >
+                              <MapPin size={12} />
+                              <span>Map</span>
+                            </a>
+                            <a
+                              href={spot.bookingUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn-editorial primary"
+                              style={{ padding: '4px 9px', fontSize: '0.72rem' }}
+                            >
+                              <span>Book</span>
+                              <ExternalLink size={11} />
+                            </a>
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   ))}
                 </div>

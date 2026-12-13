@@ -8,8 +8,8 @@ tagline: "Technicolor street-art hills, wooden Victorian funiculars & sandboardi
 planetId: "pacific-foothills"
 dayStart: 4
 dayEnd: 5
-dateStart: "2027-07-10"
-dateEnd: "2027-07-11"
+dateStart: "2027-07-15"
+dateEnd: "2027-07-16"
 nights: 2
 extraNightsNote: "1 night in Valparaíso (Jul 10) + 1 night back in Santiago (Jul 11) for an effortless morning flight to Atacama."
 coordinates: [-33.0472, -71.6127]
@@ -41,15 +41,15 @@ photos:
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
   - day: 4
-    date: "2027-07-10"
-    weekday: "Sat"
+    date: "2027-07-15"
+    weekday: "Thu"
     title: "Valparaíso's Painted Hills & Historic Funiculars"
     summary: "Morning private transfer through the vine-covered Casablanca Valley to the Pacific port of Valparaíso. Explore the labyrinth of murals across Cerro Alegre and Cerro Concepción with a local street-art guide, ride historic wooden ascensores, and watch sunset over the bay."
     highlights: ["Street-art walking tour of Cerro Alegre & Concepción", "Ride historic wooden funiculars (Ascensor Reina Victoria & Concepción)", "Pablo Neruda's quirky clifftop house La Sebastiana", "Harbor-view dinner on the hills"]
     overnight: "Valparaíso (Cerro Alegre)"
   - day: 5
-    date: "2027-07-11"
-    weekday: "Sun"
+    date: "2027-07-16"
+    weekday: "Fri"
     title: "Concón Pacific Sandboarding & Return to Santiago"
     summary: "Drive 25 minutes up the coast to the towering golden sand dunes of Concón overlooking the crashing Pacific Ocean for a high-energy family sandboarding session! Refuel with hot seaside empanadas, spot lounging sea lions along Reñaca's rocks, then return comfortably to Santiago for tomorrow's flight north."
     highlights: ["Sandboarding on the Concón coastal dunes", "Crispy empanadas at Las Deliciosas in Concón", "Sea lion colony lookout along the Pacific coast", "Evening return to Santiago (ready for early flight)"]

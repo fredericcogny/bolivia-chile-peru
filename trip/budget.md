@@ -95,35 +95,35 @@ categories:
     comfortableEur: 6880
     luxuryEur: 15430
     items:
-      - name: "Santiago (4 nights: Jul 8–9, Jul 11, Jul 30 · 2 rooms)"
+      - name: "Santiago (4 nights: Jul 13–14, Jul 16, Aug 4 · 2 rooms)"
         comfortableEur: 1240
         luxuryEur: 2480
         note: "4★ Gran Palace/Lastarria vs. 5★ The Singular/W Santiago"
-      - name: "Valparaíso (1 night: Jul 10 · 2 rooms)"
+      - name: "Valparaíso (1 night: Jul 15 · 2 rooms)"
         comfortableEur: 290
         luxuryEur: 590
         note: "Hotel Fauna vs. Casa Higueras boutique mansion"
-      - name: "San Pedro de Atacama (4 nights: Jul 12–15 · 2 rooms)"
+      - name: "San Pedro de Atacama (4 nights: Jul 17–20 · 2 rooms)"
         comfortableEur: 1160
         luxuryEur: 2720
         note: "3★ Adobe boutique vs. 4.5–5★ Terrantai / Nayara"
-      - name: "Altiplano & Uyuni Salt Hotels (3 nights: Jul 16–18 · 2 rooms)"
+      - name: "Altiplano & Uyuni Salt Hotels (3 nights: Jul 21–23 · 2 rooms)"
         comfortableEur: 990
         luxuryEur: 2280
         note: "Private desert lodge + 2 nights Salt Hotel (Cristal Samaña vs. Palacio de Sal)"
-      - name: "La Paz (2 nights: Jul 19–20 · 2 rooms)"
+      - name: "La Paz (2 nights: Jul 24–25 · 2 rooms)"
         comfortableEur: 480
         luxuryEur: 1000
         note: "4★ Stannum Boutique vs. 5★ Atix Hotel"
-      - name: "Lake Titicaca — Isla del Sol + Puno (2 nights: Jul 21–22 · 2 rooms)"
+      - name: "Lake Titicaca — Isla del Sol + Puno (2 nights: Jul 26–27 · 2 rooms)"
         comfortableEur: 540
         luxuryEur: 1040
         note: "Ecolodge La Estancia + lakefront Puno hotel"
-      - name: "Sacred Valley + Aguas Calientes (2 nights: Jul 24–25 · 2 rooms)"
+      - name: "Sacred Valley + Aguas Calientes (2 nights: Jul 29–30 · 2 rooms)"
         comfortableEur: 680
         luxuryEur: 1720
         note: "Sonesta Yucay + Tierra Viva vs. Tambo del Inka + Inkaterra"
-      - name: "Cusco Historic Center (5 nights: Jul 23 & Jul 26–29 · 2 rooms)"
+      - name: "Cusco Historic Center (5 nights: Jul 28 & Jul 31–Aug 3 · 2 rooms)"
         comfortableEur: 1500
         luxuryEur: 3600
         note: "Hilton Garden Inn / Sonesta vs. JW Marriott El Convento"

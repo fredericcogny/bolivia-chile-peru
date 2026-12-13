@@ -1,9 +1,10 @@
 ---
 title: "Across the High Andes"
 subtitle: "A 25-Day Family Expedition Through Chile, Bolivia & Peru"
-windowLabel: "July 7 – July 31, 2027 (Landing Lyon Aug 1)"
-startDate: "2027-07-07"
-endDate: "2027-07-31"
+windowLabel: "Mid-July – Early August 2027 · Flexible from Jul 11 (Sample: Jul 12 – Aug 5)"
+flexibilityNote: "Flexible departure mid-July (earliest July 11, 2027) — exact weekday flexible."
+startDate: "2027-07-12"
+endDate: "2027-08-05"
 durationDays: 25
 groundNights: 23
 flightNights: 2

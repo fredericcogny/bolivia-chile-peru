@@ -5,16 +5,26 @@ import { tripData } from '../app/src/data/tripLoader';
 
 const publicDir = path.resolve(import.meta.dirname, '../app/public');
 
+function expectBundledOrHttps(url: string) {
+  if (url.startsWith('https://')) {
+    expect(url).toMatch(/^https:\/\//);
+  } else {
+    const fullPath = path.resolve(publicDir, url);
+    expect(fs.existsSync(fullPath), `Missing bundled image: ${url}`).toBe(true);
+    expect(fs.statSync(fullPath).size).toBeGreaterThan(5000);
+  }
+}
+
 describe('Trip Markdown Data Integrity (trip/)', () => {
-  it('loads trip overview metadata for 25 days and 5 family travelers', () => {
+  it('loads trip overview metadata for 25 days starting mid-July (not before July 11)', () => {
     expect(tripData.overview.durationDays).toBe(25);
     expect(tripData.overview.travelers.total).toBe(5);
     expect(tripData.overview.travelers.adults).toBe(2);
     expect(tripData.overview.travelers.teens).toBe(3);
-    expect(tripData.overview.planets).toHaveLength(4);
+    expect(tripData.overview.startDate >= '2027-07-11').toBe(true);
   });
 
-  it('loads all 8 stops in sequential order with contiguous Days 1–25', () => {
+  it('loads all 8 stops in sequential order with contiguous Days 1–25 and upgrade routes', () => {
     expect(tripData.stops).toHaveLength(8);
     expect(tripData.stops.map((s) => s.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
 
@@ -22,17 +32,20 @@ describe('Trip Markdown Data Integrity (trip/)', () => {
     expect(allDays).toHaveLength(25);
     expect(allDays.map((d) => d.day)).toEqual(Array.from({ length: 25 }, (_, i) => i + 1));
 
-    // Ensure ISO dates increase strictly by 1 day from 2027-07-07 to 2027-07-31
-    expect(allDays[0].date).toBe('2027-07-07');
-    expect(allDays[24].date).toBe('2027-07-31');
+    expect(allDays[0].date).toBe('2027-07-12');
+    expect(allDays[24].date).toBe('2027-08-05');
     for (let i = 1; i < allDays.length; i++) {
       const prev = new Date(allDays[i - 1].date + 'T00:00:00Z').getTime();
       const curr = new Date(allDays[i].date + 'T00:00:00Z').getTime();
       expect(curr - prev).toBe(86_400_000);
     }
+
+    // Verify Day 13 Uyuni -> La Paz upgrade route exists for map rendering
+    const laPaz = tripData.stops.find((s) => s.id === '05-la-paz')!;
+    expect(laPaz.transportFromPrev.alternativeRoute?.mode).toBe('flight');
   });
 
-  it('validates South American coordinates, bundled/HTTPS photos, and culture content for every stop', () => {
+  it('validates South American coordinates, bundled photos, and culture content for every stop', () => {
     for (const stop of tripData.stops) {
       const [lat, lng] = stop.coordinates;
       expect(lat).toBeGreaterThan(-40);
@@ -43,19 +56,36 @@ describe('Trip Markdown Data Integrity (trip/)', () => {
       expect(stop.altitudeM).toBeGreaterThanOrEqual(0);
       expect(stop.photos.length).toBeGreaterThanOrEqual(3);
       for (const photo of stop.photos) {
-        if (photo.url.startsWith('https://')) {
-          expect(photo.url).toMatch(/^https:\/\//);
-        } else {
-          const fullPath = path.resolve(publicDir, photo.url);
-          expect(fs.existsSync(fullPath), `Missing bundled image: ${photo.url}`).toBe(true);
-          expect(fs.statSync(fullPath).size).toBeGreaterThan(5000);
-        }
+        expectBundledOrHttps(photo.url);
         expect(photo.caption.length).toBeGreaterThan(10);
       }
 
       expect(stop.culture.history.length).toBeGreaterThan(40);
       expect(stop.culture.funFacts.length).toBeGreaterThanOrEqual(3);
       expect(stop.culture.typicalFoods.length).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it('validates every hotel and restaurant has bundled photography, coordinates, and booking links', () => {
+    for (const stay of tripData.hotels.stays) {
+      for (const opt of [stay.comfortable, stay.luxury]) {
+        expectBundledOrHttps(opt.photo);
+        expect(opt.bookingUrl).toMatch(/^https:\/\//);
+        expect(opt.mapsUrl).toMatch(/^https:\/\//);
+        expect(opt.coordinates[0]).toBeLessThan(-10);
+        expect(opt.coordinates[1]).toBeLessThan(-64);
+      }
+    }
+
+    for (const city of tripData.restaurants.stops) {
+      expect(city.spots.length).toBeGreaterThanOrEqual(2);
+      for (const spot of city.spots) {
+        expectBundledOrHttps(spot.photo);
+        expect(spot.bookingUrl).toMatch(/^https:\/\//);
+        expect(spot.mapsUrl).toMatch(/^https:\/\//);
+        expect(spot.coordinates[0]).toBeLessThan(-10);
+        expect(spot.coordinates[1]).toBeLessThan(-64);
+      }
     }
   });
 

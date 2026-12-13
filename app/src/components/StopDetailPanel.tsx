@@ -288,7 +288,7 @@ export function StopDetailPanel({
                   >
                     <div className="day-entry-header">
                       <span className="day-badge">
-                        DAY {d.day} · {d.weekday.toUpperCase()} {d.date.slice(5)}
+                        DAY {d.day} · ~{d.date.slice(5)}
                       </span>
                       <span style={{ fontSize: '0.73rem', color: 'var(--ink-muted)' }}>{d.overnight}</span>
                     </div>

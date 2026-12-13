@@ -3,7 +3,7 @@ import type { TripData, VibeTag } from '../data/types';
 import { TimelinePanel } from '../components/TimelinePanel';
 import { ExpeditionMap } from '../components/ExpeditionMap';
 import { StopDetailPanel } from '../components/StopDetailPanel';
-import { AltitudeChart } from '../components/AltitudeChart';
+import { BottomContextPanel, type BottomTab } from '../components/BottomContextPanel';
 
 interface MapExplorerPageProps {
   data: TripData;
@@ -37,6 +37,7 @@ export function MapExplorerPage({
   onOpenLogistics,
 }: MapExplorerPageProps) {
   const [activeVibe, setActiveVibe] = useState<VibeTag | 'all'>('all');
+  const [bottomTab, setBottomTab] = useState<BottomTab>('altitude');
   const selectedStop = data.stops.find((s) => s.id === selectedStopId) ?? data.stops[0];
 
   return (
@@ -94,13 +95,22 @@ export function MapExplorerPage({
             votes={votes}
             onToggleVote={onToggleVote}
             onOpenCulture={onOpenCulture}
-            onOpenLogistics={onOpenLogistics}
+            onOpenLogistics={(subTab) => {
+              if (subTab === 'restaurants') {
+                setBottomTab('eat');
+              } else {
+                onOpenLogistics(subTab);
+              }
+            }}
           />
         </div>
 
-        <AltitudeChart
-          stops={data.stops}
-          selectedStopId={selectedStop.id}
+        {/* 4-Tab Interactive Deep-Dive Panel below the Map */}
+        <BottomContextPanel
+          data={data}
+          selectedStop={selectedStop}
+          activeTab={bottomTab}
+          onSelectTab={setBottomTab}
           onSelectStop={(id) => onSelectStop(id)}
         />
       </div>

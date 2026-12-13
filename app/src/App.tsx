@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { tripData } from './data/tripLoader';
 import { Header, type PageTab } from './components/Header';
-import { PitchModal } from './components/PitchModal';
 import { MapExplorerPage } from './pages/MapExplorerPage';
+import { HotelsPage } from './pages/HotelsPage';
 import { LogisticsPage, type LogisticsSubTab } from './pages/LogisticsPage';
 import { CulturePage } from './pages/CulturePage';
 import { BudgetPage } from './pages/BudgetPage';
@@ -11,7 +11,7 @@ const VOTES_STORAGE_KEY = 'andes-2027-family-votes-v1';
 
 function parseHashTab(): PageTab {
   const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
-  if (hash === 'logistics' || hash === 'culture' || hash === 'budget' || hash === 'map') {
+  if (hash === 'hotels' || hash === 'logistics' || hash === 'culture' || hash === 'budget' || hash === 'map') {
     return hash;
   }
   return 'map';
@@ -22,7 +22,6 @@ export function App() {
   const [selectedStopId, setSelectedStopId] = useState<string>(tripData.stops[0]?.id ?? '01-santiago');
   const [selectedDay, setSelectedDay] = useState<number | null>(null);
   const [logisticsSubTab, setLogisticsSubTab] = useState<LogisticsSubTab>('flights');
-  const [isPitchOpen, setIsPitchOpen] = useState<boolean>(false);
 
   const [votes, setVotes] = useState<Record<string, boolean>>(() => {
     try {
@@ -64,17 +63,9 @@ export function App() {
     setVotes((prev) => ({ ...prev, [choiceId]: !prev[choiceId] }));
   };
 
-  const voteCount = Object.values(votes).filter(Boolean).length;
-
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      <Header
-        overview={tripData.overview}
-        activeTab={activeTab}
-        onSelectTab={navigateTab}
-        onOpenPitch={() => setIsPitchOpen(true)}
-        voteCount={voteCount}
-      />
+      <Header overview={tripData.overview} activeTab={activeTab} onSelectTab={navigateTab} />
 
       <div style={{ flex: 1 }}>
         {activeTab === 'map' && (
@@ -90,11 +81,17 @@ export function App() {
               navigateTab('culture');
             }}
             onOpenLogistics={(subTab) => {
-              setLogisticsSubTab(subTab);
-              navigateTab('logistics');
+              if (subTab === 'hotels') {
+                navigateTab('hotels');
+              } else {
+                setLogisticsSubTab(subTab);
+                navigateTab('logistics');
+              }
             }}
           />
         )}
+
+        {activeTab === 'hotels' && <HotelsPage data={tripData} />}
 
         {activeTab === 'logistics' && <LogisticsPage data={tripData} initialSubTab={logisticsSubTab} />}
 
@@ -114,18 +111,6 @@ export function App() {
           </div>
         </div>
       </footer>
-
-      {isPitchOpen && (
-        <PitchModal
-          overview={tripData.overview}
-          stops={tripData.stops}
-          onClose={() => setIsPitchOpen(false)}
-          onJumpToStop={(stopId) => {
-            handleSelectStop(stopId);
-            navigateTab('map');
-          }}
-        />
-      )}
     </div>
   );
 }

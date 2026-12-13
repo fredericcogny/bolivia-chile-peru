@@ -72,6 +72,12 @@ export interface TripStop {
     label: string;
     duration: string;
     distanceKm: number;
+    alternativeRoute?: {
+      mode: TransportMode;
+      label: string;
+      duration: string;
+      note: string;
+    };
   };
   vibes: VibeTag[];
   familyPitch: {
@@ -98,6 +104,7 @@ export interface TripOverview {
   title: string;
   subtitle: string;
   windowLabel: string;
+  flexibilityNote?: string;
   startDate: string;
   endDate: string;
   durationDays: number;
@@ -151,6 +158,12 @@ export interface HotelTierOption {
   nightlyPerRoomEur: number;
   totalEur: number;
   highlight: string;
+  neighborhood: string;
+  coordinates: [number, number];
+  photo: string;
+  bookingUrl: string;
+  mapsUrl: string;
+  amenities?: string[];
 }
 
 export interface HotelStay {
@@ -193,6 +206,13 @@ export interface RestaurantSpot {
   name: string;
   style: string;
   tier: string;
+  priceRange: string;
+  neighborhood: string;
+  signatureDish: string;
+  coordinates: [number, number];
+  photo: string;
+  bookingUrl: string;
+  mapsUrl: string;
   note: string;
 }
 
