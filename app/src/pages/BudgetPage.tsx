@@ -9,11 +9,11 @@ interface BudgetPageProps {
 type Tier = 'comfortable' | 'luxury';
 
 const CATEGORY_COLORS: Record<BudgetCategory['id'], string> = {
-  flights: '#e06b48',
-  transports: '#5ba4d6',
-  tours: '#e3a947',
-  accommodation: '#94a8bd',
-  food: '#59b397',
+  flights: '#3b82f6',
+  transports: '#38bdf8',
+  tours: '#60a5fa',
+  accommodation: '#94a3b8',
+  food: '#475569',
 };
 
 export function BudgetPage({ data }: BudgetPageProps) {

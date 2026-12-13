@@ -372,24 +372,24 @@ export function StopDetailPanel({
               {/* Top Carousel Header */}
               <div className="lightbox-topbar">
                 <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-                  <span className="mono" style={{ color: '#e89d82', fontWeight: 600 }}>
+                  <span className="mono" style={{ color: '#60a5fa', fontWeight: 600 }}>
                     {String(carouselIndex + 1).padStart(2, '0')} / {String(activeSlides.length).padStart(2, '0')}
                   </span>
-                  <span style={{ color: 'rgba(250,246,240,0.45)' }}>·</span>
+                  <span style={{ color: 'rgba(148,163,184,0.45)' }}>·</span>
                   <span style={{ fontSize: '0.84rem', fontWeight: 600 }}>
                     Stop {String(currentSlide.stop.order).padStart(2, '0')} — {currentSlide.stop.name} (
                     {currentSlide.stop.country})
                   </span>
                   <span
                     style={{
-                      fontSize: '0.7rem',
-                      fontWeight: 700,
+                      fontSize: '0.68rem',
+                      fontWeight: 600,
                       letterSpacing: '0.08em',
                       textTransform: 'uppercase',
                       padding: '2px 7px',
-                      borderRadius: 3,
-                      background: 'rgba(180, 75, 47, 0.28)',
-                      color: '#f7c5b4',
+                      borderRadius: 4,
+                      background: 'rgba(59, 130, 246, 0.22)',
+                      color: '#93c5fd',
                     }}
                   >
                     {currentSlide.photo.category}

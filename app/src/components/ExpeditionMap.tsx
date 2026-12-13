@@ -12,13 +12,13 @@ interface ExpeditionMapProps {
 }
 
 const MODE_STYLES: Record<TransportMode, { color: string; dashArray?: string; weight: number; label: string }> = {
-  flight: { color: '#e06b48', dashArray: '7, 7', weight: 2.5, label: 'Flight' },
-  van: { color: '#d6dde6', weight: 3, label: 'Private Van' },
-  '4x4': { color: '#e3a947', weight: 3.5, label: '4x4 Altiplano' },
-  boat: { color: '#5ba4d6', dashArray: '4, 5', weight: 3, label: 'Lake Boat' },
-  bus: { color: '#94a8bd', weight: 3, label: 'Scenic Coach' },
-  train: { color: '#59b397', weight: 3.5, label: 'Scenic Train' },
-  cablecar: { color: '#e89d82', weight: 3, label: 'Cable Car' },
+  flight: { color: '#38bdf8', dashArray: '7, 7', weight: 2.5, label: 'Flight' },
+  van: { color: '#cbd5e1', weight: 3, label: 'Private Van' },
+  '4x4': { color: '#3b82f6', weight: 3.5, label: '4x4 Altiplano' },
+  boat: { color: '#0ea5e9', dashArray: '4, 5', weight: 3, label: 'Lake Boat' },
+  bus: { color: '#94a3b8', weight: 3, label: 'Scenic Coach' },
+  train: { color: '#93c5fd', weight: 3.5, label: 'Scenic Train' },
+  cablecar: { color: '#7dd3fc', weight: 3, label: 'Cable Car' },
 };
 
 const DARK_REFERENCE_URL =
@@ -95,10 +95,10 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
       const first = stops[0];
       const last = stops[stops.length - 1];
       L.polyline([last.coordinates, first.coordinates], {
-        color: '#e06b48',
+        color: '#38bdf8',
         weight: 1.8,
         dashArray: '4, 9',
-        opacity: 0.5,
+        opacity: 0.52,
       })
         .bindTooltip('Day 24 Return Nonstop Flight: Cusco (CUZ) → Santiago (SCL)', {
           sticky: true,
@@ -248,19 +248,19 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
             Flight
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#e3a947' }} />
+            <span className="legend-swatch" style={{ background: '#3b82f6' }} />
             4x4 Altiplano
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#d6dde6' }} />
+            <span className="legend-swatch" style={{ background: '#cbd5e1' }} />
             Private Van
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#5ba4d6' }} />
+            <span className="legend-swatch" style={{ background: '#0ea5e9' }} />
             Lake Boat
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#59b397' }} />
+            <span className="legend-swatch" style={{ background: '#93c5fd' }} />
             Scenic Train
           </span>
         </div>
