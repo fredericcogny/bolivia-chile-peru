@@ -97,8 +97,8 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
         <svg viewBox={`0 0 ${width} ${height}`} width="100%" style={{ minWidth: 780, display: 'block' }}>
           <defs>
             <linearGradient id="andesElevFill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#b44b2f" stopOpacity="0.22" />
-              <stop offset="100%" stopColor="#b44b2f" stopOpacity="0.02" />
+              <stop offset="0%" stopColor="#e06b48" stopOpacity="0.28" />
+              <stop offset="100%" stopColor="#e06b48" stopOpacity="0.02" />
             </linearGradient>
           </defs>
 
@@ -111,7 +111,7 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
                   y1={y}
                   x2={width - padRight}
                   y2={y}
-                  stroke="rgba(27,39,53,0.1)"
+                  stroke="rgba(242,237,228,0.1)"
                   strokeDasharray="3,4"
                 />
                 <text
@@ -120,7 +120,7 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
                   textAnchor="end"
                   fontSize="10.5"
                   fontFamily="JetBrains Mono, monospace"
-                  fill="#76808a"
+                  fill="#7b8a9c"
                 >
                   {lvl.toLocaleString()}m
                 </text>
@@ -129,15 +129,14 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
           })}
 
           <path d={areaPath} fill="url(#andesElevFill)" />
-          <path d={peakPath} fill="none" stroke="#c2882a" strokeWidth="1.8" strokeDasharray="5,5" opacity="0.85" />
-          <path d={linePath} fill="none" stroke="#b44b2f" strokeWidth="2.8" strokeLinejoin="round" />
+          <path d={peakPath} fill="none" stroke="#e3a947" strokeWidth="1.8" strokeDasharray="5,5" opacity="0.88" />
+          <path d={linePath} fill="none" stroke="#e06b48" strokeWidth="2.8" strokeLinejoin="round" />
 
           {points.map((p, i) => {
             const cx = getX(i);
             const cy = getY(p.alt);
             const isSelected = p.id === selectedStopId;
             const hasPeakAbove = p.peak > p.alt + 350;
-            // Place sleeping elevation label cleanly below node if a peak curve sits overhead
             const altLabelY = hasPeakAbove && p.alt > 900 ? cy + 19 : cy - 12;
 
             return (
@@ -147,14 +146,14 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
                 onClick={() => p.clickable && onSelectStop(p.id)}
               >
                 {hasPeakAbove && (
-                  <circle cx={cx} cy={getY(p.peak)} r="3.5" fill="#c2882a" stroke="#fffdf9" strokeWidth="1.5" />
+                  <circle cx={cx} cy={getY(p.peak)} r="3.5" fill="#e3a947" stroke="#17202a" strokeWidth="1.5" />
                 )}
                 <circle
                   cx={cx}
                   cy={cy}
                   r={isSelected ? 7.5 : 5}
-                  fill={isSelected ? '#b44b2f' : '#1b2735'}
-                  stroke="#fffdf9"
+                  fill={isSelected ? '#e06b48' : '#f2ede4'}
+                  stroke="#17202a"
                   strokeWidth="2.2"
                 />
                 <text
@@ -164,7 +163,7 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
                   fontSize="10.5"
                   fontWeight={isSelected ? '700' : '600'}
                   fontFamily="JetBrains Mono, monospace"
-                  fill={isSelected ? '#b44b2f' : '#1b2735'}
+                  fill={isSelected ? '#f39577' : '#d5dde7'}
                 >
                   {p.alt.toLocaleString()}m
                 </text>
@@ -174,7 +173,7 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
                   textAnchor="middle"
                   fontSize="11.5"
                   fontWeight={isSelected ? '700' : '600'}
-                  fill={isSelected ? '#b44b2f' : '#1b2735'}
+                  fill={isSelected ? '#f39577' : '#f2ede4'}
                 >
                   {p.label}
                 </text>
@@ -184,7 +183,7 @@ export function AltitudeChart({ stops, selectedStopId, onSelectStop }: AltitudeC
                   textAnchor="middle"
                   fontSize="10"
                   fontFamily="JetBrains Mono, monospace"
-                  fill="#76808a"
+                  fill="#8c9bac"
                 >
                   {p.tempDay}° / {p.tempNight}°C
                 </text>

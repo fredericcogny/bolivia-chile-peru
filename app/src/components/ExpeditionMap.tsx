@@ -12,25 +12,30 @@ interface ExpeditionMapProps {
 }
 
 const MODE_STYLES: Record<TransportMode, { color: string; dashArray?: string; weight: number; label: string }> = {
-  flight: { color: '#b44b2f', dashArray: '7, 7', weight: 2.5, label: 'Flight' },
-  van: { color: '#1b2735', weight: 3, label: 'Private Van' },
-  '4x4': { color: '#c2882a', weight: 3.5, label: '4x4 Altiplano' },
-  boat: { color: '#285c80', dashArray: '4, 5', weight: 3, label: 'Lake Boat' },
-  bus: { color: '#4c5a67', weight: 3, label: 'Scenic Coach' },
-  train: { color: '#366858', weight: 3.5, label: 'Scenic Train' },
-  cablecar: { color: '#8f4c6a', weight: 3, label: 'Cable Car' },
+  flight: { color: '#e06b48', dashArray: '7, 7', weight: 2.5, label: 'Flight' },
+  van: { color: '#d6dde6', weight: 3, label: 'Private Van' },
+  '4x4': { color: '#e3a947', weight: 3.5, label: '4x4 Altiplano' },
+  boat: { color: '#5ba4d6', dashArray: '4, 5', weight: 3, label: 'Lake Boat' },
+  bus: { color: '#94a8bd', weight: 3, label: 'Scenic Coach' },
+  train: { color: '#59b397', weight: 3.5, label: 'Scenic Train' },
+  cablecar: { color: '#e89d82', weight: 3, label: 'Cable Car' },
 };
 
+const DARK_REFERENCE_URL =
+  'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
+
 const BASEMAPS = {
-  editorial: {
-    label: 'Editorial Atlas',
-    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
-    attribution: 'Tiles &copy; Esri &mdash; National Geographic, USGS, NOAA',
+  dark: {
+    label: 'Dark Atlas',
+    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+    attribution: 'Tiles &copy; Esri &mdash; Dark Gray Canvas',
+    includeLabels: true,
   },
-  topo: {
-    label: 'Andes Relief',
-    url: 'https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',
-    attribution: '&copy; OpenStreetMap contributors, SRTM | OpenTopoMap',
+  satellite: {
+    label: 'Satellite Andes',
+    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+    attribution: 'Imagery &copy; Esri &mdash; Maxar, Earthstar Geographics',
+    includeLabels: true,
   },
 };
 
@@ -38,8 +43,9 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
   const tileLayerRef = useRef<L.TileLayer | null>(null);
+  const labelLayerRef = useRef<L.TileLayer | null>(null);
   const markersRef = useRef<Map<string, L.Marker>>(new Map());
-  const [basemap, setBasemap] = useState<'editorial' | 'topo'>('editorial');
+  const [basemap, setBasemap] = useState<'dark' | 'satellite'>('dark');
 
   const selectedIndex = stops.findIndex((s) => s.id === selectedStopId);
   const selectedStop = stops[selectedIndex] ?? stops[0];
@@ -55,11 +61,15 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
       scrollWheelZoom: true,
     });
 
-    const initialLayer = L.tileLayer(BASEMAPS.editorial.url, {
-      attribution: BASEMAPS.editorial.attribution,
-      maxZoom: 17,
+    tileLayerRef.current = L.tileLayer(BASEMAPS.dark.url, {
+      attribution: BASEMAPS.dark.attribution,
+      maxZoom: 16,
     }).addTo(map);
-    tileLayerRef.current = initialLayer;
+
+    labelLayerRef.current = L.tileLayer(DARK_REFERENCE_URL, {
+      maxZoom: 16,
+      opacity: 0.9,
+    }).addTo(map);
 
     // Draw route segments connecting consecutive stops
     for (let i = 1; i < stops.length; i++) {
@@ -71,7 +81,7 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
         color: style.color,
         weight: style.weight,
         dashArray: style.dashArray,
-        opacity: 0.85,
+        opacity: 0.92,
       })
         .bindTooltip(`${prev.name} → ${curr.name}: ${curr.transportFromPrev.label}`, {
           sticky: true,
@@ -85,10 +95,10 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
       const first = stops[0];
       const last = stops[stops.length - 1];
       L.polyline([last.coordinates, first.coordinates], {
-        color: '#b44b2f',
+        color: '#e06b48',
         weight: 1.8,
         dashArray: '4, 9',
-        opacity: 0.45,
+        opacity: 0.5,
       })
         .bindTooltip('Day 24 Return Nonstop Flight: Cusco (CUZ) → Santiago (SCL)', {
           sticky: true,
@@ -120,7 +130,6 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
       markersRef.current.set(stop.id, marker);
     });
 
-    // Fit full South America route initially
     const bounds = L.latLngBounds(stops.map((s) => s.coordinates));
     map.fitBounds(bounds, { padding: [46, 46] });
 
@@ -140,11 +149,21 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
     if (tileLayerRef.current) {
       map.removeLayer(tileLayerRef.current);
     }
+    if (labelLayerRef.current) {
+      map.removeLayer(labelLayerRef.current);
+    }
     const cfg = BASEMAPS[basemap];
     tileLayerRef.current = L.tileLayer(cfg.url, {
       attribution: cfg.attribution,
-      maxZoom: 17,
+      maxZoom: 16,
     }).addTo(map);
+
+    if (cfg.includeLabels) {
+      labelLayerRef.current = L.tileLayer(DARK_REFERENCE_URL, {
+        maxZoom: 16,
+        opacity: basemap === 'satellite' ? 0.78 : 0.9,
+      }).addTo(map);
+    }
   }, [basemap]);
 
   // Update active marker styling and dim non-matching vibes
@@ -182,7 +201,6 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
     map.flyTo(selectedStop.coordinates, 8, { duration: 0.7 });
   };
 
-  // Gently pan to selected stop when clicked
   const firstRenderRef = useRef(true);
   useEffect(() => {
     if (firstRenderRef.current) {
@@ -214,10 +232,10 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
           id="map-basemap-btn"
           type="button"
           className="map-control-btn"
-          onClick={() => setBasemap((b) => (b === 'editorial' ? 'topo' : 'editorial'))}
+          onClick={() => setBasemap((b) => (b === 'dark' ? 'satellite' : 'dark'))}
         >
           <Layers size={14} />
-          <span>{basemap === 'editorial' ? 'Andes Relief' : 'Editorial Atlas'}</span>
+          <span>{basemap === 'dark' ? 'Satellite Andes' : 'Dark Atlas'}</span>
         </button>
       </div>
 
@@ -230,19 +248,19 @@ export function ExpeditionMap({ stops, selectedStopId, activeVibe, onSelectStop 
             Flight
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#c2882a' }} />
+            <span className="legend-swatch" style={{ background: '#e3a947' }} />
             4x4 Altiplano
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#1b2735' }} />
+            <span className="legend-swatch" style={{ background: '#d6dde6' }} />
             Private Van
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#285c80' }} />
+            <span className="legend-swatch" style={{ background: '#5ba4d6' }} />
             Lake Boat
           </span>
           <span className="legend-item">
-            <span className="legend-swatch" style={{ background: '#366858' }} />
+            <span className="legend-swatch" style={{ background: '#59b397' }} />
             Scenic Train
           </span>
         </div>
