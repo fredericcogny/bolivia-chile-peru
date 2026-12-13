@@ -28,15 +28,15 @@ familyPitch:
   parents: "Easy 570 m sea-level-ish landing to shake off jet lag, catch up with friends in Santiago, and ease into South America with fantastic Chilean bistros."
 photos:
   - category: "landscape"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Sanhattan_desde_el_Cerro_San_Crist%C3%B3bal%2C_Santiago_de_Chile.jpg/1280px-Sanhattan_desde_el_Cerro_San_Crist%C3%B3bal%2C_Santiago_de_Chile.jpg"
+    url: "images/01-santiago-01.jpg"
     caption: "Winter sunlight over Santiago with the snow-dusted Cordillera de los Andes rising directly behind the city."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
   - category: "activity"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Cerro_San_Cristobal_Funicular.jpg/1280px-Cerro_San_Cristobal_Funicular.jpg"
+    url: "images/01-santiago-02.jpg"
     caption: "Historic 1925 funicular climbing Cerro San Cristóbal for 360° sunset panoramas."
     credit: "Wikimedia Commons (CC BY 2.0)"
   - category: "food"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Pastel_de_choclo.jpg/1280px-Pastel_de_choclo.jpg"
+    url: "images/01-santiago-03.jpg"
     caption: "Pastel de choclo — bubbling sweet-corn crust baked over savory spiced beef, chicken, and olives."
     credit: "Wikimedia Commons (CC BY-SA 2.0)"
 days:

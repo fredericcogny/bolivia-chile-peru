@@ -28,15 +28,15 @@ familyPitch:
   parents: "Bohemian UNESCO heritage charm, sweeping ocean-bay café terraces, Casablanca Valley vineyards en route, and a relaxed coastal contrast before heading into the high desert."
 photos:
   - category: "landscape"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Calle_en_Cerro_Concepci%C3%B3n%2C_Valpara%C3%ADso%2C_Chile..jpg/1280px-Calle_en_Cerro_Concepci%C3%B3n%2C_Valpara%C3%ADso%2C_Chile..jpg"
+    url: "images/02-valparaiso-01.jpg"
     caption: "Pastel clapboard houses and painted stairways tumbling down Cerro Concepción toward the Pacific harbor."
     credit: "Wikimedia Commons (CC BY-SA 3.0)"
   - category: "activity"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Ascensor_Villaseca-Valpara%C3%ADso.JPG/1280px-Ascensor_Villaseca-Valpara%C3%ADso.JPG"
+    url: "images/02-valparaiso-02.jpg"
     caption: "Riding Valparaíso's century-old wooden ascensores (inclined funiculars) up the steep coastal hills."
     credit: "Wikimedia Commons (CC BY-SA 3.0)"
   - category: "food"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Empanada_Frita.jpg/1280px-Empanada_Frita.jpg"
+    url: "images/02-valparaiso-03.jpg"
     caption: "Crispy golden fried cheese & shrimp empanadas — the legendary post-sandboarding reward in Concón."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:

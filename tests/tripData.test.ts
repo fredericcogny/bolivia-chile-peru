@@ -1,5 +1,9 @@
 import { describe, it, expect } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
 import { tripData } from '../app/src/data/tripLoader';
+
+const publicDir = path.resolve(import.meta.dirname, '../app/public');
 
 describe('Trip Markdown Data Integrity (trip/)', () => {
   it('loads trip overview metadata for 25 days and 5 family travelers', () => {
@@ -28,7 +32,7 @@ describe('Trip Markdown Data Integrity (trip/)', () => {
     }
   });
 
-  it('validates South American coordinates, Wikimedia photos, and culture content for every stop', () => {
+  it('validates South American coordinates, bundled/HTTPS photos, and culture content for every stop', () => {
     for (const stop of tripData.stops) {
       const [lat, lng] = stop.coordinates;
       expect(lat).toBeGreaterThan(-40);
@@ -39,7 +43,13 @@ describe('Trip Markdown Data Integrity (trip/)', () => {
       expect(stop.altitudeM).toBeGreaterThanOrEqual(0);
       expect(stop.photos.length).toBeGreaterThanOrEqual(3);
       for (const photo of stop.photos) {
-        expect(photo.url).toMatch(/^https:\/\/upload\.wikimedia\.org\//);
+        if (photo.url.startsWith('https://')) {
+          expect(photo.url).toMatch(/^https:\/\//);
+        } else {
+          const fullPath = path.resolve(publicDir, photo.url);
+          expect(fs.existsSync(fullPath), `Missing bundled image: ${photo.url}`).toBe(true);
+          expect(fs.statSync(fullPath).size).toBeGreaterThan(5000);
+        }
         expect(photo.caption.length).toBeGreaterThan(10);
       }
 

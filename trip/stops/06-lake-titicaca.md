@@ -28,15 +28,15 @@ familyPitch:
   parents: "Slowing down from the rushed 2-day sprint into a serene 3-day crossing gives everyone a deep breath on Lake Titicaca, smooth assisted border formalities, and an unhurried scenic journey to Cusco."
 photos:
   - category: "landscape"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Hikers_on_Isla_de_Sol%2C_Lake_Titicaca.jpg/1280px-Hikers_on_Isla_de_Sol%2C_Lake_Titicaca.jpg"
+    url: "images/06-lake-titicaca-01.jpg"
     caption: "Walking ridge trails across car-free Isla del Sol with deep sapphire Lake Titicaca stretching to the snow peaks."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
   - category: "activity"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/20170810_Bolivia_1687_Copacabana_sRGB_%2824128798838%29.jpg/1280px-20170810_Bolivia_1687_Copacabana_sRGB_%2824128798838%29.jpg"
+    url: "images/06-lake-titicaca-02.jpg"
     caption: "Harbor boats lined up along Copacabana bay before setting sail across Lake Titicaca."
     credit: "Wikimedia Commons (CC BY-SA 2.0)"
   - category: "food"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Trucha_frita_con_vista_al_puerto_de_Copacabana.jpg/1280px-Trucha_frita_con_vista_al_puerto_de_Copacabana.jpg"
+    url: "images/06-lake-titicaca-03.jpg"
     caption: "Crisp fresh Lake Titicaca trout (*trucha a la plancha*) served lakeside overlooking Copacabana harbor."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:

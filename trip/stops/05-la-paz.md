@@ -27,15 +27,15 @@ familyPitch:
   parents: "Landing refreshed after a 1-hour flight (instead of a 10-hour overnight bus!), staying in vibrant lower-elevation Sopocachi or Zona Sur, and tasting Bolivia's exciting modern food scene."
 photos:
   - category: "landscape"
-    url: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Centro_de_La_Paz_y_el_Illimani_al_fondo.jpg"
+    url: "images/05-la-paz-01.jpg"
     caption: "La Paz spilling down a dramatic Andean canyon with 6,438 m snow-capped Mount Illimani standing guard."
     credit: "Wikimedia Commons (CC BY 2.0)"
   - category: "activity"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg/1280px-L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg"
+    url: "images/05-la-paz-02.jpg"
     caption: "Soaring over La Paz on Mi Teleférico — the world's highest and longest urban aerial cable-car metro."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
   - category: "landscape"
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/03-Valle_de_la_Luna_%28La_Paz%29-16.jpg/1280px-03-Valle_de_la_Luna_%28La_Paz%29-16.jpg"
+    url: "images/05-la-paz-03.jpg"
     caption: "Labyrinth of wind-carved sandstone and clay spires at La Paz's Valle de la Luna."
     credit: "Wikimedia Commons (CC BY-SA 4.0)"
 days:
