@@ -8,6 +8,7 @@ export interface TripPhoto {
   category: PhotoCategory;
   url: string;
   caption: string;
+  footnote?: string;
   credit: string;
 }
 

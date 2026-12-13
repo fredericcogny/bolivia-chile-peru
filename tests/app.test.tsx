@@ -85,4 +85,27 @@ describe('Across the High Andes Web App', () => {
     fireEvent.click(document.getElementById('close-pitch-modal')!);
     expect(screen.queryByText('Four Planets in One Summer')).not.toBeInTheDocument();
   });
+
+  it('opens the View Full photo carousel with footnotes, next/prev navigation, and All Trip gallery toggle', () => {
+    render(<App />);
+    const viewFullBtn = document.getElementById('photo-expand-btn');
+    expect(viewFullBtn).not.toBeNull();
+    fireEvent.click(viewFullBtn!);
+
+    const modal = document.getElementById('photo-carousel-modal');
+    expect(modal).not.toBeNull();
+    expect(modal).toHaveTextContent('01 / 03');
+
+    // Step forward with Next button
+    fireEvent.click(document.getElementById('carousel-next-btn')!);
+    expect(modal).toHaveTextContent('02 / 03');
+
+    // Switch to full 29-photo expedition slideshow
+    fireEvent.click(document.getElementById('carousel-scope-all')!);
+    expect(modal).toHaveTextContent('/ 29');
+
+    // Close via Escape key
+    fireEvent.keyDown(window, { key: 'Escape' });
+    expect(document.getElementById('photo-carousel-modal')).toBeNull();
+  });
 });

@@ -89,6 +89,7 @@ export function MapExplorerPage({
 
           <StopDetailPanel
             stop={selectedStop}
+            allStops={data.stops}
             selectedDay={selectedDay}
             votes={votes}
             onToggleVote={onToggleVote}
